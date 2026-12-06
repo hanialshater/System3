@@ -47,8 +47,6 @@ Sam had expected the reminder to fade with the rest; everything on that screen f
 
 In 1926, at twenty-three, Frank Ramsey wrote “Truth and Probability,” which treated belief as graded rather than binary and tied those degrees to the choices a person was prepared to make. One of its targets was John Maynard Keynes, already famous, whose theory of probability rested on logical relations between propositions; there “really do not seem to be any such things as the probability relations” Keynes had described, Ramsey wrote.[2](appendix-references.md#ref-07-ramsey) Ramsey died in 1930, at twenty-six. The essay appeared the following year in a collection of his papers, and Keynes reviewed the book. “So far I yield to Ramsey – I think he is right,” he wrote, and in the next sentence added that Ramsey had not yet succeeded in distinguishing rational degrees of belief from belief in general.[3](appendix-references.md#ref-07-keynes) Scholars still argue about how far he yielded. Yielding usually looks like that: partial, and qualified before the paragraph is out.
 
-The line most people credit to Keynes on the subject, “When the facts change, I change my mind,” has no source from his lifetime. Paul Samuelson said something like it on *Meet the Press* in 1970 and later lent it to Keynes, who had died in 1946 and could not object.[4](appendix-references.md#ref-07-samuelson) Even the slogan for updating is high-functioning bullshit.
-
 Popper would have objected to calling a well-tested theory more probable; here the two divide the work. Ramsey gives the file degrees of belief instead of verdicts. Popper asks whether a claim has met evidence capable of making it lose. The slot reminder supplied the second and moved the first.
 
 For a while the file looked like the form that could travel far enough to meet the cases that might change it. The team started to trust it. So, every morning, did the agents, for whom trusting it and reading it were the same act.
@@ -67,7 +65,7 @@ Jalal had no theory about customers growing bored of fast pages. He had a file h
 
 The later evidence showed that the speed gain was durable. A pattern scoped to visible changes had acquired authority over an invisible performance improvement, and forty home-screen launches, however carefully read, say nothing about checkout speed. Each person in the review had acted reasonably. The session endorsed the file automatically, as Otto endorses his notebook. Jalal, in the time a review allows, did the same. Ines’s objection was one person’s judgment set against a document’s track record, and the document had the better record. The institution had let a confident file decide a question outside its scope.
 
-John Venn noticed in 1866 that a single event belongs to many classes at once. Hans Reichenbach, who named it the problem of the reference class, put it plainly in 1949: “An individual thing or event may be incorporated in many reference classes, from which different probabilities will result.”[5](appendix-references.md#ref-07-reichenbach) The speed-up belonged to the class of early gains, about which the file had a great deal to say, and to the class of changes customers cannot see, about which it had nothing. The agent chose the class it had a file for. Ines had been arguing from the other one.
+John Venn noticed in 1866 that a single event belongs to many classes at once. Hans Reichenbach, who named it the problem of the reference class, put it plainly in 1949: “An individual thing or event may be incorporated in many reference classes, from which different probabilities will result.”[4](appendix-references.md#ref-07-reichenbach) The speed-up belonged to the class of early gains, about which the file had a great deal to say, and to the class of changes customers cannot see, about which it had nothing. The agent chose the class it had a file for. Ines had been arguing from the other one.
 
 Reichenbach advised using “the narrowest class for which reliable statistics can be compiled.” The narrowest class that contained a faster checkout page had no statistics in it at all. The forty curves lived next door.
 
@@ -77,9 +75,7 @@ The pattern written to make the room distrust confident stories had become the m
 
 Otto’s notebook cannot correct itself. If the museum moves, the notebook goes on saying 53rd Street until Otto, or someone with him, writes something else. At the checkout review the company’s library had the same problem.
 
-The cognitive scientist Edwin Hutchins offers another picture of memory outside the head. His study of navy navigation opens on a large ship he calls the *Palau*, a pseudonym.[6](appendix-references.md#ref-07-hutchins) She was making about ten knots through the narrow channel between Ballast Point and North Island, at the entrance to San Diego Harbor, when the engineering officer reported that he was losing steam pressure, with no apparent cause. Within forty seconds the steam drum was exhausted. Electrical power failed throughout the ship, and with it the main steering. “Sir, I have no helm,” the helmsman reported.
-
-A ship that size does not stop because her engines have. She kept moving down the channel with almost no way to turn, and a sailboat crossed ahead of her. The captain handed the conn to the navigator, who steered by eye toward a planned anchorage while the navigation team kept fixing the ship’s position by whatever means it still had. Twenty-five minutes after the casualty and more than two miles on, the *Palau* came to anchor in ample water just outside the channel.
+The cognitive scientist Edwin Hutchins offers another picture of memory outside the head. His study opens on a large ship he calls the *Palau*, a pseudonym, losing steam pressure in the narrow channel at the entrance to San Diego Harbor.[5](appendix-references.md#ref-07-hutchins) Within forty seconds electrical power failed throughout the ship, and with it the main steering. “Sir, I have no helm,” the helmsman reported. She kept moving down the channel with almost no way to turn, a sailboat crossed ahead of her, and twenty-five minutes later she came to anchor in ample water just outside it.
 
 The part Hutchins later analysed was quieter. Adapting to the equipment it had lost, the navigation team settled, after a chaotic search, into a new division of labour that nobody had designed. Some changes involved conscious reflection, but the arrangement itself emerged from people adjusting locally to one another. In Hutchins’s words, “the solution was clearly discovered by the organization itself before it was discovered by any of the participants.”
 
@@ -95,9 +91,9 @@ In Ramsey’s terms, confidence is a degree of belief, and the pattern could ear
 
 So Jalal set up a comparison. Two reviewers, with the same model and the same tools, read the same reports: faded gains, lasting gains and ambiguous cases, including every launch since the file was written, none of which had helped build it. One had `wins-that-fade`; the other had only a generic instruction to be careful. The question was whether the pattern caught novelty that the control missed, or whether it simply warned about novelty in every report, in which case it had learned to sound concerned without learning to tell the cases apart.
 
-Repository context files have faced this kind of comparison. Gloaguen and colleagues found that neither generated nor hand-written ones significantly improved task success, and both raised costs.[7](appendix-references.md#ref-07-context) Writing knowledge down for agents does not, by itself, make them better, and `wins-that-fade` had to show that it did. After a quarter, the reviewer with it was catching fades the control missed. Every case it had been tested on was a visible change.
+Repository context files have faced this kind of comparison. Gloaguen and colleagues found that neither generated nor hand-written ones significantly improved task success, and both raised costs.[6](appendix-references.md#ref-07-context) Writing knowledge down for agents does not, by itself, make them better, and `wins-that-fade` had to show that it did. After a quarter, the reviewer with it was catching fades the control missed. Every case it had been tested on was a visible change.
 
-Testing the pattern costs traffic, analysis and calendar time. Larry Laudan separated acceptance from pursuit:[8](appendix-references.md#ref-07-laudan) what to believe today and what to investigate tomorrow are different questions, and a policy that funds only today’s accepted method can keep alternatives from ever collecting the evidence that would make them credible. So pattern evaluation got a small budget of its own, and the question of whether the success criterion itself should change went to the head of product, who owned the goal and declined to change it. An agent with a sound epistemic objection still has no authority to spend somebody else’s money.
+Testing the pattern costs traffic, analysis and calendar time. Larry Laudan separated what to believe today from what to investigate tomorrow;[7](appendix-references.md#ref-07-laudan) a policy that funds only the accepted method keeps alternatives from ever collecting their evidence. So pattern evaluation got a small budget of its own, and the question of whether the success criterion itself should change went to the head of product, who owned the goal and declined to change it. An agent with a sound epistemic objection still has no authority to spend somebody else’s money.
 
 With the new launches folded in once the comparison was done, the top of the file read:
 
@@ -131,23 +127,19 @@ The reply arrived the next morning, one word long:
 
 *noted.*
 
-In *Administrative Behavior* (1947), years before he helped build one of the first AI programs, Herbert Simon described an older kind of thinking machine. He treated a decision as a conclusion drawn from premises, and argued that an organization shapes what its members do chiefly by supplying those premises.[9](appendix-references.md#ref-07-simon) The library supplied the review agent’s premises, and Jalal’s gate made them binding.
+In *Administrative Behavior* (1947), years before he helped build one of the first AI programs, Herbert Simon described an older kind of thinking machine. He treated a decision as a conclusion drawn from premises, and argued that an organization shapes what its members do chiefly by supplying those premises.[8](appendix-references.md#ref-07-simon) The library supplied the review agent’s premises, and Jalal’s gate made them binding.
 
 He also divided premises into two kinds. Factual premises can, at least in principle, be tested. Value premises say what the organization is for, and no experiment settles them. The objection Jalal and Sam carried to the head of product mixed the two. That early baskets predicted later behavior poorly was a factual claim, and the archive could argue about it. That the team should care what customers did over months was a claim about purpose, and only the owner of the purpose could settle it. *noted.* answered neither.
 
-Facebook ran a far larger version of this dispute. In 2018 it moved its feed toward “meaningful social interactions,” and when its own researchers found publishers and parties shifting toward outrage because that was what travelled, Zuckerberg, by the Wall Street Journal’s account of internal documents, resisted some of the fixes that would have cost the new metric.[10](appendix-references.md#ref-07-fbfiles) “We’re standing directly between people and their bonuses,” one former researcher told the paper.[11](appendix-references.md#ref-07-instagram)
+Facebook ran a far larger version of this dispute. In 2018 it moved its feed toward “meaningful social interactions,” and when its own researchers found publishers and parties shifting toward outrage because that was what travelled, Zuckerberg, by the Wall Street Journal’s account of internal documents, resisted some of the fixes that would have cost the new metric.[9](appendix-references.md#ref-07-fbfiles) “We’re standing directly between people and their bonuses,” one former researcher told the paper.[10](appendix-references.md#ref-07-instagram) The organization had paid for knowledge it was resisting.
 
-The organization had paid for knowledge it was resisting.
-
-A response to an objection should say what happened to the claim: new evidence, a revised claim, another experiment, a reason the criticism does not apply, or a budget decision that left it open. A ticket marked *closed* says only that somebody stopped typing; *noted* is none of these.
+A response to an objection should say what happened to the claim: new evidence, a revised claim, another experiment, a reason the criticism does not apply, or a budget decision that left it open. *Noted* is none of these.
 
 With agents it gets cheaper still: a reviewer objects, the builder replies that the concern has been noted, both complete their tasks, and the report goes out.
 
 We have successfully parallelized the experience of being ignored.
 
-Helen Longino locates objectivity in a community’s criticism, and one of her conditions is uptake: criticism has to be able to change something.[12](appendix-references.md#ref-07-longino) The review channel provided a venue. Uptake was what went missing.
-
-Stellar Colosseum, a harness for mathematical research, gives uptake a concrete form. At final review, a specific fatal flaw is enough to reject a proof, and favorable verdicts from other reviewers cannot cancel it.[13](appendix-references.md#ref-07-colosseum)
+Helen Longino locates objectivity in a community’s criticism, and one of her conditions is uptake: criticism has to be able to change something.[11](appendix-references.md#ref-07-longino) The review channel provided a venue. Uptake was what went missing. Stellar Colosseum, a harness for mathematical research, gives uptake a concrete form: at final review, one specific fatal flaw rejects a proof, and favorable verdicts from other reviewers cannot cancel it.[12](appendix-references.md#ref-07-colosseum)
 
 Who gets to object matters too: telling the same model to play skeptic produces another argument, not another observation. So does knowing what kind of objection it is. A system that cannot tell disputes about evidence from disputes about purpose will keep requesting evidence to avoid naming a conflict over what matters.
 
@@ -169,27 +161,21 @@ objections:
     reason: A longer-term primary criterion would slow the team's decision cycle substantially.
 ```
 
-An open_questions field that no decision ever consults is a decorative conscience.
-
 \* Therefore: if the organization proceeds with an objection unresolved, the objection travels with the decision, and the decision-maker owns that choice in writing.
 
 ## Three Departures
 
 A session begins, reads the library, and is asked whether the old serializer can finally be rewritten. The dependency that once made the rewrite fail has since been replaced, though nothing in the library says so. The session opens `serializer-suspicion` and finds, at the bottom, a line Sam added in his last week before moving to another team: *rewrite tried and abandoned; do not retry.* The line has no link and no reason attached. The session reports that a rewrite was tried and abandoned, advises against retrying, and cites the file. It is a clear answer, clearly sourced, and it is the answer the library gives. The session ends. The line stays.
 
-Max Planck thought a new truth wins not by convincing its opponents but because they “eventually die, and a new generation grows up that is familiar with it.”[14](appendix-references.md#ref-07-planck)
+Max Planck thought a new truth wins not by convincing its opponents but because they “eventually die, and a new generation grows up that is familiar with it.”[13](appendix-references.md#ref-07-planck)
 
-The grocery company had now seen three kinds of departure, and none of them required anyone to die.
-
-When the predecessor left, almost everything he knew left with him. Then Sam moved to another team. Before the first skill and Ines’s questions, his leaving would have taken the serializer, the home screen and a surprising fraction of the company’s memory with him. This time the company kept working. The runbook line that once read *ask Sam* already pointed to `serializer-suspicion`.
-
-The library also kept what should have gone. Sam’s last line was true when written; he wrote it in a hurry and did not link the dependency that had made the rewrite fail.
+The grocery company had now seen three kinds of departure, and none of them required anyone to die. When the predecessor left, almost everything he knew left with him. When Sam moved to another team, his leaving might once have taken the serializer, the home screen and a surprising fraction of the company’s memory with him. This time the company kept working, because the runbook line that once read *ask Sam* already pointed to `serializer-suspicion`. The library also kept what should have gone. Sam’s last line was true when written; he wrote it in a hurry and did not link the dependency that had made the rewrite fail.
 
 `wins-that-fade` says how sure it is. Sam’s line says *do not*. It gives the rewrite a probability of zero, and nothing moves a zero, including the disappearance of the reason it was set. The next reader is told not to look.
 
-On 3 August 1650, a month before the Battle of Dunbar, Oliver Cromwell wrote from Musselburgh to the General Assembly of the Kirk of Scotland. “I beseech you, in the bowels of Christ, think it possible you may be mistaken.”[15](appendix-references.md#ref-07-cromwell) On 3 September he routed the Scottish army at Dunbar, and the next day he called the victory “one of the most signal mercies God hath done for England and His people.” The man who begged his opponents to think it possible they were mistaken was confident he could read God’s verdict in the outcome of a battle.
+On 3 August 1650, a month before the Battle of Dunbar, Oliver Cromwell wrote from Musselburgh to the General Assembly of the Kirk of Scotland. “I beseech you, in the bowels of Christ, think it possible you may be mistaken.”[14](appendix-references.md#ref-07-cromwell) On 3 September he routed the Scottish army at Dunbar, and the next day he called the victory “one of the most signal mercies God hath done for England and His people.” The man who begged his opponents to think it possible they were mistaken was confident he could read God’s verdict in the outcome of a battle.
 
-Three centuries later the statistician Dennis Lindley kept the request and dropped the exemption. He called it Cromwell’s rule: never give a probability of exactly zero or one to anything that is not a matter of logic.[16](appendix-references.md#ref-07-lindley) He advised leaving “a little probability for the moon being made of green cheese.” It can be tiny, he said, but have it there, since otherwise an army of astronauts “returning with samples of the said cheese will leave you unmoved.”
+Three centuries later the statistician Dennis Lindley kept the request and dropped the exemption. He called it Cromwell’s rule: never give a probability of exactly zero or one to anything that is not a matter of logic.[15](appendix-references.md#ref-07-lindley) He advised leaving “a little probability for the moon being made of green cheese.” It can be tiny, he said, but have it there, since otherwise an army of astronauts “returning with samples of the said cheese will leave you unmoved.”
 
 Sam had already done what Cromwell asked of the Kirk: his pattern recorded the two times his own suspicion had been wrong. His last line kept none of that doubt and left no room for cheese. When the dependency was replaced, the astronauts came back with samples, and the file did not move.
 
@@ -199,9 +185,11 @@ Session turnover is not a funeral.
 
 The stale serializer line is high-functioning bullshit in its purest form, because nobody is still producing it. The fault was never in the predecessor, Jalal, Sam or the agent. It lives in the line, and a more capable replacement model may only defend the line more effectively.
 
-The tempting remedy is to distrust everything old. Isaac Asimov once answered a student who argued that, since every century had been wrong about the universe, ours must be too: “John, when people thought the earth was flat, they were wrong. When people thought the earth was spherical, they were wrong. But if *you* think that thinking the earth is spherical is *just as wrong* as thinking the earth is flat, then your view is *wronger* than both of them put together.”[17](appendix-references.md#ref-07-asimov) A policy that treats `wins-that-fade`, tested on fresh cases and corrected twice in public, as no better than Sam’s unlinked last line is wronger than both.
+The tempting remedy is to distrust everything old. Isaac Asimov once answered a student who argued that, since every century had been wrong about the universe, ours must be too: “John, when people thought the earth was flat, they were wrong. When people thought the earth was spherical, they were wrong. But if *you* think that thinking the earth is spherical is *just as wrong* as thinking the earth is flat, then your view is *wronger* than both of them put together.”[16](appendix-references.md#ref-07-asimov) A policy that treats `wins-that-fade`, tested on fresh cases and corrected twice in public, as no better than Sam’s unlinked last line is wronger than both.
 
 Deleting old knowledge on a schedule would throw away expertise with the errors and make newness another unearned source of authority. The next worker needs standing to challenge what it inherits, suspend a disputed instruction on an experimental branch, and leave the dispute visible when no comparison can settle it. Changing the worker is easy; it happens every time a session ends.
+
+I have seen this work once, in a real knowledge base. In one of the companies of agents I describe in Chapter 12, three rules had once died of a single bad measurement, and afterwards the company wrote down a principle: the knowledge base is read as testimony, with a belief attached to every entry and the condition under which it would be wrong, never as a list of orders. Later, four members of a crew building a database engine wrote a route into it as a dead end. A planner on the next crew read the entry, weighed its belief, and tried the route anyway. That attempt produced the biggest single gain of the run. The knowledge base now says the dead end was wrong.
 
 Therefore: change what the next worker inherits, and give it standing to challenge the inheritance.
 
@@ -213,9 +201,9 @@ Where does the correction go?
 
 Searching every document for the word *basket* is one possible response. It will be popular with the company selling us tokens.
 
-A different design gives each claim its own identity and records what it rests on. When Anthropic’s agents formalized Fermat’s Last Theorem in Lean in August 2026, early attempts faltered as agents lost track of the project. What worked was a dependency graph of theorem statements, each described in plain language so that a worker could find a result established by a worker it never met. Eleven days and roughly thirty thousand intermediate theorems later, Lean checked the whole.[18](appendix-references.md#ref-07-fermat)
+A different design gives each claim its own identity and records what it rests on. When Anthropic’s agents formalized Fermat’s Last Theorem in Lean in August 2026, early attempts faltered as agents lost track of the project. What worked was a dependency graph of theorem statements, each described in plain language so that a worker could find a result established by a worker it never met. Eleven days and roughly thirty thousand intermediate theorems later, Lean checked the whole.[17](appendix-references.md#ref-07-fermat)
 
-Jon Doyle was building machinery for this in the late 1970s. In his truth maintenance system, beliefs kept their reasons, and when a reason was withdrawn, everything resting on it came up for review.[19](appendix-references.md#ref-07-doyle) Doyle’s machinery tracks justifications. It cannot check them against the world, and a program can faithfully maintain the consequences of reasons that were never true.
+Jon Doyle was building machinery for this in the late 1970s. In his truth maintenance system, beliefs kept their reasons, and when a reason was withdrawn, everything resting on it came up for review.[18](appendix-references.md#ref-07-doyle) Doyle’s machinery tracks justifications. It cannot check them against the world, and a program can faithfully maintain the consequences of reasons that were never true.
 
 Most of us have no Lean. For the four percent, the records look like this:
 
@@ -237,13 +225,13 @@ Sam’s line failed for want of exactly this. It rested on a dependency that had
 
 By its second year the library held more than `wins-that-fade`. The larger `review-an-experiment` pattern called `say-what-the-result-would-mean` before a test could start, `locate-the-failure` when a result looked suspicious, and `wins-that-fade` when a visible change reported an early gain. Each pattern named the larger one it served and the smaller ones it could call.
 
-One review made the composition visible. A pricing experiment arrived with an early lift. The review agent found a committed prediction missing and routed that gap through `say-what-the-result-would-mean`. The size of the lift triggered `locate-the-failure`, where the sample-ratio check that Twyman’s law calls for exposed a mismatch. A data agent traced it to a logging path shared by both the headline metric and its supposed independent check, and `give-the-claim-an-address` marked both measurements as depending on the same event stream. The review returned the launch for repair. No session had to know the whole procedure in advance. The links carried the work from one difficulty to the next.
+One review made the composition visible. A pricing experiment arrived with an early lift and no committed prediction, so the review agent routed it through `say-what-the-result-would-mean`. The size of the lift triggered `locate-the-failure`, whose sample-ratio check found a mismatch, and `give-the-claim-an-address` showed the headline metric and its supposedly independent check reading the same event stream. The review returned the launch for repair. No session had to know the whole procedure in advance. The links carried the work from one difficulty to the next.
 
 That is the point at which a pile of skills becomes a pattern language.
 
 Alexander’s second question to the programmers becomes the right question for the agents: do the patterns generate a coherent whole?
 
-Sometimes they did not. A pattern from the growth team said to ship small wins quickly and learn from production. `wins-that-fade` said to wait for later evidence. Each was sound inside its own context, and the review agent, holding both, followed whichever retrieval ranked first. Alexander’s book had an answer in its structure: a smaller pattern is chosen in light of the larger one it helps complete. A reversible launch whose purpose is to learn can ship quickly. A launch that commits the team to building the next redesign on its result needs stronger evidence.
+Sometimes they did not. A growth-team pattern said to ship small wins quickly; `wins-that-fade` said to wait, and the review agent, holding both, followed whichever retrieval ranked first. Alexander’s book had an answer in its structure: a smaller pattern is chosen in light of the larger one it helps complete. A reversible launch meant to learn can ship quickly. A launch the next redesign will be built on needs stronger evidence.
 
 The patterns in this chapter and the last now form a small language for institutions that run on agents:
 
@@ -258,7 +246,7 @@ The patterns in this chapter and the last now form a small language for institut
     put-the-procedure-under-test    no Therefore yet
 ```
 
-They have to earn their asterisks together, and they can fail together while every part works. The graph can omit the one dependency that matters, as Sam’s last line did. The evaluator can compare candidate patterns on cases selected by the incumbent. The institution can demand evidence for an alternative while refusing the instruments needed to produce it. A procedure with provenance records, committed predictions, pattern evaluations and review channels looks more rigorous than anything on Jalal’s first whiteboard, and it can still rest on an assumption nobody checks, because the procedure itself decides what gets checked. Feyerabend argued that every rule of method has been usefully broken somewhere in the history of science.[20](appendix-references.md#ref-07-feyerabend) Requiring a test before setting a rule aside is itself another methodological rule.
+They have to earn their asterisks together, and they can fail together while every part works. The graph can omit the one dependency that matters, as Sam’s last line did. The evaluator can compare candidate patterns on cases selected by the incumbent. The institution can demand evidence for an alternative while refusing the instruments needed to produce it. A procedure with provenance records, committed predictions, pattern evaluations and review channels looks more rigorous than anything on Jalal’s first whiteboard, and it can still rest on an assumption nobody checks, because the procedure itself decides what gets checked. Feyerabend argued that every rule of method has been usefully broken somewhere in the history of science.[19](appendix-references.md#ref-07-feyerabend) Requiring a test before setting a rule aside is itself another methodological rule.
 
 A procedure that cannot authorize an investigation outside its own method has made the method unfalsifiable.
 

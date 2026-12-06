@@ -175,3 +175,19 @@ Each recurring source gets one home. Other chapters refer back in a clause or no
 4. **Omar and the dog.** Keep as the opening of Chapter 8, cut to about 150 words, then straight to the grocery company’s proposal. Omar returns once, at the gradebook.
 5. **Surface Value.** The mechanism moves into Chapter 10; the City interlude keeps two sentences and a pointer.
 6. **Chapter 11.** Stays a short chapter, so nothing is renumbered again.
+
+## Results (6 December)
+
+Each rebuild was read blind against the current version by three referees (one general, one strict on length, one on voice). Overall scores, rebuild vs current:
+
+| Chapter | Referee 1 | Referee 2 | Referee 3 | Words before → after |
+|---|---|---|---|---|
+| 7 The Agents’ Exomind (trim + real case) | 7 vs 7 (edge) | 7 vs 6 | 8 vs 7 | 5,795 → 5,687 |
+| 8 Recursive Self-Improvement | 8 vs 6 | 7.5 vs 5.5 | 8 vs 6 | 5,293 → 4,281 |
+| 9 Scalable Oversight | 8 vs 6 | 8 vs 5 | 8 vs 6 | 4,108 → 3,973 |
+| 10 The Desire Layer | 8 vs 6 | 8 vs 6 | 8 vs 6 | 3,104 → 3,352 |
+| 11 Fluent Autonomy | 8 vs 6 | 8 vs 6 | 7.5 vs 6.5 | 3,720 → 3,060 |
+
+After each test the referees' shared fixes were applied, mostly restoring the author's lines the rebuild had lost. "Where This Could Be Wrong" moved from Chapter 11 to the afterword. Book order, references, easter eggs, art anchors and build tests all pass.
+
+Not done, and worth the author's input first: Chapter 12 restructured around its four findings instead of the day-by-day log (it now shares material with Chapters 9 and 11, which point to it), and Chapter 5's long middle.
