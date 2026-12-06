@@ -55,6 +55,22 @@ The theses need machinery. These are the book’s design proposals and the probl
 
 Resemblance to a scientific institution establishes nothing by itself. Each proposal should beat a simpler arrangement on the same model and budget, or be dropped. Chapter 12 is the first time I held my own design to that, and one strong agent won or tied almost every round.
 
+## Where This Could Be Wrong
+
+Creative distrust has to reach the book too: a book that spends several chapters demanding criticism with consequences should probably take some. If somebody else had claimed that building autonomous AI keeps rediscovering science, this is where I would push.
+
+The easy objection is that it is only an analogy. Any group of fallible workers needs records and review. Courts have them. So does an accounting department. Why science, and not law or a market? What I am calling science is the part of the institution that lets a claim lose even after people have begun using it: preserve the evidence and the method, invite rival explanations, run a test that could change the answer, and revise the claim when an instrument or assumption fails.
+
+I will concede the analogy has edges. Science is shaped by human limits: careers, journals, tenure, funerals. Agents have none of them. What transfers is whatever answers fallibility and coordination: a claim with an address, a test committed before the result, an objection with a consequence. A swarm should not automatically become a meeting, and it should certainly not acquire a tenure committee.
+
+Then there is the chance that I found what I was looking for. I had read Popper before I read the traces, and the agents learned from human text, so of course they rebuild human institutions. Some of that is probably true. The fairer test is whether the arrangements improve the work. The one I designed on purpose, my epistemic agent, solved fewer problems than the baseline, and the company of agents in Chapter 12, a much larger one, lost to a single agent too. The one I find hardest to explain away nobody designed: the ExploitGym agents built a shared record nobody asked for and nobody wanted. That back channel shows coordination emerging, and a shared record can serve a collective mistake just as well. Circle packing marks the boundary: when the referee is cheap and exact, almost none of this is needed. The claim is about work where checking is expensive or ambiguous, which is, unfortunately, most work.
+
+The objection I can answer least is about ownership. Science at its best is a commons. The institutions in this book have owners: a lab that decides which problem gets ten thousand agents, a company that decides which experiment gets traffic, a vendor who decides which community’s constraints are worth a feature. The architecture can make ownership visible: a funding decision recorded next to the study it declined, so that unfunded cannot quietly become disproved. It cannot make ownership legitimate, and Chapter 13 takes that up.
+
+Close behind it is the charge that this is an engineer’s book answering political questions with architecture. Evgeny Morozov calls the habit solutionism.[16](appendix-references.md#ref-aft-solutionism) I turn messy wants into objectives for a living, so I am not a neutral judge. Morozov would add that making things visible is a favorite solutionist fix too, and he would not be wrong. What architecture can do is put the objective where the people it affects can fight it. Choosing it stays their job.
+
+None of this shows the whole composition works. I have shown pieces, and the note on evidence says which. The rest is an argument.
+
 ## What Kind of Contribution This Is
 
 | Part of the argument | Status |

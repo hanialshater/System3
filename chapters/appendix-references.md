@@ -497,15 +497,15 @@ Sources and notes are organized by chapter. Numbered citations in the text link 
 
 4. <a id="ref-11-bitter"></a>Richard S. Sutton, “The Bitter Lesson,” 13 March 2019, <http://www.incompleteideas.net/IncIdeas/BitterLesson.html>.
 
-5. <a id="ref-11-move78"></a>Cade Metz, “In Two Moves, AlphaGo and Lee Sedol Redefined the Future,” *Wired*, March 2016, quoting David Silver on the one-in-ten-thousand estimate for Move 78; NPR, “After 3 Losses, Master Go Player Scores A Win Against Computer,” 13 March 2016, quoting Demis Hassabis on moves 79 and 87. <https://www.npr.org/sections/thetwo-way/2016/03/13/470284113/after-three-losses-master-go-player-scores-a-win-against-computer>.
+5. <a id="ref-11-cirl"></a>Dylan Hadfield-Menell et al., “Cooperative Inverse Reinforcement Learning” (2016). <https://arxiv.org/abs/1606.03137>.
 
-6. <a id="ref-11-adversarial-go"></a>Tony T. Wang et al., “Adversarial Policies Beat Superhuman Go AIs,” *Proceedings of the 40th International Conference on Machine Learning*, PMLR 202 (2023). <https://proceedings.mlr.press/v202/wang23g.html>. The paper reports that KataGo misevaluates large cyclically connected groups and that human players can apply the attack without algorithmic assistance; Kellin Pelrine’s games against KataGo were reported in February 2023.
+### Additional sources
 
-7. <a id="ref-11-cirl"></a>Dylan Hadfield-Menell et al., “Cooperative Inverse Reinforcement Learning” (2016). <https://arxiv.org/abs/1606.03137>.
+- Cade Metz, “In Two Moves, AlphaGo and Lee Sedol Redefined the Future,” *Wired*, March 2016, quoting David Silver on the one-in-ten-thousand estimate for Move 78; NPR, “After 3 Losses, Master Go Player Scores A Win Against Computer,” 13 March 2016, quoting Demis Hassabis on moves 79 and 87. <https://www.npr.org/sections/thetwo-way/2016/03/13/470284113/after-three-losses-master-go-player-scores-a-win-against-computer>.
+- Tony T. Wang et al., “Adversarial Policies Beat Superhuman Go AIs,” *Proceedings of the 40th International Conference on Machine Learning*, PMLR 202 (2023). <https://proceedings.mlr.press/v202/wang23g.html>. The paper reports that KataGo misevaluates large cyclically connected groups and that human players can apply the attack without algorithmic assistance; Kellin Pelrine’s games against KataGo were reported in February 2023.
+- Dylan Hadfield-Menell et al., “The Off-Switch Game” (2016). <https://arxiv.org/abs/1611.08219>.
+- Evgeny Morozov, *To Save Everything, Click Here: The Folly of Technological Solutionism*, PublicAffairs, 2013.
 
-8. <a id="ref-11-offswitch"></a>Dylan Hadfield-Menell et al., “The Off-Switch Game” (2016). <https://arxiv.org/abs/1611.08219>.
-
-9. <a id="ref-11-morozov"></a>Evgeny Morozov, *To Save Everything, Click Here: The Folly of Technological Solutionism*, PublicAffairs, 2013.
 
 ## Chapter 12 — The System 3 Company
 
