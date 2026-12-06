@@ -1634,7 +1634,7 @@
     ],
     "file": "assets/art/a107.jpg",
     "chapter": 5,
-    "after": "The next three chapters ask what happens when the agents can remember, revise and investigate the conditions under which they work.",
+    "after": "The next four chapters ask what happens when the agents can remember, revise and investigate the conditions under which they work.",
     "section": "part-3-science-turns-inward.md",
     "max_height": 100
   },
@@ -1841,7 +1841,7 @@
       ]
     ],
     "file": "assets/art/a115.jpg",
-    "chapter": 6,
+    "chapter": 7,
     "after": "A different design gives each claim its own identity and records what it rests on."
   },
   {
@@ -1993,7 +1993,7 @@
       ]
     ],
     "file": "assets/art/a125.jpg",
-    "chapter": 6,
+    "chapter": 7,
     "after": "We have successfully parallelized the experience of being ignored.",
     "previous_anchor": "ncies we already recorded. If the organization proceeds with the question unresolved, the decision-maker owns that choice. The unanswered objection travels with the recommendation.",
     "review_note": "Reconnected to the current passage after reading the edited chapter and inspecting the illustration, 2026-09-20."
@@ -2033,7 +2033,7 @@
       ]
     ],
     "file": "assets/art/a127.jpg",
-    "chapter": 6,
+    "chapter": 7,
     "after": "Therefore: change what the next worker inherits."
   },
   {
@@ -2059,7 +2059,7 @@
       ]
     ],
     "file": "assets/art/a133.jpg",
-    "chapter": 6,
+    "chapter": 7,
     "after": "What happens when the next agent proposes to rewrite it?"
   },
   {
@@ -2091,7 +2091,7 @@
       ]
     ],
     "file": "assets/art/a135.jpg",
-    "chapter": 7,
+    "chapter": 8,
     "after": "and Mike Levin did something that still feels slightly illegal. They wrote a Lisp compiler in Lisp. Then they handed the compiler its own source code, and the tool compiled itself."
   },
   {
@@ -2117,7 +2117,7 @@
       ]
     ],
     "file": "assets/art/a136.jpg",
-    "chapter": 7,
+    "chapter": 8,
     "after": "did the change make the system better at finding and testing further improvements? A better answer today does not establish that tomorrow's investigator will be better at its work."
   },
   {
@@ -2149,7 +2149,7 @@
       ]
     ],
     "file": "assets/art/a138.jpg",
-    "chapter": 7,
+    "chapter": 8,
     "after": "Children open drawers nobody asked them to open and spend twenty minutes discovering that the cardboard box is more interesting than the toy.",
     "previous_anchor": "The learner could manufacture some of its own reasons to look around. Then optimization did what optimization does. It took the instruction literally.",
     "review_note": "Reconnected to the current passage after reading the edited chapter and inspecting the illustration, 2026-09-20."
@@ -2177,7 +2177,7 @@
       ]
     ],
     "file": "assets/art/a139.jpg",
-    "chapter": 7,
+    "chapter": 8,
     "after": "Static. Static. Static. Jackpot.",
     "previous_anchor": "g can destroy previously acquired knowledge. Later methods such as Elastic Weight Consolidation tried explicitly to preserve important older knowledge while learning something new.",
     "review_note": "Reconnected to the current passage after reading the edited chapter and inspecting the illustration, 2026-09-20."
@@ -2211,7 +2211,7 @@
       ]
     ],
     "file": "assets/art/a143.jpg",
-    "chapter": 7,
+    "chapter": 8,
     "after": "Reward every intermediate invention by how closely it resembles a Boeing 787 and feathers, bicycles and wind tunnels may look like failures for years.",
     "previous_anchor": "unrelated to the destination. Reward every intermediate invention by how closely it resembles a Boeing 787 and feathers, bicycles and wind tunnels may look like failures for years.",
     "review_note": "Reconnected to the current passage after reading the edited chapter and inspecting the illustration, 2026-09-20."
@@ -2251,7 +2251,7 @@
       ]
     ],
     "file": "assets/art/a153.jpg",
-    "chapter": 7,
+    "chapter": 8,
     "after": "to decide which of its suspicions about itself deserve to be believed. We have given that someone a research institution's worth of work. How much of it can a human actually judge?",
     "review_note": "Trimmed the source footnote rule and cut-off note below the illustration; the source-page crop formerly extended to 0.91."
   },
@@ -2278,8 +2278,8 @@
       ]
     ],
     "file": "assets/art/a155.jpg",
-    "chapter": 8,
-    "after": " coordinate other agents while the human is still reading the first diff. At some point, \u201chuman in the loop\u201d becomes a comforting description of a loop the human can no longer see."
+    "chapter": 9,
+    "after": " coordinate other agents while the human is still reading the first diff. At some point, “human in the loop” becomes a comforting description of a loop the human can no longer see."
   },
   {
     "id": "a157",
@@ -2310,7 +2310,7 @@
       ]
     ],
     "file": "assets/art/a157.jpg",
-    "chapter": 8,
+    "chapter": 9,
     "after": "s, it should begin **uncertain** about what those preferences are, and human behavior should remain a source of information about them. The second principle is the one I want here."
   },
   {
@@ -2336,7 +2336,7 @@
       ]
     ],
     "file": "assets/art/a160.jpg",
-    "chapter": 8,
+    "chapter": 9,
     "after": " reward model and evaluation generator may share training data, architectures, blind spots and incentives. Five models agreeing can still be one mistake with excellent parallelism."
   },
   {
@@ -2368,7 +2368,7 @@
       ]
     ],
     "file": "assets/art/a162.jpg",
-    "chapter": 8,
+    "chapter": 9,
     "after": "An interpretability story that cannot survive intervention is still a story."
   },
   {
@@ -2394,8 +2394,8 @@
       ]
     ],
     "file": "assets/art/a170.jpg",
-    "chapter": 9,
-    "after": ". Eventually \u201cbetter\u201d had acquired a surprising amount of structure. But something else had happened too: I had learned what I meant by better partly by seeing versions I disliked."
+    "chapter": 10,
+    "after": ". Eventually “better” had acquired a surprising amount of structure. But something else had happened too: I had learned what I meant by better partly by seeing versions I disliked."
   },
   {
     "id": "a172",
@@ -2426,7 +2426,7 @@
       ]
     ],
     "file": "assets/art/a172.jpg",
-    "chapter": 9,
+    "chapter": 10,
     "after": " is not to become a permanent exoskeleton around every thought. It lets the learner operate at the edge of current competence, then gives more of the task back as competence grows."
   },
   {
@@ -2446,7 +2446,7 @@
     "exclude": [],
     "generated": "art/interior-176.png",
     "file": "assets/art/a176.jpg",
-    "chapter": 9,
+    "chapter": 10,
     "after": "tant can expand the decision. It cannot live it for me. That boundary matters because a system that sounds certain in such moments can easily turn decision support into authorship."
   },
   {
@@ -2472,7 +2472,7 @@
       ]
     ],
     "file": "assets/art/a177.jpg",
-    "chapter": 9,
+    "chapter": 10,
     "after": "The system can help me test them."
   },
   {
@@ -2491,7 +2491,7 @@
     ],
     "exclude": [],
     "file": "assets/art/a178.jpg",
-    "chapter": 9,
+    "chapter": 10,
     "after": "Sometimes friction is teaching."
   },
   {
@@ -2523,7 +2523,7 @@
       ]
     ],
     "file": "assets/art/a186.jpg",
-    "chapter": 10,
+    "chapter": 11,
     "after": "ermission checking. A genuinely novel research problem may need several agents pursuing different approaches without sharing enough context to collapse into one correlated opinion."
   },
   {
@@ -2555,8 +2555,8 @@
       ]
     ],
     "file": "assets/art/a187.jpg",
-    "chapter": 10,
-    "after": "failure mode appears\u2014or where the human is trying to become more capable rather than merely get the thing done. Needing little human input can be a side effect of spending it well."
+    "chapter": 11,
+    "after": "failure mode appears—or where the human is trying to become more capable rather than merely get the thing done. Needing little human input can be a side effect of spending it well."
   },
   {
     "id": "a190",
@@ -2581,7 +2581,7 @@
       ]
     ],
     "file": "assets/art/a190.jpg",
-    "chapter": 11,
+    "chapter": 12,
     "after": "have sophisticated intelligence inside each box while the arrangement of the boxes is mostly predetermined. The page is smart inside the modules and surprisingly dumb between them."
   },
   {
@@ -2613,7 +2613,7 @@
       ]
     ],
     "file": "assets/art/a191.jpg",
-    "chapter": 11,
+    "chapter": 12,
     "after": "gh to test and cannot build anything that plausibly helps, we have created a taxonomy department rather than a recommender system. The problems have to be bounded enough to attack."
   },
   {
@@ -2632,7 +2632,7 @@
     ],
     "exclude": [],
     "file": "assets/art/a195.jpg",
-    "chapter": 11,
+    "chapter": 12,
     "after": "What it lacks is somebody deciding which of them the page needs, how they interact, what has already been covered and when another voice adds information rather than noise.",
     "previous_anchor": "as to decide which experts are needed, how they interact, what has already been covered and when another voice adds information rather than noise. A page can have the same problem.",
     "review_note": "Updated to the corresponding passage during the selective chapter integration, 2026-10-11."
@@ -2653,7 +2653,7 @@
     ],
     "exclude": [],
     "file": "assets/art/a196.jpg",
-    "chapter": 11,
+    "chapter": 12,
     "after": "Direct customer feedback could help explain what the behavioral measures miss."
   },
   {
@@ -2679,7 +2679,7 @@
       ]
     ],
     "file": "assets/art/a201.jpg",
-    "chapter": 11,
+    "chapter": 12,
     "after": "I used the deliberately bland term **Surface Value**."
   },
   {
@@ -2705,7 +2705,7 @@
       ]
     ],
     "file": "assets/art/a209.jpg",
-    "chapter": 12,
+    "chapter": 13,
     "after": "What would you attempt?",
     "previous_anchor": "Human institutions were built under assumptions about what is difficult.",
     "review_note": "Reconnected to the current passage after reading the edited chapter and inspecting the illustration, 2026-09-20."
@@ -2727,7 +2727,7 @@
     "exclude": [],
     "generated": "art/interior-211.png",
     "file": "assets/art/a211.jpg",
-    "chapter": 12,
+    "chapter": 13,
     "after": "Imagine a bespoke family tool useful enough to hold the calendar, the children's learning history and the reasons behind years of small decisions.",
     "previous_anchor": "y have tools built around how that family schedules, learns, travels, budgets and remembers things, with exactly zero concern for whether the addressable market justifies Series A.",
     "review_note": "Reconnected to the current passage after reading the edited chapter and inspecting the illustration, 2026-09-20."
@@ -2761,7 +2761,7 @@
       ]
     ],
     "file": "assets/art/a214.jpg",
-    "chapter": 12,
+    "chapter": 13,
     "after": "Asking what humans are for smuggles in the assumption that our legitimacy depends on having a remaining function in somebody else's architecture.",
     "previous_anchor": "But there is something odd about the grammar. What are humans **for**?",
     "review_note": "Reconnected to the current passage after reading the edited chapter and inspecting the illustration, 2026-09-20."
@@ -2849,7 +2849,7 @@
       ]
     ],
     "file": "assets/art/a219.jpg",
-    "chapter": 12,
+    "chapter": 13,
     "after": "The compiler has to compile.",
     "previous_anchor": "ry worldview is equally true. They are not. Reality remains annoyingly capable of rejecting bad engineering regardless of how socially constructed the bridge feels on the way down.",
     "review_note": "Reconnected to the current passage after reading the edited chapter and inspecting the illustration, 2026-09-20."
@@ -2871,7 +2871,7 @@
     "exclude": [],
     "generated": "art/interior-223.png",
     "file": "assets/art/a223.jpg",
-    "chapter": 12,
+    "chapter": 13,
     "after": "hat maximizes attendance can produce a very well-evidenced reason to keep excluding them. The figures may be correct. What is in dispute is the rule giving those figures authority."
   },
   {
@@ -2897,7 +2897,7 @@
       ]
     ],
     "file": "assets/art/a224.jpg",
-    "chapter": 12,
+    "chapter": 13,
     "after": "Then two groups both want seven on Tuesday.",
     "previous_anchor": "ems, these activities could be organized across several levels. The possibility depended on institutional conditions; calling something a community did not make cooperation happen.",
     "review_note": "Reconnected to the current passage after reading the edited chapter and inspecting the illustration, 2026-09-20."
@@ -2931,7 +2931,7 @@
       ]
     ],
     "file": "assets/art/a226.jpg",
-    "chapter": 12,
+    "chapter": 13,
     "after": "I still want more room to discover which commitments deserve to become expensive.",
     "previous_anchor": "n people who did not volunteer to be an experiment. The extra room matters when it lets us learn with less at stake, not when it becomes an excuse to ignore who is taking the risk.",
     "review_note": "Reconnected to the current passage after reading the edited chapter and inspecting the illustration, 2026-09-20."
@@ -2977,7 +2977,7 @@
       ]
     ],
     "file": "assets/art/a229.jpg",
-    "chapter": 13,
+    "chapter": 14,
     "after": "*The house always wins.*"
   },
   {
@@ -3003,7 +3003,7 @@
       ]
     ],
     "file": "assets/art/a230.jpg",
-    "chapter": 13,
+    "chapter": 14,
     "after": "The longing."
   },
   {
@@ -3041,7 +3041,7 @@
       ]
     ],
     "file": "assets/art/a231.jpg",
-    "chapter": 13,
+    "chapter": 14,
     "after": "**THE END**"
   },
   {

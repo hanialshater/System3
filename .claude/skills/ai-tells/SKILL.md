@@ -77,14 +77,14 @@ Read the whole chapter. Flag a passage only if you can quote it exactly.
 
 ## Step 3: Protect what must stay
 
-- Never edit or report fixes for `chapters/13-the-prophecy.md`. The fable is protected in full;
+- Never edit or report fixes for `chapters/14-the-prophecy.md`. The fable is protected in full;
   only the author changes it.
 - Read `resources/editorial/easter-egg-register.md` first. Confirmed seeds must survive
   (run `bash resources/editorial/check-eggs.sh` after any edit).
 - Keep the author's best jokes and lines even if they match a pattern; the readers
   praised "Static. Static. Static. Jackpot.", `return True`, "back channel", "the unit is
   closer to the sigh", "Very efficient. Slightly evil."
-- Keep lines the author has asked for (for example the Chapter 9 sentence about what
+- Keep lines the author has asked for (for example the Chapter 10 sentence about what
   remains in the vibe coder's seat).
 - Never add facts, quotations or autobiography. A fix may cut, reorder, merge or rephrase.
 

@@ -216,14 +216,15 @@ directions and the ten unrecovered Chapter 2 figures remain explicitly pending.
 | [chapters/04-system-3.md](../chapters/04-system-3.md) | **Updated** | Broken photo target replaced by existing photo58.jpg; PDF placement preserved. |
 | [chapters/05-the-society-of-agents.md](../chapters/05-the-society-of-agents.md) | **Review** | Seven visual briefs require design decisions and accepted artwork; cleanup does not complete them. |
 | [chapters/06-pattern-language.md](../chapters/06-pattern-language.md) | **Keep** | Canonical manuscript source in book-order.json; keep in place. Editorial readiness is a separate review. |
-| [chapters/07-recursive-self-improvement.md](../chapters/07-recursive-self-improvement.md) | **Keep** | Canonical manuscript source in book-order.json; keep in place. Editorial readiness is a separate review. |
-| [chapters/08-automatic-alignment-research.md](../chapters/08-automatic-alignment-research.md) | **Keep** | Canonical manuscript source in book-order.json; keep in place. Editorial readiness is a separate review. |
-| [chapters/09-layer-4-desire.md](../chapters/09-layer-4-desire.md) | **Keep** | Canonical manuscript source in book-order.json; keep in place. Editorial readiness is a separate review. |
-| [chapters/10-fluent-autonomy.md](../chapters/10-fluent-autonomy.md) | **Keep** | Canonical manuscript source in book-order.json; keep in place. Editorial readiness is a separate review. |
+| [chapters/07-the-agents-exomind.md](../chapters/07-the-agents-exomind.md) | **Keep** | Canonical manuscript source in book-order.json; keep in place. Editorial readiness is a separate review. |
+| [chapters/08-recursive-self-improvement.md](../chapters/08-recursive-self-improvement.md) | **Keep** | Canonical manuscript source in book-order.json; keep in place. Editorial readiness is a separate review. |
+| [chapters/09-automatic-alignment-research.md](../chapters/09-automatic-alignment-research.md) | **Keep** | Canonical manuscript source in book-order.json; keep in place. Editorial readiness is a separate review. |
+| [chapters/10-layer-4-desire.md](../chapters/10-layer-4-desire.md) | **Keep** | Canonical manuscript source in book-order.json; keep in place. Editorial readiness is a separate review. |
+| [chapters/11-fluent-autonomy.md](../chapters/11-fluent-autonomy.md) | **Keep** | Canonical manuscript source in book-order.json; keep in place. Editorial readiness is a separate review. |
 | [chapters/11-the-store-that-builds-itself.md](../chapters/11-the-store-that-builds-itself.md) | **Keep** | Canonical manuscript source in book-order.json; keep in place. Editorial readiness is a separate review. |
-| [chapters/12-after-capacity.md](../chapters/12-after-capacity.md) | **Keep** | Canonical manuscript source in book-order.json; keep in place. Editorial readiness is a separate review. |
-| [chapters/13-the-prophecy.md](../chapters/13-the-prophecy.md) | **Keep** | Protected manuscript chapter; preserve existing text. |
-| [chapters/14-scaffolds.md](../chapters/14-scaffolds.md) | **Keep** | Closing coda, not a fourteenth numbered chapter; preserve its place after the fable. |
+| [chapters/13-after-capacity.md](../chapters/13-after-capacity.md) | **Keep** | Canonical manuscript source in book-order.json; keep in place. Editorial readiness is a separate review. |
+| [chapters/14-the-prophecy.md](../chapters/14-the-prophecy.md) | **Keep** | Protected manuscript chapter; preserve existing text. |
+| [chapters/15-scaffolds.md](../chapters/15-scaffolds.md) | **Keep** | Closing coda, not a fourteenth numbered chapter; preserve its place after the fable. |
 | [chapters/about-the-author.md](../chapters/about-the-author.md) | **Keep** | Canonical manuscript source in book-order.json; keep in place. Editorial readiness is a separate review. |
 | [chapters/alternative-ending.md](../chapters/alternative-ending.md) | **Keep** | Canonical manuscript source in book-order.json; keep in place. Editorial readiness is a separate review. |
 | [chapters/appendix-illustrations.md](../chapters/appendix-illustrations.md) | **Keep** | Canonical manuscript source in book-order.json; keep in place. Editorial readiness is a separate review. |

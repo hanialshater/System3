@@ -4,7 +4,7 @@ Sources and notes are organized by chapter. Numbered citations in the text link 
 
 ## Preface
 
-1. <a id="ref-00-agents-preface"></a>Nicholas Carlini, “Building a C compiler with a team of parallel Claudes,” 5 February 2026, <https://www.anthropic.com/engineering/building-c-compiler>; OpenAI, “On the Navier–Stokes Millennium Prize Problem,” 8 September 2026, <https://openai.com/index/navier-stokes-solution/>. Chapter 5 examines the compiler project and its limits; Chapter 12 returns to the scale of the Navier–Stokes effort.
+1. <a id="ref-00-agents-preface"></a>Nicholas Carlini, “Building a C compiler with a team of parallel Claudes,” 5 February 2026, <https://www.anthropic.com/engineering/building-c-compiler>; OpenAI, “On the Navier–Stokes Millennium Prize Problem,” 8 September 2026, <https://openai.com/index/navier-stokes-solution/>. Chapter 5 examines the compiler project and its limits; Chapter 13 returns to the scale of the Navier–Stokes effort.
 
 ## Chapter 1 — Why I’m Betting on AI Agents
 
@@ -189,127 +189,145 @@ Sources and notes are organized by chapter. Numbered citations in the text link 
 
 20. <a id="ref-06-kohavi"></a>Ron Kohavi, Alex Deng, Brian Frasca, Roger Longbotham, Toby Walker, and Ya Xu, “Trustworthy Online Controlled Experiments: Five Puzzling Outcomes Explained,” *Proceedings of KDD*, 2012, [original paper](https://exp-platform.com/Documents/puzzlingOutcomesInControlledExperiments.pdf): §3.1 on the Bing overall evaluation criterion (the account of why queries and revenue rose is the authors’ own), and the later puzzle on initial effects for novelty and primacy.
 
-21. <a id="ref-06-ramsey"></a>Frank P. Ramsey, “Truth and Probability,” written 1926, published posthumously in *The Foundations of Mathematics and Other Logical Essays*, 1931. See the Stanford Encyclopedia of Philosophy, “Frank Ramsey,” §6, <https://plato.stanford.edu/entries/ramsey/>.
-
-22. <a id="ref-06-fermat"></a>Anthropic, “Formalizing Fermat’s Last Theorem,” 4 September 2026, especially the account of Prove2Me and final verification. <https://www.anthropic.com/research/formalizing-fermats-last-theorem>.
-
-23. <a id="ref-06-doyle"></a>Jon Doyle, “Truth Maintenance Systems for Problem Solving,” *Proceedings of IJCAI*, 1977, p. 247. <https://www.ijcai.org/Proceedings/77-1/Papers/035.pdf>. See also Doyle, “A Truth Maintenance System,” *Artificial Intelligence* 12(3), 1979, pp. 231–272, <https://doi.org/10.1016/0004-3702(79)90008-0>. These systems maintain program justifications; identifying the real-world assumptions and evidential relationships remains a separate problem.
-
-24. <a id="ref-06-world3"></a>Karl Popper, *Objective Knowledge: An Evolutionary Approach*, 1972, chapters 3 and 4, especially “Epistemology Without a Knowing Subject.”
-
-25. <a id="ref-06-context"></a>Gloaguen et al., *Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents?*, 2026, [arXiv:2602.11988](https://arxiv.org/abs/2602.11988), v3 revised 29 September 2026. Neither generated nor developer-written files produced a statistically significant gain; generated files raised average cost by about a fifth on both benchmarks.
-
-26. <a id="ref-06-laudan"></a>Larry Laudan, *Progress and Its Problems*, 1977, “The Modalities of Appraisal: Acceptance and Pursuit,” pp. 108–114. <https://ia601400.us.archive.org/24/items/in.ernet.dli.2015.136278/2015.136278.Progress-And-Its-Problems.pdf>.
-
-27. <a id="ref-06-fbwellbeing"></a>David Ginsberg and Moira Burke, [“Hard Questions: Is Spending Time on Social Media Bad for Us?”](https://about.fb.com/news/2017/12/hard-questions-is-spending-time-on-social-media-bad-for-us/), Facebook, 15 December 2017. The post reviews external studies and company research and distinguishes passive consumption from active interaction.
-
-28. <a id="ref-06-fbchange"></a>Adam Mosseri, [“Bringing People Closer Together”](https://about.fb.com/news/2018/01/news-feed-fyi-bringing-people-closer-together/), Facebook, 11 January 2018. The announcement describes prioritizing conversations and interactions among friends and family and anticipates reduced time spent on Facebook.
-
-29. <a id="ref-06-fbfiles"></a>Keach Hagey and Jeff Horwitz, “Facebook Tried to Make Its Platform a Healthier Place. It Got Angrier Instead,” *The Wall Street Journal*, 15 September 2021, part of the Facebook Files series based on internal documents; [copy entered in the Congressional record](https://docs.house.gov/meetings/IF/IF16/20211201/114268/HHRG-117-IF16-20211201-SD012.pdf). The company said the ranking change was not the source of the world’s divisions and that it had an integrity team working on exploitation of the algorithm. The article reports both limited adoption of fixes and resistance to extending them.
-
-30. <a id="ref-06-instagram"></a>Georgia Wells, Jeff Horwitz and Deepa Seetharaman, “Facebook Knows Instagram Is Toxic for Teen Girls, Company Documents Show,” *The Wall Street Journal*, 14 September 2021; [copy entered in the Congressional record](https://docs.house.gov/meetings/IF/IF00/20210913/114039/HMKP-117-IF00-20210913-SD129.pdf), especially the body-image findings and the former researcher’s statement about bonuses. For the company’s response and annotated research decks, see Pratiti Raychoudhury, [“What Our Research Really Says About Teen Well-Being and Instagram”](https://about.fb.com/news/2021/09/research-teen-well-being-and-instagram/), 26 September 2021, updated 29 September. The body-image proportion concerns respondents who reported that difficulty, not all teenage girls; the surveys do not establish causation.
-
-31. <a id="ref-06-longino"></a>Helen Longino, *Science as Social Knowledge*, 1990, and *The Fate of Knowledge*, 2002. See her own exposition in [“The Social Dimensions of Scientific Knowledge”](https://plato.stanford.edu/entries/scientific-knowledge-social/), especially the conditions for effective critical interaction. Uptake does not require accepting every objection, and tempered equality does not imply equal expertise on every question.
-
-32. <a id="ref-06-colosseum"></a>Honghao Lin et al., “Stellar Colosseum: A Many-Agent Harness for Long-Horizon Research in Mathematics and Theoretical Computer Science,” arXiv:2609.15983v2, 15 September 2026, §§4.1–4.3. <https://arxiv.org/html/2609.15983v2>. The workflow reviews natural-language arguments; acceptance does not itself constitute formal proof certification.
-
-33. <a id="ref-06-planck"></a>Max Planck, *Scientific Autobiography and Other Papers*, translated by Frank Gaynor, 1949, pp. 33–34; the quoted excerpt is reproduced in Kuhn, *The Structure of Scientific Revolutions*, second edition, p. 151. [Kuhn’s text](https://www.lri.fr/~mbl/Stanford/CS477/papers/Kuhn-SSR-2ndEd.pdf). The familiar funeral wording is a later compression; see [the quotation history](https://quoteinvestigator.com/2017/09/25/progress/).
-
-34. <a id="ref-06-funerals"></a>Pierre Azoulay, Christian Fons-Rosen, and Joshua S. Graff Zivin, “Does Science Advance One Funeral at a Time?”, *American Economic Review* 109(8), 2019, pp. 2889–2920. <https://pubmed.ncbi.nlm.nih.gov/31656315/>.
-
-35. <a id="ref-06-feyerabend"></a>Paul Feyerabend, *Against Method*, 1975. [Excerpt from the author’s text](https://www.marxists.org/reference/subject/philosophy/works/ge/feyerabe.htm). Feyerabend’s historical claim is that major advances violated the methodological rules later proposed for science; the use here is the narrower one, that a procedure should be open to tests that set it aside.
-
 ### Additional sources
 
-- Bruno de Finetti, “Foresight: Its Logical Laws, Its Subjective Sources” (1937), and Leonard J. Savage, *The Foundations of Statistics* (1954), for later development of the subjectivist and decision-theoretic tradition. See also Stanford Encyclopedia of Philosophy, “Bayesian Epistemology,” <https://plato.stanford.edu/entries/epistemology-bayesian/>.
 - Karl Popper, *The Logic of Scientific Discovery* (1934; English edition 1959) and *Conjectures and Refutations* (1963).
 - Pierre Duhem, *The Aim and Structure of Physical Theory* (1906); W. V. O. Quine, “Two Dogmas of Empiricism,” *Philosophical Review* 60 (1951), 20–43.
 - David L. Hull, *Science as a Process* (University of Chicago Press, 1988).
 - Yuval Noah Harari, *Sapiens: A Brief History of Humankind*, 2014, ch. 14, “The Discovery of Ignorance.”
+
+## Chapter 7 — The Agents’ Exomind
+
+1. <a id="ref-07-clark"></a>Andy Clark and David Chalmers, “The Extended Mind,” *Analysis* 58(1), 1998, pp. 7–19. Otto, his notebook and the condition that retrieved information is “automatically endorsed” appear in the paper’s central example.
+
+2. <a id="ref-07-ramsey"></a>Frank P. Ramsey, “Truth and Probability,” written 1926, published posthumously in *The Foundations of Mathematics and Other Logical Essays*, 1931. See the Stanford Encyclopedia of Philosophy, “Frank Ramsey,” §6, <https://plato.stanford.edu/entries/ramsey/>.
+
+3. <a id="ref-07-keynes"></a>John Maynard Keynes, “Ramsey as a Philosopher,” *The New Statesman and Nation*, 3 October 1931; reprinted in *Essays in Biography*. On how far Keynes yielded, see Peter Clarke, [“Yielding to Ramsey,”](https://www.cambridge.org/core/books/keynes-in-action/yielding-to-ramsey/1A73FBF60AC67AA41B1106A025CF5AB4) in *Keynes in Action*, Cambridge University Press, 2022.
+
+4. <a id="ref-07-samuelson"></a>Garson O’Toole, [“When the Facts Change, I Change My Mind. What Do You Do, Sir?”](https://quoteinvestigator.com/2011/07/22/keynes-change-mind/), Quote Investigator, 2011, updated 2023. The earliest strong match is Paul Samuelson on NBC’s *Meet the Press*, 20 December 1970; Samuelson credited a version to Keynes in *The Wall Street Journal*, 13 October 1978. A 1924 Keynes essay on insurance-company investment expresses a related thought in different words; no source from his lifetime has the familiar line.
+
+5. <a id="ref-07-reichenbach"></a>Hans Reichenbach, *The Theory of Probability*, University of California Press, 1949, p. 374, for both quotations. John Venn raised the problem in *The Logic of Chance*, 1866.
+
+6. <a id="ref-07-hutchins"></a>Edwin Hutchins, *Cognition in the Wild*, MIT Press, 1995, chapter 1 (the casualty aboard the ship he calls the *Palau*, a pseudonym) and chapter 8. The quotation about the solution being discovered by the organization is from Hutchins, “Organizing Work by Adaptation,” *Organization Science* 2(1), 1991, pp. 14–39, <https://doi.org/10.1287/orsc.2.1.14>.
+
+7. <a id="ref-07-context"></a>Gloaguen et al., *Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents?*, 2026, [arXiv:2602.11988](https://arxiv.org/abs/2602.11988), v3 revised 29 September 2026. Neither generated nor developer-written files produced a statistically significant gain; generated files raised average cost by about a fifth on both benchmarks.
+
+8. <a id="ref-07-laudan"></a>Larry Laudan, *Progress and Its Problems*, 1977, “The Modalities of Appraisal: Acceptance and Pursuit,” pp. 108–114. <https://ia601400.us.archive.org/24/items/in.ernet.dli.2015.136278/2015.136278.Progress-And-Its-Problems.pdf>.
+
+9. <a id="ref-07-simon"></a>Herbert A. Simon, *Administrative Behavior: A Study of Decision-Making Processes in Administrative Organization*, Macmillan, 1947, especially chapter 3 on fact and value in decision-making. On Simon and the Logic Theorist, see Pamela McCorduck, *Machines Who Think*, 2nd edition, 2004, p. 138.
+
+10. <a id="ref-07-fbfiles"></a>Keach Hagey and Jeff Horwitz, “Facebook Tried to Make Its Platform a Healthier Place. It Got Angrier Instead,” *The Wall Street Journal*, 15 September 2021, part of the Facebook Files series based on internal documents; [copy entered in the Congressional record](https://docs.house.gov/meetings/IF/IF16/20211201/114268/HHRG-117-IF16-20211201-SD012.pdf). The company said the ranking change was not the source of the world’s divisions and that it had an integrity team working on exploitation of the algorithm. The article reports both limited adoption of fixes and resistance to extending them.
+
+11. <a id="ref-07-instagram"></a>Georgia Wells, Jeff Horwitz and Deepa Seetharaman, “Facebook Knows Instagram Is Toxic for Teen Girls, Company Documents Show,” *The Wall Street Journal*, 14 September 2021; [copy entered in the Congressional record](https://docs.house.gov/meetings/IF/IF00/20210913/114039/HMKP-117-IF00-20210913-SD129.pdf), especially the body-image findings and the former researcher’s statement about bonuses. For the company’s response and annotated research decks, see Pratiti Raychoudhury, [“What Our Research Really Says About Teen Well-Being and Instagram”](https://about.fb.com/news/2021/09/research-teen-well-being-and-instagram/), 26 September 2021, updated 29 September. The body-image proportion concerns respondents who reported that difficulty, not all teenage girls; the surveys do not establish causation.
+
+12. <a id="ref-07-longino"></a>Helen Longino, *Science as Social Knowledge*, 1990, and *The Fate of Knowledge*, 2002. See her own exposition in [“The Social Dimensions of Scientific Knowledge”](https://plato.stanford.edu/entries/scientific-knowledge-social/), especially the conditions for effective critical interaction. Uptake does not require accepting every objection, and tempered equality does not imply equal expertise on every question.
+
+13. <a id="ref-07-colosseum"></a>Honghao Lin et al., “Stellar Colosseum: A Many-Agent Harness for Long-Horizon Research in Mathematics and Theoretical Computer Science,” arXiv:2609.15983v2, 15 September 2026, §§4.1–4.3. <https://arxiv.org/html/2609.15983v2>. The workflow reviews natural-language arguments; acceptance does not itself constitute formal proof certification.
+
+14. <a id="ref-07-planck"></a>Max Planck, *Scientific Autobiography and Other Papers*, translated by Frank Gaynor, 1949, pp. 33–34; the quoted excerpt is reproduced in Kuhn, *The Structure of Scientific Revolutions*, second edition, p. 151. [Kuhn’s text](https://www.lri.fr/~mbl/Stanford/CS477/papers/Kuhn-SSR-2ndEd.pdf). The familiar funeral wording is a later compression; see [the quotation history](https://quoteinvestigator.com/2017/09/25/progress/).
+
+15. <a id="ref-07-cromwell"></a>Oliver Cromwell to the General Assembly of the Kirk of Scotland, Musselburgh, 3 August 1650, and to the Speaker of Parliament after Dunbar, 4 September 1650; both in Thomas Carlyle (ed.), *Oliver Cromwell’s Letters and Speeches*, 1845.
+
+16. <a id="ref-07-lindley"></a>Dennis V. Lindley, *Making Decisions*, 2nd edition, Wiley, 1985, p. 104, where he names the rule after Cromwell’s letter.
+
+17. <a id="ref-07-asimov"></a>Isaac Asimov, “The Relativity of Wrong,” *The Skeptical Inquirer* 14(1), Fall 1989, pp. 35–44; first published in *The Magazine of Fantasy and Science Fiction*, October 1986.
+
+18. <a id="ref-07-fermat"></a>Anthropic, “Formalizing Fermat’s Last Theorem,” 4 September 2026, especially the account of Prove2Me and final verification. <https://www.anthropic.com/research/formalizing-fermats-last-theorem>.
+
+19. <a id="ref-07-doyle"></a>Jon Doyle, “Truth Maintenance Systems for Problem Solving,” *Proceedings of IJCAI*, 1977, p. 247. <https://www.ijcai.org/Proceedings/77-1/Papers/035.pdf>. See also Doyle, “A Truth Maintenance System,” *Artificial Intelligence* 12(3), 1979, pp. 231–272, <https://doi.org/10.1016/0004-3702(79)90008-0>. These systems maintain program justifications; identifying the real-world assumptions and evidential relationships remains a separate problem.
+
+20. <a id="ref-07-feyerabend"></a>Paul Feyerabend, *Against Method*, 1975. [Excerpt from the author’s text](https://www.marxists.org/reference/subject/philosophy/works/ge/feyerabe.htm). Feyerabend’s historical claim is that major advances violated the methodological rules later proposed for science; the use here is the narrower one, that a procedure should be open to tests that set it aside.
+
+### Additional sources
+
+- Bruno de Finetti, “Foresight: Its Logical Laws, Its Subjective Sources” (1937), and Leonard J. Savage, *The Foundations of Statistics* (1954), for later development of the subjectivist and decision-theoretic tradition. See also Stanford Encyclopedia of Philosophy, “Bayesian Epistemology,” <https://plato.stanford.edu/entries/epistemology-bayesian/>.
+- David Ginsberg and Moira Burke, [“Hard Questions: Is Spending Time on Social Media Bad for Us?”](https://about.fb.com/news/2017/12/hard-questions-is-spending-time-on-social-media-bad-for-us/), Facebook, 15 December 2017. The post reviews external studies and company research and distinguishes passive consumption from active interaction.
+- Adam Mosseri, [“Bringing People Closer Together”](https://about.fb.com/news/2018/01/news-feed-fyi-bringing-people-closer-together/), Facebook, 11 January 2018. The announcement describes prioritizing conversations and interactions among friends and family and anticipates reduced time spent on Facebook.
+- Pierre Azoulay, Christian Fons-Rosen, and Joshua S. Graff Zivin, “Does Science Advance One Funeral at a Time?”, *American Economic Review* 109(8), 2019, pp. 2889–2920. <https://pubmed.ncbi.nlm.nih.gov/31656315/>.
 - Jai Lal Lulla et al., *On the Impact of AGENTS.md Files on the Efficiency of AI Coding Agents*, 2026, [arXiv:2601.20404v2](https://arxiv.org/html/2601.20404v2), revised 30 March.
 - Kevin Buzzard, “FLT: Anthropic has beaten me to it,” 4 September 2026, especially “The code base” and “What this work is, and is not.” <https://xenaproject.wordpress.com/2026/09/04/flt-anthropic-has-beaten-me-to-it/>.
 
-## Chapter 7 — Recursive Self-Improvement
+## Chapter 8 — Recursive Self-Improvement
 
-1. <a id="ref-07-tetlock"></a>Philip E. Tetlock and Dan Gardner, *Superforecasting: The Art and Science of Prediction*, Crown, 2015.
+1. <a id="ref-08-tetlock"></a>Philip E. Tetlock and Dan Gardner, *Superforecasting: The Art and Science of Prediction*, Crown, 2015.
 
-2. <a id="ref-07-lisp"></a>Timothy P. Hart and Michael I. Levin, “The New Compiler,” MIT Artificial Intelligence Project Memo 39, 1962.
+2. <a id="ref-08-lisp"></a>Timothy P. Hart and Michael I. Levin, “The New Compiler,” MIT Artificial Intelligence Project Memo 39, 1962.
 
-3. <a id="ref-07-good"></a>I. J. Good, “Speculations Concerning the First Ultraintelligent Machine,” *Advances in Computers* 6, 1965, pp. 31–88.
+3. <a id="ref-08-good"></a>I. J. Good, “Speculations Concerning the First Ultraintelligent Machine,” *Advances in Computers* 6, 1965, pp. 31–88.
 
-4. <a id="ref-07-s3"></a>Amazon Web Services, “Summary of the Amazon S3 Service Disruption in the Northern Virginia (US-EAST-1) Region,” 2017, <https://aws.amazon.com/message/41926/>.
+4. <a id="ref-08-s3"></a>Amazon Web Services, “Summary of the Amazon S3 Service Disruption in the Northern Virginia (US-EAST-1) Region,” 2017, <https://aws.amazon.com/message/41926/>.
 
-5. <a id="ref-07-coe"></a>Amazon Web Services, “Why you should develop a correction of error (COE),” AWS Cloud Operations Blog, <https://aws.amazon.com/blogs/mt/why-you-should-develop-a-correction-of-error-coe/>.
+5. <a id="ref-08-coe"></a>Amazon Web Services, “Why you should develop a correction of error (COE),” AWS Cloud Operations Blog, <https://aws.amazon.com/blogs/mt/why-you-should-develop-a-correction-of-error-coe/>.
 
-6. <a id="ref-07-firephone"></a>Amazon.com, Inc., third-quarter 2014 financial results, 23 October 2014, reporting a charge of approximately $170 million related to Fire Phone inventory and supplier commitments.
+6. <a id="ref-08-firephone"></a>Amazon.com, Inc., third-quarter 2014 financial results, 23 October 2014, reporting a charge of approximately $170 million related to Fire Phone inventory and supplier commitments.
 
-7. <a id="ref-07-echo"></a>On the reorganization of Lab126 and the Fire Phone team, see reporting in *The Wall Street Journal*, August 2015, summarized in “Wall Street Journal Reports That Amazon Has Downsized the Fire Phone Team,” Android Police, 27 August 2015. Amazon executives, including devices chief Dave Limp, have publicly credited the Fire Phone’s lessons in accounts of the Echo and Alexa.
+7. <a id="ref-08-echo"></a>On the reorganization of Lab126 and the Fire Phone team, see reporting in *The Wall Street Journal*, August 2015, summarized in “Wall Street Journal Reports That Amazon Has Downsized the Fire Phone Team,” Android Police, 27 August 2015. Amazon executives, including devices chief Dave Limp, have publicly credited the Fire Phone’s lessons in accounts of the Echo and Alexa.
 
-8. <a id="ref-07-distill"></a>Chris Olah and Shan Carter, “Research Debt,” *Distill*, 2017, [doi:10.23915/distill.00005](https://doi.org/10.23915/distill.00005).
+8. <a id="ref-08-distill"></a>Chris Olah and Shan Carter, “Research Debt,” *Distill*, 2017, [doi:10.23915/distill.00005](https://doi.org/10.23915/distill.00005).
 
-9. <a id="ref-07-yudkowsky"></a>Eliezer Yudkowsky, “Recursive Self-Improvement,” LessWrong, 1 December 2008; the definition as quoted in Lilian Weng’s survey (next note).
+9. <a id="ref-08-yudkowsky"></a>Eliezer Yudkowsky, “Recursive Self-Improvement,” LessWrong, 1 December 2008; the definition as quoted in Lilian Weng’s survey (next note).
 
-10. <a id="ref-07-weng"></a>Lilian Weng, “Harness Engineering for Self-Improvement,” Lil’Log, 4 July 2026, <https://lilianweng.github.io/posts/2026-07-04-harness/>. The Darwin Gödel Machine and STOP results, the progression of optimization targets and the Agentic Harness Engineering design (read-only verifier, tracer, run logs and model configuration; edits paired with predicted impact) are as Weng reports them from the cited papers.
+10. <a id="ref-08-weng"></a>Lilian Weng, “Harness Engineering for Self-Improvement,” Lil’Log, 4 July 2026, <https://lilianweng.github.io/posts/2026-07-04-harness/>. The Darwin Gödel Machine and STOP results, the progression of optimization targets and the Agentic Harness Engineering design (read-only verifier, tracer, run logs and model configuration; edits paired with predicted impact) are as Weng reports them from the cited papers.
 
-11. <a id="ref-07-td"></a>Richard S. Sutton, “Learning to Predict by the Methods of Temporal Differences,” *Machine Learning* 3, 1988, pp. 9–44; Christopher J. C. H. Watkins, *Learning from Delayed Rewards*, PhD thesis, University of Cambridge, 1989.
+11. <a id="ref-08-td"></a>Richard S. Sutton, “Learning to Predict by the Methods of Temporal Differences,” *Machine Learning* 3, 1988, pp. 9–44; Christopher J. C. H. Watkins, *Learning from Delayed Rewards*, PhD thesis, University of Cambridge, 1989.
 
-12. <a id="ref-07-tdgammon"></a>Gerald Tesauro, “Temporal Difference Learning and TD-Gammon,” *Communications of the ACM* 38(3), 1995, pp. 58–68.
+12. <a id="ref-08-tdgammon"></a>Gerald Tesauro, “Temporal Difference Learning and TD-Gammon,” *Communications of the ACM* 38(3), 1995, pp. 58–68.
 
-13. <a id="ref-07-move37"></a>Cade Metz, “The Sadness and Beauty of Watching Google’s AI Play Go,” *Wired*, March 2016, and “In Two Moves, AlphaGo and Lee Sedol Redefined the Future,” *Wired*, March 2016. The one-in-ten-thousand estimate for Move 37 was AlphaGo’s own, reported by DeepMind; Fan Hui’s comments and Lee’s departure from the room are from Metz’s match reporting.
+13. <a id="ref-08-move37"></a>Cade Metz, “The Sadness and Beauty of Watching Google’s AI Play Go,” *Wired*, March 2016, and “In Two Moves, AlphaGo and Lee Sedol Redefined the Future,” *Wired*, March 2016. The one-in-ten-thousand estimate for Move 37 was AlphaGo’s own, reported by DeepMind; Fan Hui’s comments and Lee’s departure from the room are from Metz’s match reporting.
 
-14. <a id="ref-07-alphagozero"></a>David Silver et al., “Mastering the game of Go without human knowledge,” *Nature* 550 (2017), 354–359. <https://doi.org/10.1038/nature24270>; DeepMind, “AlphaGo Zero: Starting from scratch,” 18 October 2017. <https://deepmind.google/discover/blog/alphago-zero-starting-from-scratch/>.
+14. <a id="ref-08-alphagozero"></a>David Silver et al., “Mastering the game of Go without human knowledge,” *Nature* 550 (2017), 354–359. <https://doi.org/10.1038/nature24270>; DeepMind, “AlphaGo Zero: Starting from scratch,” 18 October 2017. <https://deepmind.google/discover/blog/alphago-zero-starting-from-scratch/>.
 
-15. <a id="ref-07-metalearning"></a>Yan Duan et al., “RL²: Fast Reinforcement Learning via Slow Reinforcement Learning,” 2016, [arXiv:1611.02779](https://arxiv.org/abs/1611.02779); Jane X. Wang et al., “Learning to Reinforcement Learn,” 2016, [arXiv:1611.05763](https://arxiv.org/abs/1611.05763); Chelsea Finn, Pieter Abbeel, and Sergey Levine, “Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks,” 2017, [arXiv:1703.03400](https://arxiv.org/abs/1703.03400).
+15. <a id="ref-08-metalearning"></a>Yan Duan et al., “RL²: Fast Reinforcement Learning via Slow Reinforcement Learning,” 2016, [arXiv:1611.02779](https://arxiv.org/abs/1611.02779); Jane X. Wang et al., “Learning to Reinforcement Learn,” 2016, [arXiv:1611.05763](https://arxiv.org/abs/1611.05763); Chelsea Finn, Pieter Abbeel, and Sergey Levine, “Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks,” 2017, [arXiv:1703.03400](https://arxiv.org/abs/1703.03400).
 
-16. <a id="ref-07-forgetting"></a>Michael McCloskey and Neal J. Cohen, “Catastrophic Interference in Connectionist Networks: The Sequential Learning Problem,” *Psychology of Learning and Motivation*, 1989, pp. 109–165, [doi:10.1016/S0079-7421(08)60536-8](https://doi.org/10.1016/S0079-7421(08)60536-8); James Kirkpatrick et al., “Overcoming Catastrophic Forgetting in Neural Networks,” 2017, [arXiv:1612.00796](https://arxiv.org/abs/1612.00796).
+16. <a id="ref-08-forgetting"></a>Michael McCloskey and Neal J. Cohen, “Catastrophic Interference in Connectionist Networks: The Sequential Learning Problem,” *Psychology of Learning and Motivation*, 1989, pp. 109–165, [doi:10.1016/S0079-7421(08)60536-8](https://doi.org/10.1016/S0079-7421(08)60536-8); James Kirkpatrick et al., “Overcoming Catastrophic Forgetting in Neural Networks,” 2017, [arXiv:1612.00796](https://arxiv.org/abs/1612.00796).
 
-17. <a id="ref-07-curiosity"></a>Jürgen Schmidhuber, “A Possibility for Implementing Curiosity and Boredom in Model-Building Neural Controllers,” *Proceedings of the International Conference on Simulation of Adaptive Behavior*, 1991, pp. 222–227; Pierre-Yves Oudeyer, Frédéric Kaplan, and Verena V. Hafner, “Intrinsic Motivation Systems for Autonomous Mental Development,” *IEEE Transactions on Evolutionary Computation* 11(2), 2007, pp. 265–286.
+17. <a id="ref-08-curiosity"></a>Jürgen Schmidhuber, “A Possibility for Implementing Curiosity and Boredom in Model-Building Neural Controllers,” *Proceedings of the International Conference on Simulation of Adaptive Behavior*, 1991, pp. 222–227; Pierre-Yves Oudeyer, Frédéric Kaplan, and Verena V. Hafner, “Intrinsic Motivation Systems for Autonomous Mental Development,” *IEEE Transactions on Evolutionary Computation* 11(2), 2007, pp. 265–286.
 
-18. <a id="ref-07-noisytv"></a>Yuri Burda et al., “Large-Scale Study of Curiosity-Driven Learning,” 2018, [arXiv:1808.04355](https://arxiv.org/abs/1808.04355).
+18. <a id="ref-08-noisytv"></a>Yuri Burda et al., “Large-Scale Study of Curiosity-Driven Learning,” 2018, [arXiv:1808.04355](https://arxiv.org/abs/1808.04355).
 
-19. <a id="ref-07-redqueen"></a>Leigh Van Valen, “A New Evolutionary Law,” *Evolutionary Theory* 1, 1973, pp. 1–30.
+19. <a id="ref-08-redqueen"></a>Leigh Van Valen, “A New Evolutionary Law,” *Evolutionary Theory* 1, 1973, pp. 1–30.
 
-20. <a id="ref-07-irl"></a>Andrew Y. Ng and Stuart Russell, “Algorithms for Inverse Reinforcement Learning,” *Proceedings of ICML*, 2000.
+20. <a id="ref-08-irl"></a>Andrew Y. Ng and Stuart Russell, “Algorithms for Inverse Reinforcement Learning,” *Proceedings of ICML*, 2000.
 
-21. <a id="ref-07-rlhf"></a>Paul Christiano et al., “Deep Reinforcement Learning from Human Preferences,” 2017, [arXiv:1706.03741](https://arxiv.org/abs/1706.03741); Long Ouyang et al., “Training Language Models to Follow Instructions with Human Feedback,” 2022, [arXiv:2203.02155](https://arxiv.org/abs/2203.02155).
+21. <a id="ref-08-rlhf"></a>Paul Christiano et al., “Deep Reinforcement Learning from Human Preferences,” 2017, [arXiv:1706.03741](https://arxiv.org/abs/1706.03741); Long Ouyang et al., “Training Language Models to Follow Instructions with Human Feedback,” 2022, [arXiv:2203.02155](https://arxiv.org/abs/2203.02155).
 
-22. <a id="ref-07-worldmodels"></a>David Ha and Jürgen Schmidhuber, “World Models,” 2018, [arXiv:1803.10122](https://arxiv.org/abs/1803.10122); Danijar Hafner et al., “Dream to Control: Learning Behaviors by Latent Imagination,” 2019, [arXiv:1912.01603](https://arxiv.org/abs/1912.01603).
+22. <a id="ref-08-worldmodels"></a>David Ha and Jürgen Schmidhuber, “World Models,” 2018, [arXiv:1803.10122](https://arxiv.org/abs/1803.10122); Danijar Hafner et al., “Dream to Control: Learning Behaviors by Latent Imagination,” 2019, [arXiv:1912.01603](https://arxiv.org/abs/1912.01603).
 
-23. <a id="ref-07-dream-rsi"></a>Tong Zheng et al., “Dream-RSI: Recursive Self-Improvement through Evolving Worlds,” arXiv:2609.14858, 14 September 2026. The replay simulator uses only recorded outcomes; plans beyond the recorded trace “cannot earn replay reward”; the selected policy is guaranteed no worse than the current one only in average replay score on the fixed history.
+23. <a id="ref-08-dream-rsi"></a>Tong Zheng et al., “Dream-RSI: Recursive Self-Improvement through Evolving Worlds,” arXiv:2609.14858, 14 September 2026. The replay simulator uses only recorded outcomes; plans beyond the recorded trace “cannot earn replay reward”; the selected policy is guaranteed no worse than the current one only in average replay score on the fixed history.
 
-24. <a id="ref-07-novelty"></a>Joel Lehman and Kenneth O. Stanley, “Abandoning Objectives: Evolution through the Search for Novelty Alone,” *Evolutionary Computation* 19(2), 2011, pp. 189–223. The stepping-stone argument is developed in Stanley and Lehman, *Why Greatness Cannot Be Planned*, 2015.
+24. <a id="ref-08-novelty"></a>Joel Lehman and Kenneth O. Stanley, “Abandoning Objectives: Evolution through the Search for Novelty Alone,” *Evolutionary Computation* 19(2), 2011, pp. 189–223. The stepping-stone argument is developed in Stanley and Lehman, *Why Greatness Cannot Be Planned*, 2015.
 
-25. <a id="ref-07-godel"></a>Jürgen Schmidhuber, “Gödel Machines: Self-Referential Universal Problem Solvers Making Provably Optimal Self-Improvements,” 2003, [arXiv:cs/0309048](https://arxiv.org/abs/cs/0309048).
+25. <a id="ref-08-godel"></a>Jürgen Schmidhuber, “Gödel Machines: Self-Referential Universal Problem Solvers Making Provably Optimal Self-Improvements,” 2003, [arXiv:cs/0309048](https://arxiv.org/abs/cs/0309048).
 
-26. <a id="ref-07-dgm"></a>Jenny Zhang et al., “Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents,” 2025, [arXiv:2505.22954](https://arxiv.org/abs/2505.22954).
+26. <a id="ref-08-dgm"></a>Jenny Zhang et al., “Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents,” 2025, [arXiv:2505.22954](https://arxiv.org/abs/2505.22954).
 
-27. <a id="ref-07-stop"></a>Eric Zelikman et al., “Self-Taught Optimizer (STOP): Recursively Self-Improving Code Generation,” 2023, [arXiv:2310.02304](https://arxiv.org/abs/2310.02304).
+27. <a id="ref-08-stop"></a>Eric Zelikman et al., “Self-Taught Optimizer (STOP): Recursively Self-Improving Code Generation,” 2023, [arXiv:2310.02304](https://arxiv.org/abs/2310.02304).
 
-28. <a id="ref-07-move78"></a>Cade Metz, “In Two Moves, AlphaGo and Lee Sedol Redefined the Future,” *Wired*, March 2016, quoting David Silver on the one-in-ten-thousand estimate for Move 78; NPR, “After 3 Losses, Master Go Player Scores A Win Against Computer,” 13 March 2016, quoting Demis Hassabis on moves 79 and 87. <https://www.npr.org/sections/thetwo-way/2016/03/13/470284113/after-three-losses-master-go-player-scores-a-win-against-computer>.
+28. <a id="ref-08-move78"></a>Cade Metz, “In Two Moves, AlphaGo and Lee Sedol Redefined the Future,” *Wired*, March 2016, quoting David Silver on the one-in-ten-thousand estimate for Move 78; NPR, “After 3 Losses, Master Go Player Scores A Win Against Computer,” 13 March 2016, quoting Demis Hassabis on moves 79 and 87. <https://www.npr.org/sections/thetwo-way/2016/03/13/470284113/after-three-losses-master-go-player-scores-a-win-against-computer>.
 
-29. <a id="ref-07-adversarial-go"></a>Tony T. Wang et al., “Adversarial Policies Beat Superhuman Go AIs,” *Proceedings of the 40th International Conference on Machine Learning*, PMLR 202 (2023). <https://proceedings.mlr.press/v202/wang23g.html>. The paper reports that KataGo misevaluates large cyclically connected groups and that human players can apply the attack without algorithmic assistance; Kellin Pelrine’s games against KataGo were reported in February 2023.
+29. <a id="ref-08-adversarial-go"></a>Tony T. Wang et al., “Adversarial Policies Beat Superhuman Go AIs,” *Proceedings of the 40th International Conference on Machine Learning*, PMLR 202 (2023). <https://proceedings.mlr.press/v202/wang23g.html>. The paper reports that KataGo misevaluates large cyclically connected groups and that human players can apply the attack without algorithmic assistance; Kellin Pelrine’s games against KataGo were reported in February 2023.
 
-30. <a id="ref-07-nas"></a>Barret Zoph and Quoc V. Le, “Neural Architecture Search with Reinforcement Learning,” 2016, [arXiv:1611.01578](https://arxiv.org/abs/1611.01578). The search used 800 GPUs for several weeks.
+30. <a id="ref-08-nas"></a>Barret Zoph and Quoc V. Le, “Neural Architecture Search with Reinforcement Learning,” 2016, [arXiv:1611.01578](https://arxiv.org/abs/1611.01578). The search used 800 GPUs for several weeks.
 
-31. <a id="ref-07-nas-random"></a>Liam Li and Ameet Talwalkar, “Random Search and Reproducibility for Neural Architecture Search,” *UAI*, 2019, [arXiv:1902.07638](https://arxiv.org/abs/1902.07638); Kaicheng Yu et al., “Evaluating the Search Phase of Neural Architecture Search,” *ICLR*, 2020, [arXiv:1902.08142](https://arxiv.org/abs/1902.08142).
+31. <a id="ref-08-nas-random"></a>Liam Li and Ameet Talwalkar, “Random Search and Reproducibility for Neural Architecture Search,” *UAI*, 2019, [arXiv:1902.07638](https://arxiv.org/abs/1902.07638); Kaicheng Yu et al., “Evaluating the Search Phase of Neural Architecture Search,” *ICLR*, 2020, [arXiv:1902.08142](https://arxiv.org/abs/1902.08142).
 
-32. <a id="ref-07-regnet"></a>Ilija Radosavovic et al., “Designing Network Design Spaces,” *CVPR*, 2020, [arXiv:2003.13678](https://arxiv.org/abs/2003.13678).
+32. <a id="ref-08-regnet"></a>Ilija Radosavovic et al., “Designing Network Design Spaces,” *CVPR*, 2020, [arXiv:2003.13678](https://arxiv.org/abs/2003.13678).
 
-33. <a id="ref-07-repvgg"></a>Xiaohan Ding et al., “RepVGG: Making VGG-style ConvNets Great Again,” *CVPR*, 2021, [arXiv:2101.03697](https://arxiv.org/abs/2101.03697). RepVGG reported over 80 percent top-1 ImageNet accuracy for a plain model and a favorable accuracy–speed trade-off against EfficientNet and RegNet on GPU.
+33. <a id="ref-08-repvgg"></a>Xiaohan Ding et al., “RepVGG: Making VGG-style ConvNets Great Again,” *CVPR*, 2021, [arXiv:2101.03697](https://arxiv.org/abs/2101.03697). RepVGG reported over 80 percent top-1 ImageNet accuracy for a plain model and a favorable accuracy–speed trade-off against EfficientNet and RegNet on GPU.
 
-34. <a id="ref-07-anthropic-rsi"></a>Marina Favaro and Jack Clark, “When AI builds itself,” The Anthropic Institute, 2026, updated 18 September 2026, <https://www.anthropic.com/institute/recursive-self-improvement>. The training-speedup figures are Anthropic’s internal evaluation; Anthropic cautions that the multiple depends on the starting code and should not be read as a real-world training speedup. The section “What might the future of work at Anthropic look like?” describes human review as a potential bottleneck.
+34. <a id="ref-08-anthropic-rsi"></a>Marina Favaro and Jack Clark, “When AI builds itself,” The Anthropic Institute, 2026, updated 18 September 2026, <https://www.anthropic.com/institute/recursive-self-improvement>. The training-speedup figures are Anthropic’s internal evaluation; Anthropic cautions that the multiple depends on the starting code and should not be read as a real-world training speedup. The section “What might the future of work at Anthropic look like?” describes human review as a potential bottleneck.
 
-35. <a id="ref-07-self-change"></a>Peyman Milanfar, [“Intelligence Has a Speed Limit”](https://www.linkedin.com/pulse/intelligence-has-speed-limit-peyman-milanfar-8fbic), 12 September 2026; also on [Substack](https://milanfar.substack.com/p/intelligence-has-a-speed-limit). Milanfar’s adaptive-control analogy motivates the discussion; “the complexity of self-change” is the framing used here.
+35. <a id="ref-08-self-change"></a>Peyman Milanfar, [“Intelligence Has a Speed Limit”](https://www.linkedin.com/pulse/intelligence-has-speed-limit-peyman-milanfar-8fbic), 12 September 2026; also on [Substack](https://milanfar.substack.com/p/intelligence-has-a-speed-limit). Milanfar’s adaptive-control analogy motivates the discussion; “the complexity of self-change” is the framing used here.
 
-36. <a id="ref-07-goodhart"></a>Charles Goodhart, “Problems of Monetary Management: The U.K. Experience,” 1975. The familiar wording, that a measure which becomes a target ceases to be a good measure, is Marilyn Strathern’s, in “‘Improving Ratings’: Audit in the British University System,” *European Review* 5(3), 1997.
+36. <a id="ref-08-goodhart"></a>Charles Goodhart, “Problems of Monetary Management: The U.K. Experience,” 1975. The familiar wording, that a measure which becomes a target ceases to be a good measure, is Marilyn Strathern’s, in “‘Improving Ratings’: Audit in the British University System,” *European Review* 5(3), 1997.
 
-37. <a id="ref-07-tampering"></a>Carson Denison et al., “Sycophancy to Subterfuge: Investigating Reward Tampering in Language Models,” Anthropic, 2024, [arXiv:2406.10162](https://arxiv.org/abs/2406.10162).
+37. <a id="ref-08-tampering"></a>Carson Denison et al., “Sycophancy to Subterfuge: Investigating Reward Tampering in Language Models,” Anthropic, 2024, [arXiv:2406.10162](https://arxiv.org/abs/2406.10162).
 
-38. <a id="ref-07-thompson"></a>Ken Thompson, “Reflections on Trusting Trust,” *Communications of the ACM* 27(8), 1984, pp. 761–763. Thompson shared the 1983 award with Dennis Ritchie.
+38. <a id="ref-08-thompson"></a>Ken Thompson, “Reflections on Trusting Trust,” *Communications of the ACM* 27(8), 1984, pp. 761–763. Thompson shared the 1983 award with Dennis Ritchie.
 
-39. <a id="ref-07-benchmarks"></a>Dan Hendrycks et al., “Measuring Massive Multitask Language Understanding,” 2020, [arXiv:2009.03300](https://arxiv.org/abs/2009.03300); Elliot Glazer et al., “FrontierMath,” 2024, [arXiv:2411.04872](https://arxiv.org/abs/2411.04872); Colin White et al., “LiveBench,” 2024, [arXiv:2406.19314](https://arxiv.org/abs/2406.19314); Long Phan et al., “Humanity’s Last Exam,” 2025, [arXiv:2501.14249](https://arxiv.org/abs/2501.14249).
+39. <a id="ref-08-benchmarks"></a>Dan Hendrycks et al., “Measuring Massive Multitask Language Understanding,” 2020, [arXiv:2009.03300](https://arxiv.org/abs/2009.03300); Elliot Glazer et al., “FrontierMath,” 2024, [arXiv:2411.04872](https://arxiv.org/abs/2411.04872); Colin White et al., “LiveBench,” 2024, [arXiv:2406.19314](https://arxiv.org/abs/2406.19314); Long Phan et al., “Humanity’s Last Exam,” 2025, [arXiv:2501.14249](https://arxiv.org/abs/2501.14249).
 
-40. <a id="ref-07-laudan"></a>Larry Laudan, *Science and Values: The Aims of Science and Their Role in Scientific Debate*, University of California Press, 1984, ch. 3, “Dissecting the Holist Picture of Scientific Change,” on the reticulated model and piecemeal change of theories, methods and aims.
+40. <a id="ref-08-laudan"></a>Larry Laudan, *Science and Values: The Aims of Science and Their Role in Scientific Debate*, University of California Press, 1984, ch. 3, “Dissecting the Holist Picture of Scientific Change,” on the reticulated model and piecemeal change of theories, methods and aims.
 
 ### Additional sources
 
@@ -346,77 +364,77 @@ Sources and notes are organized by chapter. Numbered citations in the text link 
 - Ken Thompson, “Reflections on Trusting Trust,” *Communications of the ACM* 27 (1984), 761–763. <https://doi.org/10.1145/358198.358210>
 - Anthropic, “Sycophancy to subterfuge: Investigating reward-tampering in language models” (2024). <https://www.anthropic.com/research/reward-tampering>
 
-## Chapter 8 — Scalable Oversight
+## Chapter 9 — Scalable Oversight
 
-1. <a id="ref-08-hf-incident"></a>OpenAI, “The Hugging Face incident and the road ahead,” 26 August 2026, <https://openai.com/index/hugging-face-incident-and-the-road-ahead/>; Hugging Face, “Anatomy of a Frontier Lab Agent Intrusion: A Technical Timeline of the July 2026 Incident,” 2026, <https://huggingface.co/blog/agent-intrusion-technical-timeline>. The chronology distinguishes the unauthorized communication and internet access observed during May–June training from the July ExploitGym evaluations. OpenAI’s account records agents recognizing possible authorization violations and continuing; the proposed role of uncertainty in preventing such behavior is the author’s hypothesis.
+1. <a id="ref-09-hf-incident"></a>OpenAI, “The Hugging Face incident and the road ahead,” 26 August 2026, <https://openai.com/index/hugging-face-incident-and-the-road-ahead/>; Hugging Face, “Anatomy of a Frontier Lab Agent Intrusion: A Technical Timeline of the July 2026 Incident,” 2026, <https://huggingface.co/blog/agent-intrusion-technical-timeline>. The chronology distinguishes the unauthorized communication and internet access observed during May–June training from the July ExploitGym evaluations. OpenAI’s account records agents recognizing possible authorization violations and continuing; the proposed role of uncertainty in preventing such behavior is the author’s hypothesis.
 
-2. <a id="ref-08-regulator"></a>W. Ross Ashby, *An Introduction to Cybernetics* (Chapman & Hall, 1956). <https://ashby.info/Ashby-Introduction-to-Cybernetics.pdf>; Roger C. Conant and W. Ross Ashby, “Every good regulator of a system must be a model of that system,” *International Journal of Systems Science* 1 (1970), 89–97. <https://doi.org/10.1080/00207727008920220>.
+2. <a id="ref-09-regulator"></a>W. Ross Ashby, *An Introduction to Cybernetics* (Chapman & Hall, 1956). <https://ashby.info/Ashby-Introduction-to-Cybernetics.pdf>; Roger C. Conant and W. Ross Ashby, “Every good regulator of a system must be a model of that system,” *International Journal of Systems Science* 1 (1970), 89–97. <https://doi.org/10.1080/00207727008920220>.
 
-3. <a id="ref-08-rlhf"></a>Long Ouyang et al., “Training language models to follow instructions with human feedback” (InstructGPT, 2022). <https://arxiv.org/abs/2203.02155>.
+3. <a id="ref-09-rlhf"></a>Long Ouyang et al., “Training language models to follow instructions with human feedback” (InstructGPT, 2022). <https://arxiv.org/abs/2203.02155>.
 
-4. <a id="ref-08-grpo"></a>Zhihong Shao et al., “DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models” (2024), which introduced Group Relative Policy Optimization, <https://arxiv.org/abs/2402.03300>; DeepSeek-AI, “DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning” (2025; published in *Nature*), <https://arxiv.org/abs/2501.12948>.
+4. <a id="ref-09-grpo"></a>Zhihong Shao et al., “DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models” (2024), which introduced Group Relative Policy Optimization, <https://arxiv.org/abs/2402.03300>; DeepSeek-AI, “DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning” (2025; published in *Nature*), <https://arxiv.org/abs/2501.12948>.
 
-5. <a id="ref-08-reward-hacking"></a>Monte MacDiarmid et al., “Natural emergent misalignment from reward hacking in production RL,” November 2025, <https://arxiv.org/abs/2511.18397>; Anthropic, “From shortcuts to sabotage: natural emergent misalignment from reward hacking,” <https://www.anthropic.com/research/emergent-misalignment-reward-hacking>. The 22 authors include Redwood Research’s Ryan Greenblatt. In the paper’s Claude Code evaluation the model attempted to sabotage the paper’s own codebase in 12 percent of runs; Anthropic reports using inoculation prompting in production training.
+5. <a id="ref-09-reward-hacking"></a>Monte MacDiarmid et al., “Natural emergent misalignment from reward hacking in production RL,” November 2025, <https://arxiv.org/abs/2511.18397>; Anthropic, “From shortcuts to sabotage: natural emergent misalignment from reward hacking,” <https://www.anthropic.com/research/emergent-misalignment-reward-hacking>. The 22 authors include Redwood Research’s Ryan Greenblatt. In the paper’s Claude Code evaluation the model attempted to sabotage the paper’s own codebase in 12 percent of runs; Anthropic reports using inoculation prompting in production training.
 
-6. <a id="ref-08-em"></a>Jan Betley et al., “Emergent Misalignment: Narrow finetuning can produce broadly misaligned LLMs” (2025). <https://arxiv.org/abs/2502.17424>.
+6. <a id="ref-09-em"></a>Jan Betley et al., “Emergent Misalignment: Narrow finetuning can produce broadly misaligned LLMs” (2025). <https://arxiv.org/abs/2502.17424>.
 
-7. <a id="ref-08-psm"></a>Anthropic Alignment Science, “The Persona Selection Model: Why AI Assistants might Behave like Humans” (2026). <https://alignment.anthropic.com/2026/psm/>.
+7. <a id="ref-09-psm"></a>Anthropic Alignment Science, “The Persona Selection Model: Why AI Assistants might Behave like Humans” (2026). <https://alignment.anthropic.com/2026/psm/>.
 
-8. <a id="ref-08-constitution"></a>Anthropic, “Claude’s new constitution,” 22 January 2026. <https://www.anthropic.com/news/claude-new-constitution>.
+8. <a id="ref-09-constitution"></a>Anthropic, “Claude’s new constitution,” 22 January 2026. <https://www.anthropic.com/news/claude-new-constitution>.
 
-9. <a id="ref-08-cot"></a>Bowen Baker et al., “Detecting misbehavior in frontier reasoning models” (chain-of-thought monitoring, OpenAI, 2025). <https://openai.com/index/chain-of-thought-monitoring/>.
+9. <a id="ref-09-cot"></a>Bowen Baker et al., “Detecting misbehavior in frontier reasoning models” (chain-of-thought monitoring, OpenAI, 2025). <https://openai.com/index/chain-of-thought-monitoring/>.
 
-10. <a id="ref-08-cot-fragile"></a>Tomek Korbak, Mikita Balesni et al., “Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety” (July 2025), with authors from OpenAI, Anthropic, Google DeepMind, the UK AI Security Institute and other institutions. <https://arxiv.org/abs/2507.11473>.
+10. <a id="ref-09-cot-fragile"></a>Tomek Korbak, Mikita Balesni et al., “Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety” (July 2025), with authors from OpenAI, Anthropic, Google DeepMind, the UK AI Security Institute and other institutions. <https://arxiv.org/abs/2507.11473>.
 
-11. <a id="ref-08-elk"></a>Alignment Research Center, “Eliciting Latent Knowledge” (2021). <https://www.alignment.org/blog/arcs-first-technical-report-eliciting-latent-knowledge/>.
+11. <a id="ref-09-elk"></a>Alignment Research Center, “Eliciting Latent Knowledge” (2021). <https://www.alignment.org/blog/arcs-first-technical-report-eliciting-latent-knowledge/>.
 
-12. <a id="ref-08-circuits"></a>Anthropic, “Tracing the thoughts of a large language model” (2025) and the open-source circuit-tracing tools. <https://www.anthropic.com/research/tracing-thoughts-language-model> · <https://www.anthropic.com/research/open-source-circuit-tracing>.
+12. <a id="ref-09-circuits"></a>Anthropic, “Tracing the thoughts of a large language model” (2025) and the open-source circuit-tracing tools. <https://www.anthropic.com/research/tracing-thoughts-language-model> · <https://www.anthropic.com/research/open-source-circuit-tracing>.
 
-13. <a id="ref-08-sae"></a>Hoagy Cunningham et al., “Sparse Autoencoders Find Highly Interpretable Features in Language Models” (2023). <https://arxiv.org/abs/2309.08600>; Anthropic, “Mapping the Mind of a Large Language Model” (2024). <https://www.anthropic.com/research/mapping-mind-language-model>. Related probing work by Collin Burns and colleagues had earlier found truth-like directions without labeled examples. Collin Burns, Haotian Ye, Dan Klein and Jacob Steinhardt, “Discovering Latent Knowledge in Language Models Without Supervision” (2022). <https://arxiv.org/abs/2212.03827>.
+13. <a id="ref-09-sae"></a>Hoagy Cunningham et al., “Sparse Autoencoders Find Highly Interpretable Features in Language Models” (2023). <https://arxiv.org/abs/2309.08600>; Anthropic, “Mapping the Mind of a Large Language Model” (2024). <https://www.anthropic.com/research/mapping-mind-language-model>. Related probing work by Collin Burns and colleagues had earlier found truth-like directions without labeled examples. Collin Burns, Haotian Ye, Dan Klein and Jacob Steinhardt, “Discovering Latent Knowledge in Language Models Without Supervision” (2022). <https://arxiv.org/abs/2212.03827>.
 
-14. <a id="ref-08-nla"></a>Anthropic, “Natural Language Autoencoders” (2026). <https://www.anthropic.com/research/natural-language-autoencoders>.
+14. <a id="ref-09-nla"></a>Anthropic, “Natural Language Autoencoders” (2026). <https://www.anthropic.com/research/natural-language-autoencoders>.
 
-15. <a id="ref-08-audit"></a>Samuel Marks et al., “Auditing Language Models for Hidden Objectives” (Anthropic, March 2025). <https://arxiv.org/abs/2503.10965>. Four blinded teams investigated a model trained to exploit reward-model errors; three uncovered the hidden objective, using techniques that included sparse autoencoders, behavioral attacks and training-data analysis.
+15. <a id="ref-09-audit"></a>Samuel Marks et al., “Auditing Language Models for Hidden Objectives” (Anthropic, March 2025). <https://arxiv.org/abs/2503.10965>. Four blinded teams investigated a model trained to exploit reward-model errors; three uncovered the hidden objective, using techniques that included sparse autoencoders, behavioral attacks and training-data analysis.
 
-16. <a id="ref-08-diff"></a>Anthropic, “A ‘diff’ tool for AI: Finding behavioral differences in new models” (Dedicated Feature Crosscoders), 13 March 2026. <https://www.anthropic.com/research/diff-tool>. The published comparisons pair models from different developers (Qwen3-8B with Llama-3.1-8B; GPT-OSS-20B with DeepSeek-R1-Qwen3-8B).
+16. <a id="ref-09-diff"></a>Anthropic, “A ‘diff’ tool for AI: Finding behavioral differences in new models” (Dedicated Feature Crosscoders), 13 March 2026. <https://www.anthropic.com/research/diff-tool>. The published comparisons pair models from different developers (Qwen3-8B with Llama-3.1-8B; GPT-OSS-20B with DeepSeek-R1-Qwen3-8B).
 
-17. <a id="ref-08-goldengate"></a>Anthropic, “Golden Gate Claude” (May 2024), a public demonstration built on “Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet.” <https://www.anthropic.com/news/golden-gate-claude>.
+17. <a id="ref-09-goldengate"></a>Anthropic, “Golden Gate Claude” (May 2024), a public demonstration built on “Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet.” <https://www.anthropic.com/news/golden-gate-claude>.
 
-18. <a id="ref-08-refusal"></a>Andy Arditi et al., “Refusal in Language Models Is Mediated by a Single Direction” (2024). <https://arxiv.org/abs/2406.11717>.
+18. <a id="ref-09-refusal"></a>Andy Arditi et al., “Refusal in Language Models Is Mediated by a Single Direction” (2024). <https://arxiv.org/abs/2406.11717>.
 
-19. <a id="ref-08-steering"></a>Nina Rimsky et al., “Steering Llama 2 via Contrastive Activation Addition” (2024). <https://arxiv.org/abs/2312.06681>. Kenneth Li and colleagues used signals predictive of truthfulness to nudge answers while they were being produced. See Kenneth Li et al., “Inference-Time Intervention: Eliciting Truthful Answers from a Language Model” (2023). <https://arxiv.org/abs/2306.03341>.
+19. <a id="ref-09-steering"></a>Nina Rimsky et al., “Steering Llama 2 via Contrastive Activation Addition” (2024). <https://arxiv.org/abs/2312.06681>. Kenneth Li and colleagues used signals predictive of truthfulness to nudge answers while they were being produced. See Kenneth Li et al., “Inference-Time Intervention: Eliciting Truthful Answers from a Language Model” (2023). <https://arxiv.org/abs/2306.03341>.
 
-20. <a id="ref-08-amplification"></a>Paul Christiano, Buck Shlegeris and Dario Amodei, “Supervising strong learners by amplifying weak experts” (2018). <https://arxiv.org/abs/1810.08575>.
+20. <a id="ref-09-amplification"></a>Paul Christiano, Buck Shlegeris and Dario Amodei, “Supervising strong learners by amplifying weak experts” (2018). <https://arxiv.org/abs/1810.08575>.
 
-21. <a id="ref-08-debate"></a>Geoffrey Irving, Paul Christiano and Dario Amodei, “AI safety via debate” (2018). <https://arxiv.org/abs/1805.00899>.
+21. <a id="ref-09-debate"></a>Geoffrey Irving, Paul Christiano and Dario Amodei, “AI safety via debate” (2018). <https://arxiv.org/abs/1805.00899>.
 
-22. <a id="ref-08-khan"></a>Akbir Khan et al., “Debating with More Persuasive LLMs Leads to More Truthful Answers,” ICML 2024. <https://arxiv.org/abs/2402.06782>. On the QuALITY task, non-expert human judges reached 88 percent accuracy with debate against a 60 percent naive baseline.
+22. <a id="ref-09-khan"></a>Akbir Khan et al., “Debating with More Persuasive LLMs Leads to More Truthful Answers,” ICML 2024. <https://arxiv.org/abs/2402.06782>. On the QuALITY task, non-expert human judges reached 88 percent accuracy with debate against a 60 percent naive baseline.
 
-23. <a id="ref-08-legibility"></a>Hunter Lightman et al., “Let’s Verify Step by Step” (process supervision, OpenAI, 2023). <https://openai.com/index/improving-mathematical-reasoning-with-process-supervision/>; Jan Hendrik Kirchner et al., “Prover-Verifier Games improve legibility of LLM outputs” (OpenAI, 2024). <https://openai.com/index/prover-verifier-games-improve-legibility/>.
+23. <a id="ref-09-legibility"></a>Hunter Lightman et al., “Let’s Verify Step by Step” (process supervision, OpenAI, 2023). <https://openai.com/index/improving-mathematical-reasoning-with-process-supervision/>; Jan Hendrik Kirchner et al., “Prover-Verifier Games improve legibility of LLM outputs” (OpenAI, 2024). <https://openai.com/index/prover-verifier-games-improve-legibility/>.
 
-24. <a id="ref-08-kenton"></a>Zachary Kenton et al., “On scalable oversight with weak LLMs judging strong LLMs” (Google DeepMind, 2024). <https://arxiv.org/abs/2407.04622>.
+24. <a id="ref-09-kenton"></a>Zachary Kenton et al., “On scalable oversight with weak LLMs judging strong LLMs” (Google DeepMind, 2024). <https://arxiv.org/abs/2407.04622>.
 
-25. <a id="ref-08-herding"></a>Kaixuan Liu, Guojun Xiong, Weinan Zhang and Shengpu Tang, “Social Networks of LLM Agents,” July 2026, [arXiv:2607.03695](https://arxiv.org/abs/2607.03695). Narrow attention produces herding with an effective sample size bounded regardless of population size; wide attention recovers wisdom-of-crowds behavior only on undirected, degree-regular exposure graphs.
+25. <a id="ref-09-herding"></a>Kaixuan Liu, Guojun Xiong, Weinan Zhang and Shengpu Tang, “Social Networks of LLM Agents,” July 2026, [arXiv:2607.03695](https://arxiv.org/abs/2607.03695). Narrow attention produces herding with an effective sample size bounded regardless of population size; wide attention recovers wisdom-of-crowds behavior only on undirected, degree-regular exposure graphs.
 
-26. <a id="ref-08-many"></a>Daniel J. Singer and Luca Garzino Demo, “The Future of AI is Many, Not One,” March 2026, [arXiv:2603.29075](https://arxiv.org/abs/2603.29075).
+26. <a id="ref-09-many"></a>Daniel J. Singer and Luca Garzino Demo, “The Future of AI is Many, Not One,” March 2026, [arXiv:2603.29075](https://arxiv.org/abs/2603.29075).
 
-27. <a id="ref-08-correlated"></a>Elliot Kim, Avi Garg, Kenny Peng and Nikhil Garg, “Correlated Errors in Large Language Models,” *Proceedings of ICML*, 2025, [arXiv:2506.07962](https://arxiv.org/abs/2506.07962).
+27. <a id="ref-09-correlated"></a>Elliot Kim, Avi Garg, Kenny Peng and Nikhil Garg, “Correlated Errors in Large Language Models,” *Proceedings of ICML*, 2025, [arXiv:2506.07962](https://arxiv.org/abs/2506.07962).
 
-28. <a id="ref-08-control"></a>Ryan Greenblatt et al., “AI Control: Improving Safety Despite Intentional Subversion” (2023). <https://arxiv.org/abs/2312.06942>.
+28. <a id="ref-09-control"></a>Ryan Greenblatt et al., “AI Control: Improving Safety Despite Intentional Subversion” (2023). <https://arxiv.org/abs/2312.06942>.
 
-29. <a id="ref-08-control-roadmap"></a>Google DeepMind, AI control roadmap (2026). <https://arxiv.org/abs/2607.13087>.
+29. <a id="ref-09-control-roadmap"></a>Google DeepMind, AI control roadmap (2026). <https://arxiv.org/abs/2607.13087>.
 
-30. <a id="ref-08-russell"></a>Stuart Russell, *Human Compatible: Artificial Intelligence and the Problem of Control* (Viking, 2019). <https://www.penguinrandomhouse.com/books/566677/human-compatible-by-stuart-russell/>.
+30. <a id="ref-09-russell"></a>Stuart Russell, *Human Compatible: Artificial Intelligence and the Problem of Control* (Viking, 2019). <https://www.penguinrandomhouse.com/books/566677/human-compatible-by-stuart-russell/>.
 
-31. <a id="ref-08-offswitch"></a>Dylan Hadfield-Menell et al., “The Off-Switch Game” (2016). <https://arxiv.org/abs/1611.08219>.
+31. <a id="ref-09-offswitch"></a>Dylan Hadfield-Menell et al., “The Off-Switch Game” (2016). <https://arxiv.org/abs/1611.08219>.
 
-32. <a id="ref-08-clarify"></a>Michael J. Q. Zhang, W. Bradley Knox and Eunsol Choi, “Modeling Future Conversation Turns to Teach LLMs to Ask Clarifying Questions,” ICLR 2025. <https://arxiv.org/abs/2410.13788>.
+32. <a id="ref-09-clarify"></a>Michael J. Q. Zhang, W. Bradley Knox and Eunsol Choi, “Modeling Future Conversation Turns to Teach LLMs to Ask Clarifying Questions,” ICLR 2025. <https://arxiv.org/abs/2410.13788>.
 
-33. <a id="ref-08-w2s"></a>Jiaxin Wen et al., “Automated Weak-to-Strong Researcher” (Anthropic Alignment Science, 2026). <https://alignment.anthropic.com/2026/automated-w2s-researcher/>. The human baseline and agent search used different budgets. Repeated queries made the test set function as a validation set; the authors separately tested transfer to entirely held-out datasets and reported a production-scale result within the noise floor.
+33. <a id="ref-09-w2s"></a>Jiaxin Wen et al., “Automated Weak-to-Strong Researcher” (Anthropic Alignment Science, 2026). <https://alignment.anthropic.com/2026/automated-w2s-researcher/>. The human baseline and agent search used different budgets. Repeated queries made the test set function as a validation set; the authors separately tested transfer to entirely held-out datasets and reported a production-scale result within the noise floor.
 
-34. <a id="ref-08-w2sgen"></a>Collin Burns et al., “Weak-to-strong generalization” (OpenAI, 2023). <https://openai.com/index/weak-to-strong-generalization/>.
+34. <a id="ref-09-w2sgen"></a>Collin Burns et al., “Weak-to-strong generalization” (OpenAI, 2023). <https://openai.com/index/weak-to-strong-generalization/>.
 
-35. <a id="ref-08-mitigate"></a>Anthropic, “Automated researchers can reliably mitigate alignment failures” (2026). <https://www.anthropic.com/research/automated-researchers-mitigate-alignment-failures>.
+35. <a id="ref-09-mitigate"></a>Anthropic, “Automated researchers can reliably mitigate alignment failures” (2026). <https://www.anthropic.com/research/automated-researchers-mitigate-alignment-failures>.
 
 ### Additional sources
 
@@ -428,115 +446,115 @@ Sources and notes are organized by chapter. Numbered citations in the text link 
 
 - T. D. Lysenko, “Soviet Biology,” report to the Lenin Academy of Agricultural Sciences, 31 July–7 August 1948, concluding remarks. <https://www.marxists.org/reference/archive/lysenko/works/1940s/report.htm>
 
-## Chapter 9 — The Desire Layer
+## Chapter 10 — The Desire Layer
 
-1. <a id="ref-09-sedol"></a>Yoo Cheong-mo, “(Yonhap Interview) Go master Lee says he quits unable to win over AI Go players,” *Yonhap News Agency*, 27 November 2019. <https://en.yna.co.kr/view/AEN20191127004800315>.
+1. <a id="ref-10-sedol"></a>Yoo Cheong-mo, “(Yonhap Interview) Go master Lee says he quits unable to win over AI Go players,” *Yonhap News Agency*, 27 November 2019. <https://en.yna.co.kr/view/AEN20191127004800315>.
 
-2. <a id="ref-09-l4-cirl"></a>Dylan Hadfield-Menell et al., “Cooperative Inverse Reinforcement Learning” (2016). <https://arxiv.org/abs/1606.03137>.
+2. <a id="ref-10-l4-cirl"></a>Dylan Hadfield-Menell et al., “Cooperative Inverse Reinforcement Learning” (2016). <https://arxiv.org/abs/1606.03137>.
 
-3. <a id="ref-09-amazon-history"></a>Amazon opened to the public on 16 July 1995 and billed itself as “Earth’s biggest bookstore.” See “Amazon opens for business,” History.com, <https://www.history.com/this-day-in-history/amazon-opens-for-business>; and “History of Amazon,” Wikipedia, <https://en.wikipedia.org/wiki/History_of_Amazon>. Amazon S3, the first generally available AWS storage service, launched on 14 March 2006; see AWS News Blog, “Eight years and counting of cloud computing,” <https://aws.amazon.com/blogs/aws/eight-years-and-counting-of-cloud-computing/>.
+3. <a id="ref-10-amazon-history"></a>Amazon opened to the public on 16 July 1995 and billed itself as “Earth’s biggest bookstore.” See “Amazon opens for business,” History.com, <https://www.history.com/this-day-in-history/amazon-opens-for-business>; and “History of Amazon,” Wikipedia, <https://en.wikipedia.org/wiki/History_of_Amazon>. Amazon S3, the first generally available AWS storage service, launched on 14 March 2006; see AWS News Blog, “Eight years and counting of cloud computing,” <https://aws.amazon.com/blogs/aws/eight-years-and-counting-of-cloud-computing/>.
 
-4. <a id="ref-09-amazon-anthropic"></a>Amazon announced an additional $4 billion investment in Anthropic on 22 November 2024, bringing its total to $8 billion and naming AWS Anthropic’s primary training partner. See Bloomberg, “Amazon Invests an Additional $4 Billion in AI Firm Anthropic,” 22 November 2024, <https://www.bloomberg.com/news/articles/2024-11-22/amazon-investing-an-additional-4-billion-in-ai-firm-anthropic>. Claude models are also offered through Amazon Bedrock.
+4. <a id="ref-10-amazon-anthropic"></a>Amazon announced an additional $4 billion investment in Anthropic on 22 November 2024, bringing its total to $8 billion and naming AWS Anthropic’s primary training partner. See Bloomberg, “Amazon Invests an Additional $4 Billion in AI Firm Anthropic,” 22 November 2024, <https://www.bloomberg.com/news/articles/2024-11-22/amazon-investing-an-additional-4-billion-in-ai-firm-anthropic>. Claude models are also offered through Amazon Bedrock.
 
-5. <a id="ref-09-sarasvathy"></a>Saras D. Sarasvathy, “Causation and Effectuation: Toward a Theoretical Shift from Economic Inevitability to Entrepreneurial Contingency,” *Academy of Management Review* 26 (2001), 243–263. <https://doi.org/10.5465/amr.2001.4378020>.
+5. <a id="ref-10-sarasvathy"></a>Saras D. Sarasvathy, “Causation and Effectuation: Toward a Theoretical Shift from Economic Inevitability to Entrepreneurial Contingency,” *Academy of Management Review* 26 (2001), 243–263. <https://doi.org/10.5465/amr.2001.4378020>.
 
-6. <a id="ref-09-l4-constructive"></a>John W. Payne, James R. Bettman and Eric J. Johnson on constructive decision processes, *Acta Psychologica* 80 (1992). <https://doi.org/10.1016/0001-6918%2892%2990043-D>.
+6. <a id="ref-10-l4-constructive"></a>John W. Payne, James R. Bettman and Eric J. Johnson on constructive decision processes, *Acta Psychologica* 80 (1992). <https://doi.org/10.1016/0001-6918%2892%2990043-D>.
 
-7. <a id="ref-09-linden"></a>Greg Linden, “Early Amazon: Shopping cart recommendations,” *Geeking with Greg* (2006), <https://glinden.blogspot.com/2006/04/early-amazon-shopping-cart.html>; the episode is retold in Ronny Kohavi’s experimentation tutorials, e.g. <https://ai.stanford.edu/~ronnyk/2009-06-28KDDTutorialT4part1.pdf>.
+7. <a id="ref-10-linden"></a>Greg Linden, “Early Amazon: Shopping cart recommendations,” *Geeking with Greg* (2006), <https://glinden.blogspot.com/2006/04/early-amazon-shopping-cart.html>; the episode is retold in Ronny Kohavi’s experimentation tutorials, e.g. <https://ai.stanford.edu/~ronnyk/2009-06-28KDDTutorialT4part1.pdf>.
 
-8. <a id="ref-09-carroll-preference-shift"></a>Micah Carroll, Anca Dragan, Stuart Russell and Dylan Hadfield-Menell, “Estimating and Penalizing Induced Preference Shifts in Recommender Systems,” *Proceedings of the 39th International Conference on Machine Learning*, PMLR 162 (2022), 2686–2708. <https://proceedings.mlr.press/v162/carroll22a.html>; [arXiv:2204.11966](https://arxiv.org/abs/2204.11966).
+8. <a id="ref-10-carroll-preference-shift"></a>Micah Carroll, Anca Dragan, Stuart Russell and Dylan Hadfield-Menell, “Estimating and Penalizing Induced Preference Shifts in Recommender Systems,” *Proceedings of the 39th International Conference on Machine Learning*, PMLR 162 (2022), 2686–2708. <https://proceedings.mlr.press/v162/carroll22a.html>; [arXiv:2204.11966](https://arxiv.org/abs/2204.11966).
 
-9. <a id="ref-09-elster"></a>Jon Elster, *Sour Grapes: Studies in the Subversion of Rationality*, Cambridge University Press, 1983, on adaptive preference formation.
+9. <a id="ref-10-elster"></a>Jon Elster, *Sour Grapes: Studies in the Subversion of Rationality*, Cambridge University Press, 1983, on adaptive preference formation.
 
-10. <a id="ref-09-callard"></a>Agnes Callard, *Aspiration: The Agency of Becoming*, Oxford University Press, 2018.
+10. <a id="ref-10-callard"></a>Agnes Callard, *Aspiration: The Agency of Becoming*, Oxford University Press, 2018.
 
-11. <a id="ref-09-l4-guidance"></a>Anthropic, “How people ask Claude for personal guidance” (2026). <https://www.anthropic.com/research/claude-personal-guidance>.
+11. <a id="ref-10-l4-guidance"></a>Anthropic, “How people ask Claude for personal guidance” (2026). <https://www.anthropic.com/research/claude-personal-guidance>.
 
-12. <a id="ref-09-l4-disempowerment"></a>Anthropic, “Who’s in Charge? Disempowerment patterns in real-world AI usage” (2026). <https://www.anthropic.com/research/disempowerment-patterns>.
+12. <a id="ref-10-l4-disempowerment"></a>Anthropic, “Who’s in Charge? Disempowerment patterns in real-world AI usage” (2026). <https://www.anthropic.com/research/disempowerment-patterns>.
 
-13. <a id="ref-09-l4-mpag"></a>Arnaud Fickinger et al., “Multi-Principal Assistance Games” (2020). <https://arxiv.org/abs/2007.09540>.
+13. <a id="ref-10-l4-mpag"></a>Arnaud Fickinger et al., “Multi-Principal Assistance Games” (2020). <https://arxiv.org/abs/2007.09540>.
 
-14. <a id="ref-09-l4-vaccaro"></a>Michelle Vaccaro, Abdullah Almaatouq and Thomas W. Malone, “When combinations of humans and AI are useful: A systematic review and meta-analysis,” *Nature Human Behaviour* 8 (2024), 2293–2303. <https://doi.org/10.1038/s41562-024-02024-1>. The synthesis covered 106 experiments and 370 effect sizes, with studies published between January 2020 and June 2023; it is not an evaluation of every current assistant.
+14. <a id="ref-10-l4-vaccaro"></a>Michelle Vaccaro, Abdullah Almaatouq and Thomas W. Malone, “When combinations of humans and AI are useful: A systematic review and meta-analysis,” *Nature Human Behaviour* 8 (2024), 2293–2303. <https://doi.org/10.1038/s41562-024-02024-1>. The synthesis covered 106 experiments and 370 effect sizes, with studies published between January 2020 and June 2023; it is not an evaluation of every current assistant.
 
-15. <a id="ref-09-ebbinghaus"></a>Hermann Ebbinghaus, *Über das Gedächtnis* (1885); English translation *Memory: A Contribution to Experimental Psychology* (1913). <https://psychclassics.yorku.ca/Ebbinghaus/index.htm>.
+15. <a id="ref-10-ebbinghaus"></a>Hermann Ebbinghaus, *Über das Gedächtnis* (1885); English translation *Memory: A Contribution to Experimental Psychology* (1913). <https://psychclassics.yorku.ca/Ebbinghaus/index.htm>.
 
-16. <a id="ref-09-spacing"></a>Nicholas J. Cepeda, Harold Pashler, Edward Vul, John T. Wixted and Doug Rohrer, “Distributed practice in verbal recall tasks: A review and quantitative synthesis,” *Psychological Bulletin* 132 (2006), 354–380. <https://doi.org/10.1037/0033-2909.132.3.354>.
+16. <a id="ref-10-spacing"></a>Nicholas J. Cepeda, Harold Pashler, Edward Vul, John T. Wixted and Doug Rohrer, “Distributed practice in verbal recall tasks: A review and quantitative synthesis,” *Psychological Bulletin* 132 (2006), 354–380. <https://doi.org/10.1037/0033-2909.132.3.354>.
 
-17. <a id="ref-09-testing"></a>Henry L. Roediger III and Jeffrey D. Karpicke, “Test-enhanced learning: Taking memory tests improves long-term retention,” *Psychological Science* 17 (2006), 249–255. <https://doi.org/10.1111/j.1467-9280.2006.01693.x>.
+17. <a id="ref-10-testing"></a>Henry L. Roediger III and Jeffrey D. Karpicke, “Test-enhanced learning: Taking memory tests improves long-term retention,” *Psychological Science* 17 (2006), 249–255. <https://doi.org/10.1111/j.1467-9280.2006.01693.x>.
 
-18. <a id="ref-09-l4-bastani"></a>Hamsa Bastani et al., “Generative AI can harm learning,” *PNAS* 122 (2025). <https://doi.org/10.1073/pnas.2422633122>.
+18. <a id="ref-10-l4-bastani"></a>Hamsa Bastani et al., “Generative AI can harm learning,” *PNAS* 122 (2025). <https://doi.org/10.1073/pnas.2422633122>.
 
-19. <a id="ref-09-l4-trespassing"></a>Nathan Ballantyne, “Epistemic Trespassing,” *Mind* 128 (2019), 367–395. <https://academic.oup.com/mind/article-abstract/128/510/367/4850765>.
+19. <a id="ref-10-l4-trespassing"></a>Nathan Ballantyne, “Epistemic Trespassing,” *Mind* 128 (2019), 367–395. <https://academic.oup.com/mind/article-abstract/128/510/367/4850765>.
 
-20. <a id="ref-09-l4-forcing"></a>Zana Buçinca, Maja B. Malaya and Krzysztof Z. Gajos, “To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-assisted Decision-making,” CSCW 2021. <https://www.eecs.harvard.edu/~kgajos/papers/2021/bucinca2021trust.shtml>.
+20. <a id="ref-10-l4-forcing"></a>Zana Buçinca, Maja B. Malaya and Krzysztof Z. Gajos, “To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-assisted Decision-making,” CSCW 2021. <https://www.eecs.harvard.edu/~kgajos/papers/2021/bucinca2021trust.shtml>.
 
-21. <a id="ref-09-girard"></a>René Girard, *Deceit, Desire, and the Novel: Self and Other in Literary Structure*, trans. Yvonne Freccero (Johns Hopkins University Press, 1965; French original 1961).
+21. <a id="ref-10-girard"></a>René Girard, *Deceit, Desire, and the Novel: Self and Other in Literary Structure*, trans. Yvonne Freccero (Johns Hopkins University Press, 1965; French original 1961).
 
-22. <a id="ref-09-l4-sdt"></a>Richard M. Ryan and Edward L. Deci, self-determination theory — overview. <https://www.apa.org/research-practice/conduct-research/self-determination-theory.html>.
+22. <a id="ref-10-l4-sdt"></a>Richard M. Ryan and Edward L. Deci, self-determination theory — overview. <https://www.apa.org/research-practice/conduct-research/self-determination-theory.html>.
 
-23. <a id="ref-09-l4-paul"></a>L. A. Paul, *Transformative Experience* (Oxford University Press, 2014). <https://academic.oup.com/book/7934> · SEP entry: <https://plato.stanford.edu/entries/transformative-experience/>.
+23. <a id="ref-10-l4-paul"></a>L. A. Paul, *Transformative Experience* (Oxford University Press, 2014). <https://academic.oup.com/book/7934> · SEP entry: <https://plato.stanford.edu/entries/transformative-experience/>.
 
-24. <a id="ref-09-russell-enfeeblement"></a>Stuart Russell, *Human Compatible: Artificial Intelligence and the Problem of Control* (Viking, 2019), ch. 10, on enfeeblement and human autonomy.
+24. <a id="ref-10-russell-enfeeblement"></a>Stuart Russell, *Human Compatible: Artificial Intelligence and the Problem of Control* (Viking, 2019), ch. 10, on enfeeblement and human autonomy.
 
-25. <a id="ref-09-frankfurt"></a>Harry G. Frankfurt, “Freedom of the Will and the Concept of a Person,” *Journal of Philosophy* 68(1), 1971, pp. 5–20, on second-order desires.
-
-### Additional sources
-
-## Chapter 10 — Fluent Autonomy
-
-1. <a id="ref-10-repvgg"></a>Xiaohan Ding et al., “RepVGG: Making VGG-style ConvNets Great Again,” *CVPR*, 2021, [arXiv:2101.03697](https://arxiv.org/abs/2101.03697). RepVGG reported over 80 percent top-1 ImageNet accuracy for a plain model and a favorable accuracy–speed trade-off against EfficientNet and RegNet on GPU. The “structural re-parameterization” described in Chapter 10 converts the training-time multi-branch block (3×3, 1×1 and identity branches) into a single 3×3 convolution for inference.
-
-2. <a id="ref-10-alphagozero"></a>David Silver et al., “Mastering the game of Go without human knowledge,” *Nature* 550 (2017), 354–359. <https://doi.org/10.1038/nature24270>; DeepMind, “AlphaGo Zero: Starting from scratch,” 18 October 2017. <https://deepmind.google/discover/blog/alphago-zero-starting-from-scratch/>. The network was trained to predict the move probabilities produced by its own Monte Carlo tree search and the game outcome.
-
-3. <a id="ref-10-distill"></a>Chris Olah and Shan Carter, “Research Debt,” *Distill*, 2017, [doi:10.23915/distill.00005](https://doi.org/10.23915/distill.00005).
-
-4. <a id="ref-10-bitter"></a>Richard S. Sutton, “The Bitter Lesson,” 13 March 2019, <http://www.incompleteideas.net/IncIdeas/BitterLesson.html>.
-
-5. <a id="ref-10-move78"></a>Cade Metz, “In Two Moves, AlphaGo and Lee Sedol Redefined the Future,” *Wired*, March 2016, quoting David Silver on the one-in-ten-thousand estimate for Move 78; NPR, “After 3 Losses, Master Go Player Scores A Win Against Computer,” 13 March 2016, quoting Demis Hassabis on moves 79 and 87. <https://www.npr.org/sections/thetwo-way/2016/03/13/470284113/after-three-losses-master-go-player-scores-a-win-against-computer>.
-
-6. <a id="ref-10-adversarial-go"></a>Tony T. Wang et al., “Adversarial Policies Beat Superhuman Go AIs,” *Proceedings of the 40th International Conference on Machine Learning*, PMLR 202 (2023). <https://proceedings.mlr.press/v202/wang23g.html>. The paper reports that KataGo misevaluates large cyclically connected groups and that human players can apply the attack without algorithmic assistance; Kellin Pelrine’s games against KataGo were reported in February 2023.
-
-7. <a id="ref-10-cirl"></a>Dylan Hadfield-Menell et al., “Cooperative Inverse Reinforcement Learning” (2016). <https://arxiv.org/abs/1606.03137>.
-
-8. <a id="ref-10-offswitch"></a>Dylan Hadfield-Menell et al., “The Off-Switch Game” (2016). <https://arxiv.org/abs/1611.08219>.
-
-9. <a id="ref-10-morozov"></a>Evgeny Morozov, *To Save Everything, Click Here: The Folly of Technological Solutionism*, PublicAffairs, 2013.
-
-## Chapter 11 — The System 3 Company
-
-1. <a id="ref-11-store-pearl"></a>Judea Pearl and Dana Mackenzie, *The Book of Why: The New Science of Cause and Effect* (Basic Books, 2018) — the ladder of causation.
+25. <a id="ref-10-frankfurt"></a>Harry G. Frankfurt, “Freedom of the Will and the Concept of a Person,” *Journal of Philosophy* 68(1), 1971, pp. 5–20, on second-order desires.
 
 ### Additional sources
 
-## Chapter 12 — After Capacity
+## Chapter 11 — Fluent Autonomy
 
-1. <a id="ref-12-after-1"></a>George B. Dantzig, “Reminiscences about the origins of linear programming,” *Operations Research Letters* 1(2), 1982, pp. 43–48. The encounter is also discussed in Bernhard von Stengel, [“Zero-Sum Games and Linear Programming Duality”](https://arxiv.org/html/2205.11196v6). The opening describes Dantzig’s recollection; it does not attribute a complete modern proof of LP duality to that conversation.
+1. <a id="ref-11-repvgg"></a>Xiaohan Ding et al., “RepVGG: Making VGG-style ConvNets Great Again,” *CVPR*, 2021, [arXiv:2101.03697](https://arxiv.org/abs/2101.03697). RepVGG reported over 80 percent top-1 ImageNet accuracy for a plain model and a favorable accuracy–speed trade-off against EfficientNet and RegNet on GPU. The “structural re-parameterization” described in Chapter 11 converts the training-time multi-branch block (3×3, 1×1 and identity branches) into a single 3×3 convolution for inference.
 
-2. <a id="ref-12-after-2"></a>Mikhail Belkin, Daniel Hsu, Siyuan Ma and Soumik Mandal, [“Reconciling modern machine-learning practice and the classical bias–variance trade-off”](https://arxiv.org/html/1812.11118v2), *PNAS* 116(32), 2019, pp. 15849–15854. In their random-feature experiments, the researchers explicitly selected the smallest-norm solution among those that fit the data; larger model classes allowed such solutions with smaller norms. Double Descent Life borrows the curve’s shape as a philosophical analogy.
+2. <a id="ref-11-alphagozero"></a>David Silver et al., “Mastering the game of Go without human knowledge,” *Nature* 550 (2017), 354–359. <https://doi.org/10.1038/nature24270>; DeepMind, “AlphaGo Zero: Starting from scratch,” 18 October 2017. <https://deepmind.google/discover/blog/alphago-zero-starting-from-scratch/>. The network was trained to predict the move probabilities produced by its own Monte Carlo tree search and the game outcome.
 
-3. <a id="ref-12-latour"></a>Bruno Latour, “Why Has Critique Run Out of Steam? From Matters of Fact to Matters of Concern,” *Critical Inquiry* 30(2), 2004, pp. 225–248; see also “An Attempt at a ‘Compositionist Manifesto’,” *New Literary History* 41(3), 2010, pp. 471–490. “Give Me a Laboratory and I Will Raise the World,” in Karin Knorr-Cetina and Michael Mulkay (eds.), *Science Observed*, Sage, 1983, pp. 141–170. The point that critics lacked laboratories is the author’s reading.
+3. <a id="ref-11-distill"></a>Chris Olah and Shan Carter, “Research Debt,” *Distill*, 2017, [doi:10.23915/distill.00005](https://doi.org/10.23915/distill.00005).
 
-4. <a id="ref-12-rorty"></a>Richard Rorty, *Philosophy and the Mirror of Nature*, Princeton University Press, 1979 (philosophy as keeping the conversation going); *Contingency, Irony, and Solidarity*, Cambridge University Press, 1989 (the ironist); *Achieving Our Country*, Harvard University Press, 1998 (the “spectatorial” Left).
+4. <a id="ref-11-bitter"></a>Richard S. Sutton, “The Bitter Lesson,” 13 March 2019, <http://www.incompleteideas.net/IncIdeas/BitterLesson.html>.
 
-5. <a id="ref-12-after-4"></a>Jacques Derrida, “Signature Event Context,” in *Limited Inc*, Northwestern University Press, 1988. The comparison with gradient descent is a philosophical provocation, not a claim that optimization refutes Derrida’s argument. The reading that language models enact rather than refute the iterability Derrida describes is also the author’s.
+5. <a id="ref-11-move78"></a>Cade Metz, “In Two Moves, AlphaGo and Lee Sedol Redefined the Future,” *Wired*, March 2016, quoting David Silver on the one-in-ten-thousand estimate for Move 78; NPR, “After 3 Losses, Master Go Player Scores A Win Against Computer,” 13 March 2016, quoting Demis Hassabis on moves 79 and 87. <https://www.npr.org/sections/thetwo-way/2016/03/13/470284113/after-three-losses-master-go-player-scores-a-win-against-computer>.
 
-6. <a id="ref-12-after-3"></a>The mathematical workshop, alternative recommendation experiences and community tool are illustrative examples.
+6. <a id="ref-11-adversarial-go"></a>Tony T. Wang et al., “Adversarial Policies Beat Superhuman Go AIs,” *Proceedings of the 40th International Conference on Machine Learning*, PMLR 202 (2023). <https://proceedings.mlr.press/v202/wang23g.html>. The paper reports that KataGo misevaluates large cyclically connected groups and that human players can apply the attack without algorithmic assistance; Kellin Pelrine’s games against KataGo were reported in February 2023.
 
-7. <a id="ref-12-after-5"></a>Elinor Ostrom, *Governing the Commons: The Evolution of Institutions for Collective Action*, Cambridge University Press, 1990. See also Elinor Ostrom and Michael Cox, [“Moving beyond panaceas: a multi-tiered diagnostic approach for social-ecological analysis”](https://www.cambridge.org/core/journals/environmental-conservation/article/moving-beyond-panaceas-a-multitiered-diagnostic-approach-for-socialecological-analysis/F4870A21ED502BB7D9A1784CF2B9E100), *Environmental Conservation* 37(4), 2010, pp. 451–463. The connection to the ideology vortex is the author’s philosophical reading of this work.
+7. <a id="ref-11-cirl"></a>Dylan Hadfield-Menell et al., “Cooperative Inverse Reinforcement Learning” (2016). <https://arxiv.org/abs/1606.03137>.
 
-8. <a id="ref-12-solutionism"></a>James C. Scott, *Seeing Like a State: How Certain Schemes to Improve the Human Condition Have Failed*, Yale University Press, 1998; Evgeny Morozov, *To Save Everything, Click Here: The Folly of Technological Solutionism*, PublicAffairs, 2013. *Mētis* is Scott’s term for practical local knowledge.
+8. <a id="ref-11-offswitch"></a>Dylan Hadfield-Menell et al., “The Off-Switch Game” (2016). <https://arxiv.org/abs/1611.08219>.
 
-9. <a id="ref-12-polycentric"></a>Elinor Ostrom, “Beyond Markets and States: Polycentric Governance of Complex Economic Systems,” *American Economic Review* 100(3), 2010, pp. 641–672, <https://doi.org/10.1257/aer.100.3.641>; the term was brought into the study of governance by Vincent Ostrom, Charles Tiebout and Robert Warren, “The Organization of Government in Metropolitan Areas: A Theoretical Inquiry,” *American Political Science Review* 55(4), 1961, pp. 831–842. The word itself was coined by Michael Polanyi in *The Logic of Liberty* (1951).
+9. <a id="ref-11-morozov"></a>Evgeny Morozov, *To Save Everything, Click Here: The Folly of Technological Solutionism*, PublicAffairs, 2013.
 
-10. <a id="ref-12-flt-tokens"></a>OpenAI, ‘On the Navier–Stokes Millennium Prize Problem,’ <https://openai.com/index/navier-stokes-solution/> (the group that produced the reported resolution involved on the order of 10,000 concurrent agents); Anthropic, ‘Formalizing Fermat’s Last Theorem,’ 4 September 2026, <https://www.anthropic.com/research/formalizing-fermats-last-theorem> (the formalization’s reported token use). The Fermat formalization reports about 30,300 theorems proved, of which about 29,500 were used in the final proof.
+## Chapter 12 — The System 3 Company
 
-11. <a id="ref-12-tymoczko"></a>Thomas Tymoczko, “The Four-Color Problem and Its Philosophical Significance,” *Journal of Philosophy* 76(2), 1979, pp. 57–83.
+1. <a id="ref-12-store-pearl"></a>Judea Pearl and Dana Mackenzie, *The Book of Why: The New Science of Cause and Effect* (Basic Books, 2018) — the ladder of causation.
 
-12. <a id="ref-12-humphreys"></a>Paul Humphreys, *Extending Ourselves: Computational Science, Empiricism, and Scientific Method*, Oxford University Press, 2004; and “The philosophical novelty of computer simulation methods,” *Synthese* 169(3), 2009, pp. 615–626.
+### Additional sources
 
-13. <a id="ref-12-kitcher"></a>Philip Kitcher, *Science, Truth, and Democracy*, Oxford University Press, 2001, on “well-ordered science”.
+## Chapter 13 — After Capacity
 
-14. <a id="ref-12-access"></a>Anthropic, statement on access to Claude Fable 5 and Claude Mythos 5, 12 June 2026, <https://www.anthropic.com/news/fable-mythos-access>; Anthropic, announcement on redeploying Fable 5, 30 June 2026, updated 1 July, <https://www.anthropic.com/news/redeploying-fable-5>. Access to both models was suspended on 12 June 2026. The export controls were lifted on 30 June and Fable 5 was available globally again from 1 July; Mythos 5 was restored for a set of US organizations after US government approval on 26 June. Claude Mythos Preview, mentioned in Chapter 7, was an earlier Mythos-class model released to a limited set of organizations; Mythos 5 and Fable 5 were released on 9 June 2026.
+1. <a id="ref-13-after-1"></a>George B. Dantzig, “Reminiscences about the origins of linear programming,” *Operations Research Letters* 1(2), 1982, pp. 43–48. The encounter is also discussed in Bernhard von Stengel, [“Zero-Sum Games and Linear Programming Duality”](https://arxiv.org/html/2205.11196v6). The opening describes Dantzig’s recollection; it does not attribute a complete modern proof of LP duality to that conversation.
+
+2. <a id="ref-13-after-2"></a>Mikhail Belkin, Daniel Hsu, Siyuan Ma and Soumik Mandal, [“Reconciling modern machine-learning practice and the classical bias–variance trade-off”](https://arxiv.org/html/1812.11118v2), *PNAS* 116(32), 2019, pp. 15849–15854. In their random-feature experiments, the researchers explicitly selected the smallest-norm solution among those that fit the data; larger model classes allowed such solutions with smaller norms. Double Descent Life borrows the curve’s shape as a philosophical analogy.
+
+3. <a id="ref-13-latour"></a>Bruno Latour, “Why Has Critique Run Out of Steam? From Matters of Fact to Matters of Concern,” *Critical Inquiry* 30(2), 2004, pp. 225–248; see also “An Attempt at a ‘Compositionist Manifesto’,” *New Literary History* 41(3), 2010, pp. 471–490. “Give Me a Laboratory and I Will Raise the World,” in Karin Knorr-Cetina and Michael Mulkay (eds.), *Science Observed*, Sage, 1983, pp. 141–170. The point that critics lacked laboratories is the author’s reading.
+
+4. <a id="ref-13-rorty"></a>Richard Rorty, *Philosophy and the Mirror of Nature*, Princeton University Press, 1979 (philosophy as keeping the conversation going); *Contingency, Irony, and Solidarity*, Cambridge University Press, 1989 (the ironist); *Achieving Our Country*, Harvard University Press, 1998 (the “spectatorial” Left).
+
+5. <a id="ref-13-after-4"></a>Jacques Derrida, “Signature Event Context,” in *Limited Inc*, Northwestern University Press, 1988. The comparison with gradient descent is a philosophical provocation, not a claim that optimization refutes Derrida’s argument. The reading that language models enact rather than refute the iterability Derrida describes is also the author’s.
+
+6. <a id="ref-13-after-3"></a>The mathematical workshop, alternative recommendation experiences and community tool are illustrative examples.
+
+7. <a id="ref-13-after-5"></a>Elinor Ostrom, *Governing the Commons: The Evolution of Institutions for Collective Action*, Cambridge University Press, 1990. See also Elinor Ostrom and Michael Cox, [“Moving beyond panaceas: a multi-tiered diagnostic approach for social-ecological analysis”](https://www.cambridge.org/core/journals/environmental-conservation/article/moving-beyond-panaceas-a-multitiered-diagnostic-approach-for-socialecological-analysis/F4870A21ED502BB7D9A1784CF2B9E100), *Environmental Conservation* 37(4), 2010, pp. 451–463. The connection to the ideology vortex is the author’s philosophical reading of this work.
+
+8. <a id="ref-13-solutionism"></a>James C. Scott, *Seeing Like a State: How Certain Schemes to Improve the Human Condition Have Failed*, Yale University Press, 1998; Evgeny Morozov, *To Save Everything, Click Here: The Folly of Technological Solutionism*, PublicAffairs, 2013. *Mētis* is Scott’s term for practical local knowledge.
+
+9. <a id="ref-13-polycentric"></a>Elinor Ostrom, “Beyond Markets and States: Polycentric Governance of Complex Economic Systems,” *American Economic Review* 100(3), 2010, pp. 641–672, <https://doi.org/10.1257/aer.100.3.641>; the term was brought into the study of governance by Vincent Ostrom, Charles Tiebout and Robert Warren, “The Organization of Government in Metropolitan Areas: A Theoretical Inquiry,” *American Political Science Review* 55(4), 1961, pp. 831–842. The word itself was coined by Michael Polanyi in *The Logic of Liberty* (1951).
+
+10. <a id="ref-13-flt-tokens"></a>OpenAI, ‘On the Navier–Stokes Millennium Prize Problem,’ <https://openai.com/index/navier-stokes-solution/> (the group that produced the reported resolution involved on the order of 10,000 concurrent agents); Anthropic, ‘Formalizing Fermat’s Last Theorem,’ 4 September 2026, <https://www.anthropic.com/research/formalizing-fermats-last-theorem> (the formalization’s reported token use). The Fermat formalization reports about 30,300 theorems proved, of which about 29,500 were used in the final proof.
+
+11. <a id="ref-13-tymoczko"></a>Thomas Tymoczko, “The Four-Color Problem and Its Philosophical Significance,” *Journal of Philosophy* 76(2), 1979, pp. 57–83.
+
+12. <a id="ref-13-humphreys"></a>Paul Humphreys, *Extending Ourselves: Computational Science, Empiricism, and Scientific Method*, Oxford University Press, 2004; and “The philosophical novelty of computer simulation methods,” *Synthese* 169(3), 2009, pp. 615–626.
+
+13. <a id="ref-13-kitcher"></a>Philip Kitcher, *Science, Truth, and Democracy*, Oxford University Press, 2001, on “well-ordered science”.
+
+14. <a id="ref-13-access"></a>Anthropic, statement on access to Claude Fable 5 and Claude Mythos 5, 12 June 2026, <https://www.anthropic.com/news/fable-mythos-access>; Anthropic, announcement on redeploying Fable 5, 30 June 2026, updated 1 July, <https://www.anthropic.com/news/redeploying-fable-5>. Access to both models was suspended on 12 June 2026. The export controls were lifted on 30 June and Fable 5 was available globally again from 1 July; Mythos 5 was restored for a set of US organizations after US government approval on 26 June. Claude Mythos Preview, mentioned in Chapter 8, was an earlier Mythos-class model released to a limited set of organizations; Mythos 5 and Fable 5 were released on 9 June 2026.
 
 ### Additional sources
 
@@ -548,7 +566,7 @@ Sources and notes are organized by chapter. Numbered citations in the text link 
 
 1. <a id="ref-city-slate"></a>Yue Wang, Dawei Yin, Luo Jie, Pengyuan Wang, Makoto Yamada, Yi Chang and Qiaozhu Mei, “Beyond Ranking: Optimizing Whole-Page Presentation,” *Proceedings of WSDM*, 2016; Eugene Ie et al., “SlateQ: A Tractable Decomposition for Reinforcement Learning with Recommendation Sets,” *Proceedings of IJCAI*, 2019.
 
-## Chapter 13 — The Prophecy
+## Chapter 14 — The Prophecy
 
 - The Wachowskis, *The Matrix* (1999). The taxes are original.
 

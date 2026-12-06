@@ -23,4 +23,4 @@ Human investigators have changed procedures, founded journals, rebuilt instituti
 
 An agent that changes its evaluator and then receives a better score may have improved the institution. It may also have made the institution easier to please. The evaluator may be part of what needs changing. So may the rules about who is allowed to change it. Whatever the agents revise, something must remain capable of giving them an answer they did not arrange to receive.
 
-The next three chapters ask what happens when the agents can remember, revise and investigate the conditions under which they work.
+The next four chapters ask what happens when the agents can remember, revise and investigate the conditions under which they work.

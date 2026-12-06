@@ -282,7 +282,7 @@ A new idea can arrive with very little evidence behind it. It may be right and s
 
 By that I mean understanding a trust chain well enough to know where you are breaking it and why. Contrarianism for sport doesn’t count, and neither does the internet habit of treating expert agreement as proof of corruption.
 
-Chapter 10 comes back to it, aimed at the most awkward trust stack in this book, which is mine.
+Chapter 11 comes back to it, aimed at the most awkward trust stack in this book, which is mine.
 
 A mature trust stack has two jobs pulling in opposite directions: let knowledge accumulate so we do not rediscover fire every morning, and leave enough room for reality to overthrow what accumulated.
 

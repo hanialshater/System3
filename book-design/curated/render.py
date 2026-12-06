@@ -51,6 +51,8 @@ SELECTED={a['id'] for a in ARTS}
 PROVENANCE=json.loads((R/'provenance.json').read_text())
 pending_art=[];cover_warnings=[]
 starts=[4,16,33,58,78,108,134,154,169,182,189,206,228]
+# Source pages of the illustrated chapter covers, keyed by manuscript file; Chapter 7 has no cover yet.
+cover_start=dict(zip(['01-why-im-betting-on-ai-agents.md','02-the-algorithm-vortex.md','03-deep-mode.md','04-system-3.md','05-the-society-of-agents.md','06-pattern-language.md','08-recursive-self-improvement.md','09-automatic-alignment-research.md','10-layer-4-desire.md','11-fluent-autonomy.md','12-the-system-3-company.md','13-after-capacity.md','14-the-prophecy.md'],starts))
 ends=[15,32,57,77,107,133,153,168,181,188,205,227,231]
 placements=[];covers=[];bookmarks=[];audit=[];notes=[];exclusions=[];expected=[];mapping=[]
 def norm(s):return re.findall(r"[a-z0-9]+",s.lower().replace('’',"'"))
@@ -225,7 +227,7 @@ for ch,path,txt in sections:
   continue
  bs=blocks(txt,ch)
  while bs and bs[-1]['kind']=='rule':bs.pop()
- interlude=path.name=='14-scaffolds.md'
+ interlude=path.name=='15-scaffolds.md'
  divider=path.name.startswith('part-') or path.name in ('reveal-we-call-it-science.md','alternative-ending.md','back-matter.md')
  if interlude:bs=[b for b in bs if b['kind']!='pagebreak']
  heading=next((b['raw'] for b in bs if b['kind']=='h1'),None)
@@ -233,10 +235,10 @@ for ch,path,txt in sections:
  key=f'section-{ch}'
  section_titles[ch]=title
  if divider or interlude:plain_keys.add(key)
- has_cover=1<=ch<=13 and heading==PROVENANCE['source_titles'].get(path.name)
- if 1<=ch<=13 and not has_cover:cover_warnings.append(dict(chapter=ch,reason='Title changed; old illustrated cover omitted. Update cover and provenance together.'))
+ has_cover=path.name in cover_start and heading==PROVENANCE['source_titles'].get(path.name)
+ if 1<=ch<=14 and not has_cover:cover_warnings.append(dict(chapter=ch,reason='Title changed; old illustrated cover omitted. Update cover and provenance together.' if path.name in cover_start else 'No illustrated cover yet; text opening used.'))
  if interlude or divider:story.append(NextPageTemplate('interlude'))
- if has_cover:story.extend([PageBreak(),Cover(starts[ch-1],f'{ch}. {title}',key),PageBreak()])
+ if has_cover:story.extend([PageBreak(),Cover(cover_start[path.name],f'{ch}. {title}',key),PageBreak()])
  elif ch!=0:story.append(PageBreak())
  if pending_backmatter:
   marker=Spacer(1,0);marker.key=pending_backmatter;marker.title='Back Matter';story.append(marker);pending_backmatter=None

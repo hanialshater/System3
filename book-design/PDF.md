@@ -56,7 +56,7 @@ Use `build --strict-art` to stop publication of a new proof if existing anchors 
 
 ## Book order and validation
 
-`curated/book-order.json` explicitly lists the complete reading order, including part openings, the science reveal, the institutional-failure interlude, the alternative-ending divider and the evidence appendix. `14-scaffolds.md` is a centered closing interlude, not a fourteenth numbered chapter. Missing, duplicate or unlisted Markdown files cause an error so additions cannot silently disappear.
+`curated/book-order.json` explicitly lists the complete reading order, including part openings, the science reveal, the institutional-failure interlude, the alternative-ending divider and the evidence appendix. `15-scaffolds.md` is a centered closing interlude, not a fifteenth numbered chapter. Missing, duplicate or unlisted Markdown files cause an error so additions cannot silently disappear.
 
 Footnotes are kept in chapter-specific namespaces and collected at the end. Undefined or duplicate notes fail. The manuscript's known raw-LaTeX page breaks are interpreted as layout, including Chapter 5's reveal; unsupported raw LaTeX fails instead of becoming printed code.
 
