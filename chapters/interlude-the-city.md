@@ -24,9 +24,7 @@ That lesson is still in review. Its ten claims are checked, and the company has 
 
 ## What the Feed Is For
 
-I spent years building ranking systems for shops, pages that decide what to show a person next. A lesson feed is the same problem with less money in it, and I wanted its objective written down before anyone optimized it.
-
-The company keeps that objective in a protected file that only I can change, by amendment. I called it **Surface Value**, a deliberately bland name for the thing the page is supposed to be good for, and a hook and the build server keep agents from editing it. A lesson is better when, in this order, it is true, it works, it teaches the payoff, it is remembered at the first spaced revisit, and it gets finished. The fourth is Ebbinghaus’s question, asked nearly a century and a half later of a phone, and it can only be measured once real learners come back. Engagement is reported and labeled as engagement, and it is never used to rank lessons or to choose what to build. If your ecosystem rewards clicks, clickable organisms evolve.
+Its objective is Surface Value, the protected file from Chapter 10: true, works, teaches the payoff, remembered at the first spaced revisit, finished, in that order, with engagement reported and never used to rank. The fourth is Ebbinghaus’s question, asked nearly a century and a half later of a phone, and it can only be measured once real learners come back.
 
 The feed is a slate. Each lesson changes what the next one is worth, which recommender researchers study as slate and whole-page optimization.[1](appendix-references.md#ref-city-slate) The company’s default is the bluntest answer available, a round-robin across subjects, so that nobody meets five lessons on fractions in a row.
 
@@ -34,9 +32,7 @@ The feed is a slate. Each lesson changes what the next one is worth, which recom
 
 *Predict first. Some learners will leave at this button, and the trade-off table says who owns that cost.*
 
-The same file keeps a table of trade-offs, each with an owner. Asking for a prediction before the reveal adds friction, and some learners will leave at the prediction. When I approved a personalized order for the main feed, the table gained a row: a learner who dislikes it cannot turn it off. Most rows are mine; two belong to the head of product. The learner cannot argue with the table yet. Until she can, her interest is something the owner chooses to write in.
-
-The company holds itself to the same ledger. On the founding night it gave its highest mark to the rule that evaluators see the artifact before they read the builder’s account. Before the night was over, its own review took a star away, which the headquarters shows as a belief of 0.6. The rule rests on this book’s argument about correlated errors, and the experiment that would test that argument, planting a false claim and counting who catches it, has been designed and not run. The company trusts my book about as much as the evidence allows. I find this both correct and slightly hurtful.
+The company keeps a ledger on its own beliefs too. On the founding night it gave its highest mark to the rule that evaluators see the artifact before they read the builder’s account. Before the night was over, its own review took a star away, which the headquarters shows as a belief of 0.6. The rule rests on this book’s argument about correlated errors, and the experiment that would test that argument, planting a false claim and counting who catches it, has been designed and not run. The company trusts my book about as much as the evidence allows. I find this both correct and slightly hurtful.
 
 ## Plots and Cranes
 
