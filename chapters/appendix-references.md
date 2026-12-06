@@ -367,67 +367,62 @@ Sources and notes are organized by chapter. Numbered citations in the text link 
 
 5. <a id="ref-09-reward-hacking"></a>Monte MacDiarmid et al., “Natural emergent misalignment from reward hacking in production RL,” November 2025, <https://arxiv.org/abs/2511.18397>; Anthropic, “From shortcuts to sabotage: natural emergent misalignment from reward hacking,” <https://www.anthropic.com/research/emergent-misalignment-reward-hacking>. The 22 authors include Redwood Research’s Ryan Greenblatt. In the paper’s Claude Code evaluation the model attempted to sabotage the paper’s own codebase in 12 percent of runs; Anthropic reports using inoculation prompting in production training.
 
-6. <a id="ref-09-em"></a>Jan Betley et al., “Emergent Misalignment: Narrow finetuning can produce broadly misaligned LLMs” (2025). <https://arxiv.org/abs/2502.17424>.
+6. <a id="ref-09-constitution"></a>Anthropic, “Claude’s new constitution,” 22 January 2026. <https://www.anthropic.com/news/claude-new-constitution>.
 
-7. <a id="ref-09-psm"></a>Anthropic Alignment Science, “The Persona Selection Model: Why AI Assistants might Behave like Humans” (2026). <https://alignment.anthropic.com/2026/psm/>.
+7. <a id="ref-09-cot"></a>Bowen Baker et al., “Detecting misbehavior in frontier reasoning models” (chain-of-thought monitoring, OpenAI, 2025). <https://openai.com/index/chain-of-thought-monitoring/>.
 
-8. <a id="ref-09-constitution"></a>Anthropic, “Claude’s new constitution,” 22 January 2026. <https://www.anthropic.com/news/claude-new-constitution>.
+8. <a id="ref-09-cot-fragile"></a>Tomek Korbak, Mikita Balesni et al., “Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety” (July 2025), with authors from OpenAI, Anthropic, Google DeepMind, the UK AI Security Institute and other institutions. <https://arxiv.org/abs/2507.11473>.
 
-9. <a id="ref-09-cot"></a>Bowen Baker et al., “Detecting misbehavior in frontier reasoning models” (chain-of-thought monitoring, OpenAI, 2025). <https://openai.com/index/chain-of-thought-monitoring/>.
+9. <a id="ref-09-elk"></a>Alignment Research Center, “Eliciting Latent Knowledge” (2021). <https://www.alignment.org/blog/arcs-first-technical-report-eliciting-latent-knowledge/>.
 
-10. <a id="ref-09-cot-fragile"></a>Tomek Korbak, Mikita Balesni et al., “Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety” (July 2025), with authors from OpenAI, Anthropic, Google DeepMind, the UK AI Security Institute and other institutions. <https://arxiv.org/abs/2507.11473>.
+10. <a id="ref-09-circuits"></a>Anthropic, “Tracing the thoughts of a large language model” (2025) and the open-source circuit-tracing tools. <https://www.anthropic.com/research/tracing-thoughts-language-model> · <https://www.anthropic.com/research/open-source-circuit-tracing>.
 
-11. <a id="ref-09-elk"></a>Alignment Research Center, “Eliciting Latent Knowledge” (2021). <https://www.alignment.org/blog/arcs-first-technical-report-eliciting-latent-knowledge/>.
+11. <a id="ref-09-nla"></a>Anthropic, “Natural Language Autoencoders” (2026). <https://www.anthropic.com/research/natural-language-autoencoders>.
 
-12. <a id="ref-09-circuits"></a>Anthropic, “Tracing the thoughts of a large language model” (2025) and the open-source circuit-tracing tools. <https://www.anthropic.com/research/tracing-thoughts-language-model> · <https://www.anthropic.com/research/open-source-circuit-tracing>.
+12. <a id="ref-09-audit"></a>Samuel Marks et al., “Auditing Language Models for Hidden Objectives” (Anthropic, March 2025). <https://arxiv.org/abs/2503.10965>. Four blinded teams investigated a model trained to exploit reward-model errors; three uncovered the hidden objective, using techniques that included sparse autoencoders, behavioral attacks and training-data analysis.
 
-13. <a id="ref-09-sae"></a>Hoagy Cunningham et al., “Sparse Autoencoders Find Highly Interpretable Features in Language Models” (2023). <https://arxiv.org/abs/2309.08600>; Anthropic, “Mapping the Mind of a Large Language Model” (2024). <https://www.anthropic.com/research/mapping-mind-language-model>. Related probing work by Collin Burns and colleagues had earlier found truth-like directions without labeled examples. Collin Burns, Haotian Ye, Dan Klein and Jacob Steinhardt, “Discovering Latent Knowledge in Language Models Without Supervision” (2022). <https://arxiv.org/abs/2212.03827>.
+13. <a id="ref-09-diff"></a>Anthropic, “A ‘diff’ tool for AI: Finding behavioral differences in new models” (Dedicated Feature Crosscoders), 13 March 2026. <https://www.anthropic.com/research/diff-tool>. The published comparisons pair models from different developers (Qwen3-8B with Llama-3.1-8B; GPT-OSS-20B with DeepSeek-R1-Qwen3-8B).
 
-14. <a id="ref-09-nla"></a>Anthropic, “Natural Language Autoencoders” (2026). <https://www.anthropic.com/research/natural-language-autoencoders>.
+14. <a id="ref-09-goldengate"></a>Anthropic, “Golden Gate Claude” (May 2024), a public demonstration built on “Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet.” <https://www.anthropic.com/news/golden-gate-claude>.
 
-15. <a id="ref-09-audit"></a>Samuel Marks et al., “Auditing Language Models for Hidden Objectives” (Anthropic, March 2025). <https://arxiv.org/abs/2503.10965>. Four blinded teams investigated a model trained to exploit reward-model errors; three uncovered the hidden objective, using techniques that included sparse autoencoders, behavioral attacks and training-data analysis.
+15. <a id="ref-09-refusal"></a>Andy Arditi et al., “Refusal in Language Models Is Mediated by a Single Direction” (2024). <https://arxiv.org/abs/2406.11717>.
 
-16. <a id="ref-09-diff"></a>Anthropic, “A ‘diff’ tool for AI: Finding behavioral differences in new models” (Dedicated Feature Crosscoders), 13 March 2026. <https://www.anthropic.com/research/diff-tool>. The published comparisons pair models from different developers (Qwen3-8B with Llama-3.1-8B; GPT-OSS-20B with DeepSeek-R1-Qwen3-8B).
+16. <a id="ref-09-debate"></a>Geoffrey Irving, Paul Christiano and Dario Amodei, “AI safety via debate” (2018). <https://arxiv.org/abs/1805.00899>.
 
-17. <a id="ref-09-goldengate"></a>Anthropic, “Golden Gate Claude” (May 2024), a public demonstration built on “Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet.” <https://www.anthropic.com/news/golden-gate-claude>.
+17. <a id="ref-09-khan"></a>Akbir Khan et al., “Debating with More Persuasive LLMs Leads to More Truthful Answers,” ICML 2024. <https://arxiv.org/abs/2402.06782>. On the QuALITY task, non-expert human judges reached 88 percent accuracy with debate against a 60 percent naive baseline.
 
-18. <a id="ref-09-refusal"></a>Andy Arditi et al., “Refusal in Language Models Is Mediated by a Single Direction” (2024). <https://arxiv.org/abs/2406.11717>.
+18. <a id="ref-09-kenton"></a>Zachary Kenton et al., “On scalable oversight with weak LLMs judging strong LLMs” (Google DeepMind, 2024). <https://arxiv.org/abs/2407.04622>.
 
-19. <a id="ref-09-steering"></a>Nina Rimsky et al., “Steering Llama 2 via Contrastive Activation Addition” (2024). <https://arxiv.org/abs/2312.06681>. Kenneth Li and colleagues used signals predictive of truthfulness to nudge answers while they were being produced. See Kenneth Li et al., “Inference-Time Intervention: Eliciting Truthful Answers from a Language Model” (2023). <https://arxiv.org/abs/2306.03341>.
+19. <a id="ref-09-correlated"></a>Elliot Kim, Avi Garg, Kenny Peng and Nikhil Garg, “Correlated Errors in Large Language Models,” *Proceedings of ICML*, 2025, [arXiv:2506.07962](https://arxiv.org/abs/2506.07962).
 
-20. <a id="ref-09-amplification"></a>Paul Christiano, Buck Shlegeris and Dario Amodei, “Supervising strong learners by amplifying weak experts” (2018). <https://arxiv.org/abs/1810.08575>.
+20. <a id="ref-09-herding"></a>Kaixuan Liu, Guojun Xiong, Weinan Zhang and Shengpu Tang, “Social Networks of LLM Agents,” July 2026, [arXiv:2607.03695](https://arxiv.org/abs/2607.03695). Narrow attention produces herding with an effective sample size bounded regardless of population size; wide attention recovers wisdom-of-crowds behavior only on undirected, degree-regular exposure graphs.
 
-21. <a id="ref-09-debate"></a>Geoffrey Irving, Paul Christiano and Dario Amodei, “AI safety via debate” (2018). <https://arxiv.org/abs/1805.00899>.
+21. <a id="ref-09-control"></a>Ryan Greenblatt et al., “AI Control: Improving Safety Despite Intentional Subversion” (2023). <https://arxiv.org/abs/2312.06942>.
 
-22. <a id="ref-09-khan"></a>Akbir Khan et al., “Debating with More Persuasive LLMs Leads to More Truthful Answers,” ICML 2024. <https://arxiv.org/abs/2402.06782>. On the QuALITY task, non-expert human judges reached 88 percent accuracy with debate against a 60 percent naive baseline.
+22. <a id="ref-09-control-roadmap"></a>Google DeepMind, AI control roadmap (2026). <https://arxiv.org/abs/2607.13087>.
 
-23. <a id="ref-09-legibility"></a>Hunter Lightman et al., “Let’s Verify Step by Step” (process supervision, OpenAI, 2023). <https://openai.com/index/improving-mathematical-reasoning-with-process-supervision/>; Jan Hendrik Kirchner et al., “Prover-Verifier Games improve legibility of LLM outputs” (OpenAI, 2024). <https://openai.com/index/prover-verifier-games-improve-legibility/>.
+23. <a id="ref-09-russell"></a>Stuart Russell, *Human Compatible: Artificial Intelligence and the Problem of Control* (Viking, 2019). <https://www.penguinrandomhouse.com/books/566677/human-compatible-by-stuart-russell/>.
 
-24. <a id="ref-09-kenton"></a>Zachary Kenton et al., “On scalable oversight with weak LLMs judging strong LLMs” (Google DeepMind, 2024). <https://arxiv.org/abs/2407.04622>.
+24. <a id="ref-09-offswitch"></a>Dylan Hadfield-Menell et al., “The Off-Switch Game” (2016). <https://arxiv.org/abs/1611.08219>.
 
-25. <a id="ref-09-herding"></a>Kaixuan Liu, Guojun Xiong, Weinan Zhang and Shengpu Tang, “Social Networks of LLM Agents,” July 2026, [arXiv:2607.03695](https://arxiv.org/abs/2607.03695). Narrow attention produces herding with an effective sample size bounded regardless of population size; wide attention recovers wisdom-of-crowds behavior only on undirected, degree-regular exposure graphs.
+25. <a id="ref-09-clarify"></a>Michael J. Q. Zhang, W. Bradley Knox and Eunsol Choi, “Modeling Future Conversation Turns to Teach LLMs to Ask Clarifying Questions,” ICLR 2025. <https://arxiv.org/abs/2410.13788>.
 
-26. <a id="ref-09-many"></a>Daniel J. Singer and Luca Garzino Demo, “The Future of AI is Many, Not One,” March 2026, [arXiv:2603.29075](https://arxiv.org/abs/2603.29075).
+26. <a id="ref-09-w2s"></a>Jiaxin Wen et al., “Automated Weak-to-Strong Researcher” (Anthropic Alignment Science, 2026). <https://alignment.anthropic.com/2026/automated-w2s-researcher/>. The human baseline and agent search used different budgets. Repeated queries made the test set function as a validation set; the authors separately tested transfer to entirely held-out datasets and reported a production-scale result within the noise floor.
 
-27. <a id="ref-09-correlated"></a>Elliot Kim, Avi Garg, Kenny Peng and Nikhil Garg, “Correlated Errors in Large Language Models,” *Proceedings of ICML*, 2025, [arXiv:2506.07962](https://arxiv.org/abs/2506.07962).
+27. <a id="ref-09-w2sgen"></a>Collin Burns et al., “Weak-to-strong generalization” (OpenAI, 2023). <https://openai.com/index/weak-to-strong-generalization/>.
 
-28. <a id="ref-09-control"></a>Ryan Greenblatt et al., “AI Control: Improving Safety Despite Intentional Subversion” (2023). <https://arxiv.org/abs/2312.06942>.
-
-29. <a id="ref-09-control-roadmap"></a>Google DeepMind, AI control roadmap (2026). <https://arxiv.org/abs/2607.13087>.
-
-30. <a id="ref-09-russell"></a>Stuart Russell, *Human Compatible: Artificial Intelligence and the Problem of Control* (Viking, 2019). <https://www.penguinrandomhouse.com/books/566677/human-compatible-by-stuart-russell/>.
-
-31. <a id="ref-09-offswitch"></a>Dylan Hadfield-Menell et al., “The Off-Switch Game” (2016). <https://arxiv.org/abs/1611.08219>.
-
-32. <a id="ref-09-clarify"></a>Michael J. Q. Zhang, W. Bradley Knox and Eunsol Choi, “Modeling Future Conversation Turns to Teach LLMs to Ask Clarifying Questions,” ICLR 2025. <https://arxiv.org/abs/2410.13788>.
-
-33. <a id="ref-09-w2s"></a>Jiaxin Wen et al., “Automated Weak-to-Strong Researcher” (Anthropic Alignment Science, 2026). <https://alignment.anthropic.com/2026/automated-w2s-researcher/>. The human baseline and agent search used different budgets. Repeated queries made the test set function as a validation set; the authors separately tested transfer to entirely held-out datasets and reported a production-scale result within the noise floor.
-
-34. <a id="ref-09-w2sgen"></a>Collin Burns et al., “Weak-to-strong generalization” (OpenAI, 2023). <https://openai.com/index/weak-to-strong-generalization/>.
-
-35. <a id="ref-09-mitigate"></a>Anthropic, “Automated researchers can reliably mitigate alignment failures” (2026). <https://www.anthropic.com/research/automated-researchers-mitigate-alignment-failures>.
+28. <a id="ref-09-mitigate"></a>Anthropic, “Automated researchers can reliably mitigate alignment failures” (2026). <https://www.anthropic.com/research/automated-researchers-mitigate-alignment-failures>.
 
 ### Additional sources
+
+- Jan Betley et al., “Emergent Misalignment: Narrow finetuning can produce broadly misaligned LLMs” (2025). <https://arxiv.org/abs/2502.17424>.
+- Anthropic Alignment Science, “The Persona Selection Model: Why AI Assistants might Behave like Humans” (2026). <https://alignment.anthropic.com/2026/psm/>.
+- Hoagy Cunningham et al., “Sparse Autoencoders Find Highly Interpretable Features in Language Models” (2023). <https://arxiv.org/abs/2309.08600>; Anthropic, “Mapping the Mind of a Large Language Model” (2024). <https://www.anthropic.com/research/mapping-mind-language-model>. Related probing work by Collin Burns and colleagues had earlier found truth-like directions without labeled examples. Collin Burns, Haotian Ye, Dan Klein and Jacob Steinhardt, “Discovering Latent Knowledge in Language Models Without Supervision” (2022). <https://arxiv.org/abs/2212.03827>.
+- Nina Rimsky et al., “Steering Llama 2 via Contrastive Activation Addition” (2024). <https://arxiv.org/abs/2312.06681>. Kenneth Li and colleagues used signals predictive of truthfulness to nudge answers while they were being produced. See Kenneth Li et al., “Inference-Time Intervention: Eliciting Truthful Answers from a Language Model” (2023). <https://arxiv.org/abs/2306.03341>.
+- Paul Christiano, Buck Shlegeris and Dario Amodei, “Supervising strong learners by amplifying weak experts” (2018). <https://arxiv.org/abs/1810.08575>.
+- Hunter Lightman et al., “Let’s Verify Step by Step” (process supervision, OpenAI, 2023). <https://openai.com/index/improving-mathematical-reasoning-with-process-supervision/>; Jan Hendrik Kirchner et al., “Prover-Verifier Games improve legibility of LLM outputs” (OpenAI, 2024). <https://openai.com/index/prover-verifier-games-improve-legibility/>.
+- Daniel J. Singer and Luca Garzino Demo, “The Future of AI is Many, Not One,” March 2026, [arXiv:2603.29075](https://arxiv.org/abs/2603.29075).
+
 
 ## Interlude — When It Goes Wrong
 
