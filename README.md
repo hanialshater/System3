@@ -1,4 +1,4 @@
-# System 3: Towards Fluent Autonomy
+# System 3: A Builder’s Philosophy of AI
 
 *Trust Chains, Agent Autonomy, and the Architecture of AI That Works*
 

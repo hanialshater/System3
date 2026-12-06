@@ -24,7 +24,7 @@ Complexity over engineering. Emergence over design. Capacity over power.
 
 It is the autumn of 2026 as I write this. Anthropic has already had a team of parallel Claudes build a C compiler, and OpenAI has set agents on the Navier–Stokes Millennium Prize Problem. Read past the headline and the builders are still there, repairing tools and trying to work out which answers to trust.[1](appendix-references.md#ref-00-agents-preface)
 
-How do we come to know things? Whose judgment do we trust? What do we want to do with the capacity we are building?
+What follows is philosophy, written by someone who builds. It takes the old questions about minds and puts them to AI agents that act: how anything comes to be known, whom to trust, how knowledge outlives the people who found it, how a mind can improve without fooling itself, and what we should want. Each chapter takes one question, answers it with something that can be built, and says what would show the answer wrong. The answers keep coming back as institutions.
 
 Leibniz wanted talented people to help him. Three centuries later, we are learning what becomes possible when a question can occupy thousands of artificial minds. This book sets out to rediscover the architecture that lets it happen.
 

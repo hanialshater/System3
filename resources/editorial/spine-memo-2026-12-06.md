@@ -163,10 +163,15 @@ Each recurring source gets one home. Other chapters refer back in a clause or no
 - Nothing merges to main without your OK.
 - Chapter 14, the fable, is not touched.
 
-## Decisions needed
+## Decisions (made 6 December, delegated by Hani)
 
-1. Edit the four one-line answers (sections 3–6) into your words.
-2. Where the early promise goes: preface, questions page, part pages, or a mix.
-3. Omar and the dog in Ch 8.
-4. Surface Value: move into Ch 10, or keep in the interlude.
-5. Ch 11: short chapter, or merged into Ch 12.
+1. **One-line answers.** The drafts in sections 3–6 stand as working answers. Each rebuild is tested on whether a cold reader can find its answer.
+2. **Early promise.** Done on this branch:
+   - Preface: the three general questions are replaced by one paragraph saying the book is philosophy written by a builder, one question per chapter, each answered with something that can be built and something that would show it wrong.
+   - New page `the-questions.md` after the preface: the thirteen questions by part, no answers, and a line for the fable.
+   - Back cover: `book-design/back-cover.md` (render with `render_back_cover.py --source book-design/back-cover.md`). It hints at science ("built it once before, over about four centuries") without naming it, to keep the reveal after Chapter 5. The full author bio stays inside the book.
+   - Part pages unchanged: Parts II and III already pose questions, and the questions page covers the rest.
+3. **Subtitle.** *A Builder’s Philosophy of AI* replaces *Towards Fluent Autonomy*: it says philosophy first, matches the back cover and the “philosopher-builder” of the author bio, and does not depend on a term the book defines only in Chapter 11. Changed in the README; the cover art and the Leanpub listing still need it.
+4. **Omar and the dog.** Keep as the opening of Chapter 8, cut to about 150 words, then straight to the grocery company’s proposal. Omar returns once, at the gradebook.
+5. **Surface Value.** The mechanism moves into Chapter 10; the City interlude keeps two sentences and a pointer.
+6. **Chapter 11.** Stays a short chapter, so nothing is renumbered again.
