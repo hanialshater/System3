@@ -552,9 +552,13 @@ Sources and notes are organized by chapter. Numbered citations in the text link 
 
 12. <a id="ref-13-humphreys"></a>Paul Humphreys, *Extending Ourselves: Computational Science, Empiricism, and Scientific Method*, Oxford University Press, 2004; and “The philosophical novelty of computer simulation methods,” *Synthese* 169(3), 2009, pp. 615–626.
 
-13. <a id="ref-13-kitcher"></a>Philip Kitcher, *Science, Truth, and Democracy*, Oxford University Press, 2001, on “well-ordered science”.
+13. <a id="ref-13-riemann"></a>Levent Alpöge, announcement of a proof of the Riemann hypothesis, made with Claude, 20 November 2026, with a four-page explanation and the Lean archive. For the machine checks (175,187 modules rechecked by the Lean kernel, only the standard axioms, the exported proof accepted by the independent nanoda kernel), see Andrew Sutherland’s verification report, MIT, updated 20 November 2026, and the tracking dashboard <https://nasqret.github.io/riemann-rev/>, which records the status as announced, machine-checked, not yet refereed. Status checked 6 December 2026.
 
-14. <a id="ref-13-access"></a>Anthropic, statement on access to Claude Fable 5 and Claude Mythos 5, 12 June 2026, <https://www.anthropic.com/news/fable-mythos-access>; Anthropic, announcement on redeploying Fable 5, 30 June 2026, updated 1 July, <https://www.anthropic.com/news/redeploying-fable-5>. Access to both models was suspended on 12 June 2026. The export controls were lifted on 30 June and Fable 5 was available globally again from 1 July; Mythos 5 was restored for a set of US organizations after US government approval on 26 June. Claude Mythos Preview, mentioned in Chapter 8, was an earlier Mythos-class model released to a limited set of organizations; Mythos 5 and Fable 5 were released on 9 June 2026.
+14. <a id="ref-13-buzzard"></a>Kevin Buzzard and Abhishek Saha, quoted in [“Riemann hypothesis: Has the world’s most famous maths problem been cracked?”](https://www.aljazeera.com/news/2026/11/21/riemann-hypothesis-has-the-worlds-most-famous-maths-problem-been-cracked), Al Jazeera, 21 November 2026. The article stresses that the claim was then unverified by human readers and that it was unclear how much of the argument was new mathematics.
+
+15. <a id="ref-13-kitcher"></a>Philip Kitcher, *Science, Truth, and Democracy*, Oxford University Press, 2001, on “well-ordered science”.
+
+16. <a id="ref-13-access"></a>Anthropic, statement on access to Claude Fable 5 and Claude Mythos 5, 12 June 2026, <https://www.anthropic.com/news/fable-mythos-access>; Anthropic, announcement on redeploying Fable 5, 30 June 2026, updated 1 July, <https://www.anthropic.com/news/redeploying-fable-5>. Access to both models was suspended on 12 June 2026. The export controls were lifted on 30 June and Fable 5 was available globally again from 1 July; Mythos 5 was restored for a set of US organizations after US government approval on 26 June. Claude Mythos Preview, mentioned in Chapter 8, was an earlier Mythos-class model released to a limited set of organizations; Mythos 5 and Fable 5 were released on 9 June 2026.
 
 ### Additional sources
 
