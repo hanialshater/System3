@@ -425,6 +425,20 @@
     "after": "A tiny amount of code at the top can command enormous capability underneath"
   },
   {
+    "id": "ch3-agent",
+    "chapter": 3,
+    "kind": "technical",
+    "figure": "booking",
+    "after": "you have the beginnings of a coding agent"
+  },
+  {
+    "id": "ch3-layers",
+    "chapter": 3,
+    "kind": "technical",
+    "figure": "layers",
+    "after": "They all go swimming."
+  },
+  {
     "id": "a035",
     "source_page": 35,
     "clip": [
@@ -460,7 +474,7 @@
     "exclude": [],
     "file": "assets/art/a036.jpg",
     "chapter": 3,
-    "after": "How the model searches, sees files, applies edits and receives feedback can matter almost as much as another clever prompt."
+    "after": "SWE-agent showed that the interface itself"
   },
   {
     "id": "a038",
@@ -492,7 +506,7 @@
     ],
     "file": "assets/art/a038.jpg",
     "chapter": 3,
-    "after": "implementation simply consumed enough attention that deciding what should exist and turning that decision into software felt like one activity."
+    "after": "The account screen worked perfectly."
   },
   {
     "id": "a041",
@@ -530,7 +544,7 @@
     ],
     "file": "assets/art/a041.jpg",
     "chapter": 3,
-    "after": "Share too little and everyone rediscovers the same lessons; share too much and the first successful idea becomes a local culture."
+    "after": "If every branch sees the current winner"
   },
   {
     "id": "a044",
@@ -568,7 +582,7 @@
     ],
     "file": "assets/art/a044.jpg",
     "chapter": 3,
-    "after": "By now we could generate genuinely different artifacts, which left the problem we had avoided from the beginning: which one is better?"
+    "after": "Different representations expose different mistakes."
   },
   {
     "id": "a050",
@@ -606,7 +620,7 @@
     "exclude": [],
     "file": "assets/art/a051.jpg",
     "chapter": 3,
-    "after": "The rule I ended up with was to keep enough separation between judges that their disagreement still means something."
+    "after": "Five copies of the same model given the same context"
   },
   {
     "id": "a052",

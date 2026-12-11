@@ -4,23 +4,31 @@
 
 The circle-packing agent could spend an hour pursuing some bizarre geometric idea and I did not have to sit beside it wondering whether version seventeen had more soul. We ran the evaluator.
 
-Then I asked for an educational demo.
+I have four children. Suppose I also have a free Saturday morning and a football academy whose website would like me to download a PDF.
 
-The first Merge Sort demos were exactly what you would expect. Bars moved around. Numbers changed places. Everything sorted correctly. If you already understood Merge Sort, you could follow them. If you did not, they mostly provided animated evidence that a computer was performing an algorithm.
+I open an AI coding tool.
 
-Try it with two piles of cards, each already sorted from smallest to largest. The left one reads 2, 5, 8. The right one reads 3, 4, 9. You can see all six numbers. How many do you need to look at to know which one comes out first?
+> Build me a booking page for the academy. Let parents choose an age group and reserve a place in a Saturday session. Make up some sessions so I can try it.
 
-Two. The smallest number in each pile is sitting at the front. Take the 2 away and the same trick works again, this time with 5 and 3. That tiny privilege is what you bought by going to all the trouble of sorting the two halves.
+A few minutes later I have a working preview. I click Saturday.
 
-I wanted a beginner to notice that. I could write a test that would catch the first number out of place in the animation. Where was I going to put the `assert` for the moment the beginner got it?
+*Create an account.*
 
-I tried two subjects, Merge Sort and Count-Min Sketch, a way to count things approximately when there are too many to keep track of. I had in mind the pleasure of a good Distill article or one of Jay Alammar’s visual explanations, where you suddenly see why somebody invented the thing.
+> I haven’t even found out whether you have a place for an eight-year-old. Why are we getting married? Show me the times first.
 
-Circle packing let the search be complicated because judgment was simple. Here judgment had become part of the problem.
+The page changes. I choose the eight-year-olds. Ten o’clock is available. I open the same page in a second browser and click the two buttons in quick succession. To my considerable satisfaction as a software tester and mild concern as a parent, I have booked the last place twice.
 
-I eventually called the work of deciding what to try next **Deep Mode**. I was still doing it myself. A surprisingly large part of my previous job had already disappeared.
+> You have just sold me the same place twice. Fix it.
 
-## Stubbornly Human
+I haven’t told the machine which file to open. I don’t know what language it chose. For all I know the database is a small boy with a pencil. I am steering the software by using it, describing what bothers me and trying the next version. I may never read a line of the code.
+
+That is **vibe coding** in the sense I mean here. *AI coding* covers a much wider range of work. An engineer can ask a model to write a function, read every line, reject half of it and take responsibility for the rest. In the academy example I have let go of the implementation almost entirely. I find out what I asked for by clicking on it.
+
+For a Saturday experiment this is tremendous fun. Before I let the thing take money from parents, I would like to know a little more about the boy with the pencil.
+
+## The Jar’s Entire Staff
+
+To see what the agent took off my hands, it helps to remember how recently I was doing the agent’s job.
 
 Models trained to continue text turned out to continue code.
 
@@ -38,49 +46,109 @@ Then the bug crossed three files and context itself became a job. Paste one clas
 
 We learned an obvious lesson surprisingly slowly: more context and better context are different things. If somebody asks for a spoon, emptying the entire kitchen onto the table does not help.
 
-SWE-bench tested this larger job using real GitHub issues:[1](appendix-references.md#ref-03-swebench) navigate an existing repository, make a change and survive the tests. The model had to do my job, the copy-and-paste one. Eventually we gave the model the repository and a terminal, and a coding agent became, at its simplest, this loop made executable. Software is unusually friendly to the arrangement: programs can be run, tests can say no, and Git can tell you exactly what changed and, if an experiment becomes sufficiently exciting, return you to the time before you had the idea. SWE-agent showed that the interface itself, how the model searches, sees files and receives feedback, can matter almost as much as another clever prompt.[2](appendix-references.md#ref-03-sweagent)
+## Inside a Coding Agent
 
-An early coding agent could follow one theory of a bug for an hour, using each new piece of evidence to improve the theory. I recognized the behavior. I had done it myself at two in the morning, with worse excuses. We gave the agent checkpoints, small patches and targeted tests. We put the expensive lessons about the repository in files the next session could read.
+Give the model a way to ask for a file and something interesting happens to my job.
 
-The agent could also remember too much. Suppose an agent decides early that our Merge Sort demo should use React and a recursion tree. It spends forty minutes building that version. Every later question now arrives in a context containing forty minutes of reasons, code and decisions supporting React and a recursion tree.
+Take the double booking. Suppose the model asks to search the project for the words *Reserve a place*. A program runs the search and returns a few lines from the page. One of them calls a function named `reserve`. The model asks to see that function. Two exchanges in, it is reading a file whose name neither of us knew when we started.
+
+Who did the searching? The model produced a request. Ordinary software carried it out and put the result into the next conversation with the model. The model now has a different question to answer, because the world has answered the previous one. Put that exchange in a loop, give it tools and a job, and you have the beginnings of a **coding agent**.
+
+![The coding agent checks the last place twice, using each result to choose its next action.](../book-design/curated/assets/diagrams/ch3-agent.png)
+
+Suppose the function checks whether a place is free, then writes a reservation. The agent can try to reproduce my complaint. It makes a test session with one place left, books it twice in a row and gets one acceptance and one refusal. The test passes. I am apparently lying.
+
+Then it asks me a very good question.
+
+> Did you wait for the first confirmation before you clicked again?
+
+No. I told you about the two browsers. Go back and read what I told the agent.
+
+Now the agent can write a different test. Arrange for both requests to check availability before either writes the booking. Both see one place. Both say yes. The boy has two pencils.
+
+One possible repair is to make claiming the place a single indivisible operation in the database. Whoever gets there second finds the place gone. The agent edits the code, runs the test again and checks that two children can still book when there are two places. I have seen fixes for overbooking that would have achieved a perfect record by closing the academy.
+
+There is a decision after every result. Read another file? Change the test? Try the page in a browser? Ask me what happened? Stop? An agent can also run out of time, reach a permission boundary or simply decide too early that it has finished. Before I trust the repair, I want to know which test failed before the change, what passed afterwards and what it never tried. “Fixed!” is a delightful message to receive twice about the same bug.
+
+SWE-bench tested this larger job using real GitHub issues:[1](appendix-references.md#ref-03-swebench) navigate an existing repository, make a change and survive the tests. Software is unusually friendly to the arrangement: programs can be run, tests can say no, and Git can tell you exactly what changed and, if an experiment becomes sufficiently exciting, return you to the time before you had the idea. SWE-agent showed that the interface itself, how the model searches, sees files and receives feedback, can matter almost as much as another clever prompt.[2](appendix-references.md#ref-03-sweagent)
+
+The software surrounding the model is often called its **harness**. In our academy it decides which tools are available, which files the agent can change, how much it can spend and whether it can touch the real booking system. I would happily give it a hundred imaginary children and a fresh database to ruin every morning. It can ask before it emails anybody’s mother.
+
+The harness also has to decide what the model gets to see on its next turn. That working material is its **context**. A long afternoon can produce more code, test output and abandoned theories than will fit. Keep the line about the two browsers. We can probably let go of the first forty pages of successful installation messages.
+
+Some things need to survive the afternoon. A test saved in the project can catch the same bug six months later, when the conversation that produced it is long gone. The next agent can run it without knowing anything about me or my Saturday.
+
+The jar had acquired its own staff.
+
+## The Application Arrives
+
+A football academy needs somewhere to keep bookings, a way to recognize a returning parent and an address on the web. It is extraordinary how much work one can do on a booking application before there is anywhere to book.
+
+Prepared environments such as Replit and Lovable can put much of that machinery within reach of the agent from the start. Give it a place to run the application, a database it can connect to and a preview I can open, and I can start objecting to the product considerably earlier.
+
+The double booking was a bug. The account screen worked perfectly. I wanted it moved anyway.
+
+That second complaint is where I started to get interested in the person sitting in front of the screen.
+
+## The Five Layers of AI Coding
+
+Here is my map of the work. Read it from the bottom up as a history of what I learned to hand over. Read it from the top down to see how a parent’s Saturday eventually becomes a line of code.
+
+**Layer 0 — Model.** Given the booking function and my complaint, a language model such as GPT, Claude or Gemini can suggest that two requests saw the same empty place. It can write a test for that guess. At this point the test is text.
+
+**Layer 1 — Agent.** A coding agent such as Claude Code or Codex can put the test in the project, run it, read the failure and change the implementation. Now I have a result I can inspect.
+
+**Layer 2 — Application.** The environment supplies a running world for the work. The page in my browser and the page in yours can talk to the same database. We can finally fight over the last place.
+
+**Layer 3 — Deep Mode.** Parents still leave without booking. Why? Perhaps they resent the login. Perhaps all the ten o’clock places go in the first minute and the only session left is at seven. Someone has to decide what evidence would separate those explanations and what to try next. I call my attempt to give that job to the system *Deep Mode*.
+
+**Layer 4 — Desire.** Why was I booking football in the first place? I wanted my daughter to spend Saturday morning with her friends. They all go swimming.
+
+![Five layers of AI coding, from the model that suggests a test to the person deciding what Saturday is for.](../book-design/curated/assets/diagrams/ch3-layers.png)
+
+These are responsibilities. You won’t necessarily find five programs if you open the box. One product can cover several layers, and the same model can write the booking function on one turn and suggest interviewing parents on the next. The useful question is which decisions the system can carry through without waiting for me.
+
+Give an agent the instruction *move login after the timetable* and it may make a hundred decisions about how to do it. I have already decided that login deserves its afternoon. Give it the problem *find out why parents leave* and it may come back asking for the attendance records, or permission to talk to three parents, before it touches a line of code. It may conclude we need a later session and the software is fine.
+
+Software projects like to settle what we want before work begins, preferably in Jira, where the answer can remain wrong in a structured and searchable format. Real goals are less cooperative. Seeing a solution can change what I realize I wanted. That problem is bigger than AI coding, so for now I am leaving it at the top of the stack.
+
+## Why Am I Still Sitting Here?
+
+I had stopped copying files. I had stopped carrying error messages back and forth. I could even leave the agent alone to fix the double booking.
+
+But I was still sitting there.
+
+Who had opened the second browser? Who had objected to the account screen? Who had decided that another afternoon spent making a very efficient booking form might be a waste of everybody’s time?
+
+The human in the vibe coder’s seat was running an investigation. Most of mine consisted of looking at what came back, feeling that something was off and trying to work out what on earth to ask for next.
+
+**Given everything we have learned so far, what should we try next?**
+
+Could I give the machine that job too?
+
+## Teaching Merge Sort
+
+For the experiment I wanted something I could build over and over without inconveniencing any parents. I went back to algorithms. This time the job was to teach one.
+
+The first Merge Sort demos were exactly what you would expect. Bars moved around. Numbers changed places. Everything sorted correctly. If you already understood Merge Sort, you could follow them. If you did not, they mostly provided animated evidence that a computer was performing an algorithm.
+
+Try it with two piles of cards, each already sorted from smallest to largest. The left one reads 2, 5, 8. The right one reads 3, 4, 9. You can see all six numbers. How many do you need to look at to know which one comes out first?
+
+Two. The smallest number in each pile is sitting at the front. Take the 2 away and the same trick works again, this time with 5 and 3. That tiny privilege is what you bought by going to all the trouble of sorting the two halves.
+
+I wanted a beginner to notice that. I could write a test that would catch the first number out of place in the animation. Where was I going to put the `assert` for the moment the beginner got it?
+
+I tried two subjects, Merge Sort and Count-Min Sketch, a way to count things approximately when there are too many to keep track of. I had in mind the pleasure of a good Distill article or one of Jay Alammar’s visual explanations, where you suddenly see why somebody invented the thing.
+
+Circle packing let the search be complicated because judgment was simple. Here judgment had become part of the problem.
+
+One difficulty appeared almost immediately. The agent could remember too much. Suppose an agent decides early that our Merge Sort demo should use React and a recursion tree. It spends forty minutes building that version. Every later question now arrives in a context containing forty minutes of reasons, code and decisions supporting React and a recursion tree.
 
 Humans call our version of this sunk cost. The agent has a respectable excuse: its context window is literally full of evidence that this is what the project is.
 
 So we started giving different attempts different histories. A fresh branch does not have to spend half its intelligence escaping assumptions accumulated by the previous one.
 
-Together, the interfaces, execution loop, context management and safeguards make up the agent’s harness, meaning here everything built around the model so it can work, of which the evaluator is only one part. The jar had acquired its own staff.
-
-Prepared environments such as Replit and Lovable took another job off my hands. Ask for a booking app for a football academy and you can get to the booking form while you still remember why you wanted one. Once you can use the thing, you start having opinions.
-
-Maybe we decide customers should create an account before seeing availability. It sounds reasonable: we need their details eventually. Then we build it and the experience immediately feels annoying. Parents arriving from a Google search do not want to establish a lifelong digital relationship with a football academy before discovering whether Saturday at ten is available. So login moves later, and the artifact becomes something we think with.
-
 Back at the sorting table, I could ask for a recursion tree. Suddenly the simple act of sorting six numbers resembles the organizational chart of a German corporation. Should I put the array beside the tree? Would that give a beginner two places to get lost? Or had I spent the afternoon explaining the split to somebody who was stuck on the merge?
-
-## The Five Layers of AI Coding
-
-By then I had a rough map. Each layer marked a different kind of work we had learned to delegate, or were still trying to. I could draw the stack afterward because each working layer had made the next unfinished job easier to see.
-
-**Layer 0—Model.** GPT, Claude, Gemini and whatever comes next: general capability in language, code, reasoning and vision.
-
-**Layer 1—Agent.** Put the model in an environment where it can act. Claude Code, Codex and similar systems search repositories, edit files, execute commands and react to results.
-
-**Layer 2—Application.** Prepared environments remove much of the repeated software plumbing and let the conversation stay closer to the application itself.
-
-**Layer 3—Deep Mode.** The problem-solving layer: decide what to try, why something failed, which evidence matters, and whether the current direction deserves another iteration.
-
-**Layer 4—Desire.** What do we actually want? This is the problem I have mostly been avoiding.
-
-Software likes that question to have been answered before work begins, preferably in Jira, where the answer can remain wrong in a structured and searchable format. Real goals are less cooperative. Seeing a solution can change what I realize I wanted. That problem is bigger than AI coding, so for now I am leaving it at the top of the stack.
-
-The borders are fuzzy. Coding agents make product decisions; design systems generate code; tomorrow’s products will rearrange the boxes again.
-
-People often call the experience of working this way *vibe coding*. I will use *AI coding* for the broader stack, but *vibe coder* remains a wonderfully accurate name for the human sitting near Layer 3: looking at what came back, deciding what feels wrong, asking for another direction, killing one idea, keeping part of another, and steering the process without having an algorithm for how.
-
-The lower layers increasingly answer a version of the same question, *how do we make this?* Deep Mode asks a different one:
-
-**Given everything we have learned so far, what should we try next?**
-
-That was the part I still seemed to be doing manually. So I watched what I was actually doing in that seat.
 
 ## What I Was Still Doing
 
@@ -248,7 +316,7 @@ And that made the remaining human job painfully obvious. I still decided when to
 
 ## Deep Mode
 
-So I tried giving that job to an orchestrator. By now the system had a respectable vocabulary of moves, but there was no reason every problem should use them in the same order.
+So I tried giving that job to an *orchestrator*, an agent whose tools included other agents. A coding agent could choose to open a file. This one could choose to commission a second design, ask a critic to try it or send a researcher after a question neither designer could answer. By now the system had a respectable vocabulary of moves, but there was no reason every problem should use them in the same order.
 
 Research first may be sensible for one task and destructive for another because it anchors every branch before anything original appears. Five builders may reveal useful diversity or reproduce one mistake five times. Evaluator disagreement may justify another experiment, or one evaluator may simply be confused. A visual mockup may deserve implementation, or it may already have revealed enough to kill the idea cheaply.
 

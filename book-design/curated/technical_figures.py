@@ -16,6 +16,8 @@ PAPER = HexColor('#fcf6e7')
 RECORDS = []
 
 SPECS = {
+ 'booking': (334, 'Inside a coding agent', 'The harness runs permitted tools and returns their results. The model can ask for another action, report a result or ask for help.'),
+ 'layers': (477, 'Five layers of AI coding', 'Read upwards to see what the human hands over. A single product can take on several of these jobs.'),
  'reference': (310, 'Twenty-six circles, one fixed boundary', 'Redrawn from AlphaEvolve’s published coordinates (B.12, Construction 1). All 26 circles satisfy the constraints; sum of radii = 2.635862756.'),
  'history': (205, 'What is being searched?', 'These roles overlap and combine; they are not eras in which one method replaces another.'),
  'hill': (180, 'A local rule meets a crowded square', 'Twenty-six-circle schematic, not recovered run snapshots. Chapter-reported score: about 1.33 at the start, 2.26 at the end.'),
@@ -192,3 +194,42 @@ class TechnicalFigure(Flowable):
   self.label('8  Revise the institution',0,223,10.5,True,BLUE)
   self.line(149,219,312,219,BLUE);self.line(312,219,312,138,BLUE);self.arrow(312,138,296,138)
   self.caption_top=43
+
+ def draw_booking(self):
+  self.label('REQUEST',4,291,9,True,BLUE)
+  self.label('“You sold the last place twice.”',77,291,11)
+  self.arrow(130,283,130,263)
+  for y,title,detail in [(218,'Model chooses an action','Try two bookings at the same time.'),
+                         (145,'Harness checks permission and runs the tool','The test sends two requests for one place.'),
+                         (72,'Result enters the next turn','Both bookings succeeded. The test failed.')]:
+   self.box(4,y,252,44,PALE if y==218 else PAPER)
+   self.label(title,14,y+27,10.6,True,BLUE)
+   self.label(detail,14,y+10,10.5)
+   if y>72:self.arrow(130,y-1,130,y-28)
+  self.line(256,94,283,94,BLUE,.8)
+  self.line(283,94,283,240,BLUE,.8)
+  self.arrow(283,240,257,240)
+  self.canv.saveState()
+  self.canv.translate(301,108);self.canv.rotate(90)
+  self.label('Return with new evidence',0,0,10,True,BLUE)
+  self.canv.restoreState()
+  self.caption_top=47
+
+ def draw_layers(self):
+  rows=[
+   ('Desire','What do we want from Saturday?', 'A morning with friends. They all go swimming.'),
+   ('Deep Mode','Why are parents leaving?', 'Compare the login explanation with the early start.'),
+   ('Application','Where can we try it?', 'Two browsers share one timetable and one database.'),
+   ('Agent','Does the booking test pass?', 'Run the test, inspect the failure, edit and try again.'),
+   ('Model','What could explain the double booking?', 'Suggest a cause and write a test as text.')]
+  for i,(name,question,example) in enumerate(rows):
+   y=371-i*79
+   self.box(1,y,331,68,PALE if i==1 else PAPER)
+   self.canv.setFillColor(BLUE)
+   self.canv.circle(22,y+47,12,fill=1,stroke=0)
+   self.label(str(4-i),22,y+43,12,True,PAPER,True)
+   self.label(name,45,y+43,13,True,BLUE)
+   self.label(question,45,y+26,11,True)
+   self.label(example,45,y+10,10.5)
+   if i<4:self.line(22,y,22,y-11,GOLD,1.2)
+  self.caption_top=39
