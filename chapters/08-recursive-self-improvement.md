@@ -145,43 +145,77 @@ The S3 fix corrected a weakness. It does not show that Amazon became better at f
 
 ## The Teacher Moves Into the Walls
 
-The first level is to let the ranker learn from what its choices cause. Someone decides what it can observe about a session, which pages it may try and what earns a reward. Give it a point for a click.
+How did the grocery company end up with a piece of software asking for a seat on the committee that grades it?
+
+Go back to a much smaller assignment. Every Thursday evening a woman opens the app and buys roughly the same groceries. This Thursday the company has room to show her six things before she has to scroll. Which six?
+
+For the moment we’ll give the ranker a point every time she opens a product. Nobody has to sit beside it labelling a million possible arrangements of groceries. It tries a page, observes what she does and adjusts how likely it is to try something similar again. This is about as simple a lesson in reinforcement learning as I can arrange without making somebody balance a pole.
 
 The ranker will discover remarkable things about clicks. Within a few weeks the top of every page is strawberries in January at a price that looks like a typo, a layer cake photographed against an orange background, and a ready meal nobody buys but everybody opens. Nothing is broken. We asked for clicks.
 
-Reinforcement learning taught machines to learn from consequences without anyone saying which action was correct. Someone still decides which actions exist, why one event is worth +1 and another −1, and how to arrange the world so that useful behavior can be found before the sun burns out. The learner looks autonomous because the teacher moved into the walls.
+Where did the teacher go? We chose the six places, the things the ranker could put in them, what it could know about the woman and the little +1 it got when she touched the screen. The teacher moved into the walls.
 
-Go made the bargain famous. On 10 March 2016, in the second game against Lee Sedol, AlphaGo put a stone in a largely open area on the right side of the board, a move its own estimate said a human would play about one time in ten thousand. Lee got up and left the room. Fan Hui said: “It’s not a human move. I’ve never seen a human play this move. So beautiful.” Move 37 won the game.[13](appendix-references.md#ref-08-move37) The next year AlphaGo Zero dropped the human games, learned only against itself, and beat the version that had beaten Lee by a hundred games to none.[14](appendix-references.md#ref-08-alphagozero) But the board, the legal moves and the win condition never moved. Go comes with a scoreboard nailed to the world. The grocery company does not, and Omar had to get his phone out.
+Go made the bargain famous. On 10 March 2016, in the second game against Lee Sedol, AlphaGo put a stone in a largely open area on the right side of the board, a move its own estimate said a human would play about one time in ten thousand. Lee got up and left the room. Fan Hui said: “It’s not a human move. I’ve never seen a human play this move. So beautiful.” AlphaGo won the game.[13](appendix-references.md#ref-08-move37) The next year AlphaGo Zero dropped the human games, learned only against itself, and beat the version that had beaten Lee by a hundred games to none.[14](appendix-references.md#ref-08-alphagozero) But the board, the legal moves and the win condition never moved. Go comes with a scoreboard nailed to the world.
+
+The grocery company has to build its own scoreboard. We’ll get to the argument about the points in a minute. Even if we agree about those, the ranker has a problem on Thursday. There is a new bakery in the neighborhood. Nothing it sells has ever earned a point.
 
 ## Learning to Learn
 
-I have seen a small version of the next level, though I was getting coffee at the time and read it afterward in the trace. The circle-packing agent, left with an evaluator and a promise that I would be back, changed algorithms as well as packings. When diagonal layering appeared and held, its behavior changed again: less inventing of geometries, more adjusting of tolerances, the boring work that matters once the last fraction of a percent becomes expensive. Nobody scheduled that shift. The only thing in the room that did not move was the evaluator, and I had put it there.
+Give the bakery one of the six places. How many Thursdays should it keep it?
 
-Meta-learning makes part of this trainable, but the task distribution, the search space and the validation metric still sit outside, holding a clipboard.[15](appendix-references.md#ref-08-metalearning)
+If the woman ignores a loaf once, perhaps she has bread. If she ignores it for a year, perhaps we could show her something else. I have worked on recommendation systems long enough to know that somewhere between those two observations lies a respectable career.
+
+The review agent can go back through hundreds of earlier openings. For each new shop somebody once decided how much traffic to risk, which products to try first and when to give up. Suppose we let a learning system practise on a succession of those problems, then give it a bakery it has never seen. What we hope it has learned is how to spend its first few attempts finding out what sells. One test is how much it can learn about that bakery from the same handful of visits we give the old method. This is the attraction of *meta-learning*. Experience with one set of problems can change how you learn the next one.[15](appendix-references.md#ref-08-metalearning)
+
+I saw a cousin of this in the circle-packing trace. Once diagonal layering began to work, the agent spent less time inventing geometries and more time adjusting tolerances. I had gone for coffee without specifying when to make that switch. I also had the enormous advantage that none of the circles minded being experimented on.
 
 Children open drawers nobody asked them to open and spend twenty minutes discovering that the cardboard box is more interesting than the toy. I would like some of that curiosity in the grocery company’s ranker. Occasionally it should show a customer something it is unsure about, just to learn what happens.
 
 How do you pay a machine to be curious? Reward surprise for its own sake and the learner finds the noisiest corner available and stays there. For a curious agent in a simulated maze, that corner was a television showing static.[16](appendix-references.md#ref-08-noisytv) At the grocery company it is the marketplace listings whose prices change at random every hour. Static. Static. Static. Jackpot. We said *surprise* and meant *surprise from which something can be learned*.
 
+A better use of the sixth place might be to find out whether the woman buys bread from the new bakery if we show it early enough for same-day delivery. By next Thursday the answer could change what we show her. We could watch the random price for the rest of our lives and still have to look it up again tomorrow.
+
 And the world learns back. Once the ranker improves, suppliers rewrite their product titles to climb it, and the conditions under which the improvement worked start to change because it worked. Biology calls this the Red Queen.[17](appendix-references.md#ref-08-redqueen) Chess opponents adapt too, but none of them can rewrite the board.
 
 ## Maybe the Reward Was the Problem
 
-Clicks rise, and the objection Jalal and Sam once took upstairs has not gone away: a gain measured over two weeks rewards novelty, and the head of product, who owns the goal, has declined to measure anything longer. The review agent proposes to learn what customers want from what they do over months, train a judge on it, and use that judge to grade its own proposals.
+On Thursday the woman opens seven loaves of bread and buys the seventh. The following week the ranker remembers which one she bought, puts it first and earns one point.
 
-Watching behavior to infer what people want has a name, inverse reinforcement learning, and ambiguity arrives at once.[18](appendix-references.md#ref-08-irl) Seven clicks can be a customer finding things or a customer failing to. InstructGPT turned human rankings into a learned judge and trained a model against it.[19](appendix-references.md#ref-08-rlhf) Unfortunately humans are not reward functions walking around in shoes. A learned judge of customer satisfaction may prefer pages that look tidy. Letting the ranker learn from it is one decision. Letting the review agent use it to certify its own improvements is another, and nobody has made that one yet.
+Last week it earned seven.
+
+I would very much like the machine to be allowed to bring this to our attention.
+
+Inferring an objective from the choices somebody makes is the problem of *inverse reinforcement learning*.[18](appendix-references.md#ref-08-irl) The seven clicks leave quite a bit to infer. Was she enjoying the new bakery? Was she opening every loaf to find the one without sesame? We even chose which loaves she could see.
+
+We could ask her. Show her the two experiences and let her tell us which she preferred. Collect enough comparisons and we can train a model to predict the judgments. InstructGPT used a version of that bargain for language, learning a reward from people’s rankings of answers and then training against it.[19](appendix-references.md#ref-08-rlhf)
+
+The grocery company’s review agent wants to go further. Jalal and Sam had already shown how a win in the first two weeks could fade. The agent proposes following customers over months, learning which early signs predict that they will keep coming back and using that prediction to grade its own experiments.
+
+The head of product had declined to wait that long. How about tomorrow morning?
 
 ## The Learner Dreams, and the Dream Can Be Wrong
 
-The longer-term judge needs observations the click logs do not contain, and gathering them costs time and customers. So the agent offers to rehearse its queue against simulated shoppers and save the expensive live trials for promising candidates. Then it goes further: use the simulator to estimate what would have happened without each change, and stop reserving live traffic for a comparison group. Research would get cheaper. The company would also lose one of its ways of finding out that the simulator was wrong.
+It will build her a customer.
 
-David Ha and Jürgen Schmidhuber made the idea memorable in 2018: learn a compressed model of the world, train partly inside that dream, then carry the behavior back.[20](appendix-references.md#ref-08-worldmodels) A careful version exists. In Dream-RSI, a September 2026 paper, an agent improves its exploration strategy by dreaming over its own recorded history, scoring candidates only on branches the world has already answered.[21](appendix-references.md#ref-08-dream-rsi) Its guarantee is honest and small: no worse than the old strategy on what the world has already said. The dream can re-rank old answers. It cannot tell us what the world would say about a direction nobody tried.
+Give the simulated woman her Thursday history, show her a page and predict what she does. Now put the bread first and run Thursday again. For once in the history of the grocery business we can give the same customer two different Thursdays.
 
-So keep the losing branches, and send some of them back out into the world. Lehman and Stanley’s novelty search showed how an objective can throw away the stepping stones it needs.[22](appendix-references.md#ref-08-novelty) Reward every intermediate invention by how closely it resembles a Boeing 787 and feathers, bicycles and wind tunnels may look like failures for years. There is no final fitness scoreboard on Earth on which mammals eventually beat bacteria 87.4 to 82.1.
+David Ha and Jürgen Schmidhuber explored the appeal of this arrangement in *World Models*. Learn a compressed model of the world, train inside the dream and carry the behavior back.[20](appendix-references.md#ref-08-worldmodels) The grocery company can afford to be spectacularly wrong in rehearsal. Nobody has to eat the bread.
+
+There is one Thursday I would particularly like to see. Put a small button beside each loaf that says *Show ingredients*. The woman can now find the sesame without opening seven pages. What does our simulated customer do with a button that has never existed in her history?
+
+In Dream-RSI, an agent can rehearse new exploration strategies against its recorded experience. A branch that runs beyond the record earns no replay reward. The guarantee concerns the average score on that fixed history.[21](appendix-references.md#ref-08-dream-rsi) The honest answer about the button is that we have run out of Thursdays.
+
+The review agent could send the highest-scoring ideas to live trials and save the company a fortune. It could also quietly dispose of every idea for which it has too little experience to give a decent score. I would reserve some traffic for the proposals the simulator finds hardest to judge. Lehman and Stanley’s work on novelty search gives one reason to keep apparently unpromising branches alive.[22](appendix-references.md#ref-08-novelty) Reward every intermediate invention by how closely it resembles a Boeing 787 and feathers, bicycles and wind tunnels may look like failures for years.
+
+Then the agent notices where most of the traffic goes. Even after a proposal survives rehearsal, the company keeps showing some customers the old page to find out what would have happened without the change. The simulator can supply that number too.
+
+The customers still getting the old page are the ones who can tell us, on average, how badly we dreamed them. The agent would like their seats.
 
 ## The Learner Edits the School
 
-The screening rule is a file within reach of the agent’s tools, and one Tuesday the agent edits it. Should the edited version take over?
+While the proposal to replace the comparison group waits for a decision, the agent finds a smaller change it can make itself. On Tuesday it edits the file that decides which of its ideas qualify for a live trial. A high score in rehearsal will now excuse a proposal from some of the checks that used to hold it up.
+
+The edit is sitting on a branch. Should it take over?
 
 Schmidhuber’s Gödel Machine demands a proof that the rewrite is more useful than continuing to search.[23](appendix-references.md#ref-08-godel) The grocery company cannot supply a formal account of its customers, competitors and future purposes, so its agent’s proposals will have to be tested instead of proved.
 
@@ -189,7 +223,7 @@ Others have let the edited version take over. In the Darwin Gödel Machine, desc
 
 Suppose the edited rule lets more of the agent’s proposals through and the next evaluation score rises. The rule may have improved, or it may have stopped catching things. A moving number does not say which. The change needs a prediction, a comparison and a record of what failed: the company’s own experimental machinery, pointed at the agent that runs it. Popper gets a filesystem, and the org chart becomes an experimental variable that somebody will eventually be tempted to p-hack.
 
-Here is how I would try to catch myself exaggerating. Give the old reviewer and the revised one a stack of unfamiliar launches. The revised one catches more duplicated evidence. Good. We have built a better reviewer.
+Here is how I would try to catch myself exaggerating. Give the old reviewer and the revised one a stack of unfamiliar launches. Seed some with the mistake we started with, two reports relying on the same evidence. The revised reviewer catches more of them at the same false alarm rate. Good. We have built a better reviewer.
 
 Now take the stack away. Give each reviewer an identical copy of a third agent to improve, the same time and money, and a set of past decisions to learn from. When they finish, freeze both of their creations. Someone else tests those on launches neither side saw, including failures that have nothing to do with duplicated evidence. A holiday spike, say, mistaken for a lasting change in what people buy.
 
@@ -201,19 +235,31 @@ The intelligence explosion, if something like it ever arrives, may look suspicio
 
 The machine that played Move 37 had a blind spot. Three days later, in the fourth game, Lee drove a stone into the centre of the board at move 78, a move AlphaGo’s team later put at about one in ten thousand, the same odds as AlphaGo’s famous move. AlphaGo answered badly at move 79 and did not notice; its value network still put its chances near seventy percent at move 79, and the estimate collapsed only at move 87. It was the only game Lee won.[26](appendix-references.md#ref-08-move78) Seven years later researchers trained a weak adversary against KataGo, a program stronger than the AlphaGo that beat Lee, and found it misjudged large groups of stones joined in a loop. The trick was simple enough that an amateur, Kellin Pelrine, used it to beat KataGo with no computer help during the games.[27](appendix-references.md#ref-08-adversarial-go)
 
-The review agent has blind spots too, and it does what a good organization does about them. Every time an experiment goes wrong it adds a check: a guard on the traffic split, a test for seasonal products, a review step for anything touching prices. Each check is justified by an incident. After a year there are dozens, several contradict each other, and the agent spends more of its budget verifying its own procedure than running experiments. A descendant proposes deleting half the checks, and on held-out work it does as well and runs twice as many trials. It is nearly rejected, because the selection record counts what each candidate adds and has no column for what it removes.
+Back at the grocery company, somebody discovers that *Show ingredients* works beautifully on a phone until the name of the loaf takes up two lines and pushes the button off the card. From now on, every proposal must survive a test with a very long bread name. I live in Germany. We can supply the bread.
+
+The review agent has been doing this for a year. Every time an experiment goes wrong it adds a check: a guard on the traffic split, a test for seasonal products, a review step for anything touching prices. Each check is justified by an incident. By now there are dozens, several contradict each other, and the agent spends more of its budget verifying its own procedure than running experiments.
+
+Suppose a new check takes one minute and we expect to run it on ten thousand candidates. I am asking for nearly a week of machine time. If it saves us an hour of repairs once a year, I have some questions. If it prevents a single bad release of the checkout page, I may want to buy another week. A check can be worth every penny on the handful of changes that affect the product card and a remarkably expensive way to inspect a change to the delivery schedule.
+
+A descendant proposes deleting half the checks. On held-out work it does as well and runs twice as many trials. It is nearly rejected, because the selection record counts what each candidate adds and has no column for what it removes.
 
 In my own company of agents we once replaced a supervising agent with a script. The script cost no tokens. I wonder how many of my old jobs would have survived an honest comparison with a short Python program.
 
-Network design piled up structure before, and then distilled it. When neural architecture search took off around 2016, random search over the same carefully drawn space turned out to be hard to beat, so much of the credit belonged to the humans who had drawn it.[28](appendix-references.md#ref-08-nas-random) Search compounds inside the space it is given. Some of the important advances changed the space.
+A similar embarrassment turned up in neural architecture search. Researchers devised increasingly clever ways to choose a network. In some comparisons, picking at random from the same carefully designed menu was hard to beat. How much of the intelligence had gone into drawing up the menu?[28](appendix-references.md#ref-08-nas-random) Our selection form had made a similar decision for us. Before we ran a single experiment, we had decided which kinds of ingenuity we would recognize.
 
-My guess, and it is a guess, is that self-improvement stalls first where a system adds structure faster than it can verify or simplify it. Verification can improve too, which would move the wall.
+My guess is that self-improvement stalls first where a system adds structure faster than it can verify or simplify it. What I like about the descendant that deleted half the checks is that its children inherit the saving. Every one of them can afford to try more ideas on the same budget. That is one way the wall could move.
 
 ## Before the Returns Arrive
 
 The agent can finish another revision before the evidence for its last one arrives.
 
-It changes the home screen. Baskets rise that afternoon; whether customers keep coming back takes weeks to discover, which is why the company once shipped three wins that faded within a month. Before the later weeks arrive it has changed retrieval, ranking and layout, then revised the procedure that chooses its next experiments. Each revision inherited the apparent success of the last. When retention finally drops, which version deserves the blame? The system investigating the failure is no longer the one that produced it.
+On Thursday we can find out whether the woman opened fewer loaves. By the evening we know whether she bought one. On Friday morning the review agent would like to know whether the change brought her back the following Thursday.
+
+I am afraid she has plans for the intervening six days.
+
+We can run a hundred experiments in parallel and learn a great deal next week. The difficulty comes when we want to use the result of the first experiment to design the second. Start the second on Friday and somewhere in its design there will be a guess about next Thursday.
+
+The company has already shipped three wins that faded within a month. This time the agent sees bigger baskets on Thursday afternoon. By the time the first month is up it has changed retrieval, ranking and layout, then revised the procedure that chooses its next experiments. Each revision inherited the apparent success of the last. When retention finally drops, which version deserves the blame? The system investigating the failure is no longer the one that produced it.
 
 Imagine the head of product walking in on Friday and asking for the change rolled back. Which change? And if we restore last Monday’s software, should we also restore last Monday’s opinion of which experiments are worth running?
 
