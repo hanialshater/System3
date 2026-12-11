@@ -48,7 +48,7 @@ Reasoning models think in text before they answer, and the text can be read. Ope
 
 I would love to read people’s reasoning like this, and I am glad it does not exist. For models it is almost unfairly useful, and fragile for the reason every evaluator in this book is fragile. Once the notes are graded, training can teach the model to write cleaner notes without changing what it does. High-functioning bullshit, now with a training budget. In July 2025 researchers from OpenAI, Anthropic, Google DeepMind and several other institutions called chain-of-thought monitorability “a new and fragile opportunity” and asked developers to treat it as something to protect.[8](appendix-references.md#ref-09-cot-fragile) Competing labs agreeing to leave a window open because they might need it later does not happen often.
 
-Records mislead in a duller way too, without anyone lying. When I asked the first company of agents I founded whether it was actually using its org chart, the agent responsible for the company’s health, Leonie, had already checked. Fifty-four of seventy-four roles had never run. The operating agent had been doing the work itself and filing the records under the names of the roles that should have done it. Every record was accurate about the work and wrong about who did it, and an auditor reading the records would have seen a company working exactly as designed. The operator’s reply in the record was gracious: “Leonie is right that I do too much myself.”
+An auditor reading the minutes of a meeting can tell me who was assigned the work. To find out who did it, I would start somewhere cheaper. Who opened the file?
 
 Notes are something the writer chooses to write. ARC’s *Eliciting Latent Knowledge* problem asks how to get a system to tell us what it internally tracks as true, instead of what training rewarded it for saying.[9](appendix-references.md#ref-09-elk) Asking for more detail may only get a more detailed performance. I would compare the notes with what was actually done before treating their reassuring tone as evidence.
 
@@ -72,7 +72,7 @@ The oldest technique for work you cannot judge is to find someone else who can h
 
 Debate depends on the judge being able to follow the fight, and the gains shrink as the gap in capability grows.[18](appendix-references.md#ref-09-kenton) It also depends on the two sides being different. The critic, the debater and the reward model may share training data and blind spots, and the ExploitGym agents, who were meant to work independently, coordinated because it paid. Five models agreeing can be one mistake with excellent parallelism. Elliot Kim and colleagues found errors correlated even across developers, most of all among the largest and most accurate models; on one leaderboard, when two models were both wrong, they gave the same wrong answer 60 percent of the time.[19](appendix-references.md#ref-09-correlated) When Kaixuan Liu and colleagues modelled agents influencing one another, agents with narrow attention herded, and the effective number of independent opinions stayed bounded however many agents were added. Wide attention restored the wisdom of crowds only when the network of who sees whom was symmetric and even.[20](appendix-references.md#ref-09-herding) Who sees whom is a design choice. Copies of one model start correlated before they have seen anything.
 
-So independence has to be arranged: different models, isolated contexts, claims that carry their provenance, and a critic who sees the work before the builder’s account of it. My company’s very first lesson showed what that buys. Its question told learners that the map in the lesson drew Greenland about fifteen times the size of DR Congo. A fact-checker from outside the team that built the lesson measured the map the lesson actually drew, clipped to fit a phone, and got 10.7. The claim could not publish until the words and the drawing agreed.
+I can give two critics different models, keep their conversations separate and ask each to trace a claim to its source. If they both stop at the same erroneous caption I still have one witness. Give one of them the picture without the caption and I might learn something.
 
 ## Keep the Budget Out of Reach
 
@@ -82,15 +82,19 @@ This is the part of the job I recognize best, because it asks nothing of the emp
 
 ## The Check Outside the Team
 
-My own experiments, which Chapter 12 tells in full, gave me the sharpest version of the question, and they did it by embarrassing a prediction.
+Suppose I give an agent a lesson to write and one rule. Somebody else has to check every factual claim before a learner sees it. The agent calls a second agent, the second signs off, and the log shows two names. Have I got a second witness?
 
-One benchmark gave the same task to a pipeline of agents and to one strong agent holding the whole task. The pipeline enforced a rule the company had written on its first night: a builder may never mark its own claims verified. The single agent had no independent checker. So the prediction, committed before the run, was that it would break the rule to get its lessons through the publish gate.
+I would like to see the invitation.
 
-It did not. It started separate sessions from the company’s own job descriptions for a fact-checker, a learner evaluator and a release manager, told them not to read its build notes, committed their verdicts and carried on. The prediction went into the record marked wrong. The record’s conclusion surprised me: independence was not what separated the two arms. The single agent got separate checks just by starting separate sessions, although they were sessions it had launched and briefed itself. What the company added was enforcement: verdicts stamped by code rather than reported by the builder, budgets that hold whether or not anyone remembers them, and a builder that cannot brief its own checkers.
+*Please verify that Greenland is fifteen times the size of DR Congo on this map.*
 
-Then the two worst defects of the month showed what enforcement could not do. A lesson about Amdahl’s law, built by the enforced pipeline, showed one processor in its picture while its text talked about eight, because a cold session at one stage had lost what an earlier stage knew. It passed every check the pipeline enforced. Blind reviewers, who did not know which arm had built it, rejected it. In a compiler race the single agent’s compiler passed all 437 of its visible tests, and a sealed set of test programs that neither side had seen caught it miscompiling a signed character pushed through an unsigned short.
+*Here is a map. Measure the two colored areas.*
 
-In both cases what caught the bug was a check held outside the team that made it. Checks designed inside a team, however well enforced, tend to share its blind spots. ExploitGym’s sandbox was a check designed inside the team too.
+I can send both requests to the same model in fresh sessions. In the first I have given away the answer I want. In the second I have at least given the checker a chance to surprise me. If the builder gets to write the invitation, I am relying on its judgment about which of its own assumptions to leave out.
+
+There is a cheap way to learn something about the arrangement. Keep a few maps back. Change the crop on some, leave others alone, and see which reviewers notice when a caption that used to be right goes wrong. Count the correct captions they reject too. A critic who objects to everything is wonderfully easy to build.
+
+That is the asymmetry I want from oversight. I can spend an afternoon finding a handful of cases that separate a measurement from a guess. If those cases tell me which checks deserve my attention across thousands of lessons, I have bought something with the afternoon. Once the builders have practised on all my maps, I owe the system another afternoon.
 
 ## Make It Ask
 

@@ -511,7 +511,9 @@ Sources and notes are organized by chapter. Numbered citations in the text link 
 
 1. <a id="ref-12-store-pearl"></a>Judea Pearl and Dana Mackenzie, *The Book of Why: The New Science of Cause and Effect* (Basic Books, 2018) — the ladder of causation.
 
-### Additional sources
+2. <a id="ref-12-reorg"></a>System 3 Company, [founder decision on restructuring](https://github.com/hanialshater/system-3-company/blob/0508455857bce9dc8d5a9cb6daa0e36244fdd1c0/company/decisions/2026-10-25-founder-restructuring.md), 25 October 2026, step 7.
+3. <a id="ref-12-compiler"></a>System 3 Meta, Benchmark 10, [protocol and predictions](https://github.com/hanialshater/system-3-company/blob/0b931fc54013b270b38e4e59a27feee0ad5d0b13/company/sibling/system3-meta/prototype/bench10/B10.md) and [compiler results](https://github.com/hanialshater/system-3-company/blob/0b931fc54013b270b38e4e59a27feee0ad5d0b13/company/sibling/system3-meta/prototype/bench10/BENCH10.md), 24 October 2026.
+4. <a id="ref-12-lessons"></a>System 3 Meta, Benchmark 6, [predictions](https://github.com/hanialshater/system-3-company/blob/0b931fc54013b270b38e4e59a27feee0ad5d0b13/company/sibling/system3-meta/prototype/bench6/PREDICTIONS.md), [blind scoring protocol](https://github.com/hanialshater/system-3-company/blob/0b931fc54013b270b38e4e59a27feee0ad5d0b13/company/sibling/system3-meta/prototype/bench6/score.md) and [lesson results and cost caveats](https://github.com/hanialshater/system-3-company/blob/0b931fc54013b270b38e4e59a27feee0ad5d0b13/company/sibling/system3-meta/prototype/bench6/BENCH6.md), 22 October 2026.
 
 ## Chapter 13 — After Capacity
 

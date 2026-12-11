@@ -138,7 +138,7 @@ And the story wants work. How do you ask for a review without begging? How do yo
 
 The potter became better because she was not also the physician. Specialization gives people time to encounter differences a generalist may never notice. The society gains knowledge by distributing ignorance, and every organization, industry and science that gets big makes some version of that bargain: people go narrow, and the narrow place turns out to be bottomless.
 
-Try finding one person who knows how to make the phone in your pocket, from raw materials to a working device. The glass, the chip design, the fabrication equipment, the lenses inside that equipment, the assembly and the software belong to different bodies of expertise. The company whose name is on the back must coordinate work it could not reproduce inside one person’s head. Civilization, in this sense, is a trust chain with plumbing.
+At the smaller company, if the reviews went wrong I had a fairly good idea whose afternoon I had ruined. Once the work is divided among specialists, somebody has to notice when a judgment made in one narrow place is leading everybody else astray. And then somebody has to be able to interrupt.
 
 On a March morning in 2005, in an English hospital, Elaine Bromiley, a healthy woman of thirty-seven, was put to sleep for a routine nasal operation. The anesthetist could not get a breathing tube into her airway. He could not ventilate her adequately either. He called for help, and help came: a second anesthetist, then the surgeon, all consultants, with decades of experience between them.
 

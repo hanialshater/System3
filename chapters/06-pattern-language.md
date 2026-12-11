@@ -3,11 +3,13 @@
 
 ## The Handover
 
+*The grocery company’s story runs through Chapters 6–8. Its experiments and figures are illustrative.*
+
 The handover document was eleven pages long, and every line in it was a decision.
 
 *Keep the home-screen layout stable through December. Do not personalize the deals tile for first-time customers. The ranking migration is paused; do not restart it. The recipe feature underperformed; revisit only with a new data source.*
 
-Its author had run product at an online grocery company for three years. He wrote the document in his last fortnight and left after a farewell lunch and sincere good wishes. The document was confident and specific, and there was every reason to think he had known what he was doing.
+The author had run product at an online grocery company for three years. He wrote the document in his last fortnight and left after a farewell lunch and sincere good wishes. The document was confident and specific, and there was every reason to think he had known what he was doing.
 
 In March the recipe team arrived at the roadmap meeting with a new data source. Someone pulled up the document. Was this the kind of source he meant? The line didn’t say. Neither did the one about December, which had passed; half the room now read it as permanent and the other half as expired. Asking its author worked once. He answered politely from his new job and remembered less than the document did.
 

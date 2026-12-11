@@ -230,9 +230,7 @@ The last row distorts the average. That one failed baseline patch accounts for m
 
 The baseline often left behind debris from exploration: temporary scripts, broader edits, test scaffolding and abandoned experiments. The epistemic agent tended to make more surgical changes.
 
-That does not prove the trust stack caused the reduction, and smaller patches are not automatically better patches. The extra instructions may simply have made the agent more conservative. Persistent state may have changed behavior for reasons unrelated to my epistemic interpretation. Ten tasks from one repository cannot separate these explanations.
-
-If anything, the scaffold seemed to produce discipline before it produced capability. That wasn’t my hypothesis, which is why I learned more from it.
+Did the agent learn to focus, or had I simply made it timid? Ten tasks from one repository leave room for both readings. The one time it wrote a substantially bigger patch, I got a useful look at what it had remembered.
 
 ### The 13579 Failure
 

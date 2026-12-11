@@ -32,17 +32,17 @@ AlphaGo Zero did a looser version. Every move it played in training came out of 
 
 That is what I want behind my one sentence: a system that has learned my preferences and also how to organize itself around them. A typo needs a style sheet and nobody’s attention, least of all mine. My chapter needs the record of what I refused, readers who do not know its history and a reason for every cut. An invoice needs almost no intelligence and my signature. **Fluent autonomy**, as I mean it, is a system that forms the institution a request needs, behind an interface small enough to talk to, and takes it down when the work is done.
 
-## Ten Days in Thirty-Six Minutes
+## One Sentence, Twice
 
-I saw the fold happen once, by accident, in the company of agents I describe in the next chapter.
+Try my instruction again.
 
-That company had spent ten days building itself: floors, meeting rooms, a cost alarm, a reorg, and dozens of roles with written job descriptions, among them a fact-checker, a learner evaluator, a head of product and a release manager. Then it was benchmarked against one strong agent holding the whole task, on the same machine, with the same model and the same three lesson briefs. The single agent got the company’s rules and its role definitions, and no colleagues.
+> This chapter still feels like LLM writing.
 
-It asked me nothing. It started separate sessions from the company’s own job descriptions, ten in all, told them not to read its build notes, committed their verdicts and carried on. It finished in thirty-six and a half minutes. The company’s pipeline took ninety-eight, more than half of it waiting, once for thirty-one minutes on my approval of its budget. Blind reviewers accepted all three of the single agent’s lessons and rejected one of the pipeline’s.
+One editor knows that a previous reader wanted the table cut and I refused. Another sees the chapter for the first time and gets stuck at the table. I want to hear from both of them. Tell the second reader what I decided and I may never find out where she got stuck. Hide it from the first and I get to spend another evening defending a table.
 
-Ten days of the company had been folded into files one agent could run: an institution formed for one request, behind one session, and gone when the work was finished. It was the nearest thing to fluent autonomy I saw all month.
+Now suppose the two reports come back. The fresh reader understood every column. What she couldn’t work out was why the company had bothered to keep this record in the first place. Move the table down a page, past the incident that made somebody wish they had kept one, and read it again.
 
-My editing institution never folded like that; it still needed me in the room. The company’s had, at least for three small lessons. What the fold gave up was enforcement: nothing but its own good sense stopped the single agent from briefing its checkers badly. Three small lessons are a small test, and the worst defects that month were caught by checks held outside the team that made them.
+That is the sort of edit I would happily receive over coffee. Somewhere behind it two readers had to be kept apart until precisely the moment their accounts became useful to each other. I can describe the arrangement now. I would hate to have to specify it in advance for every sentence in this book.
 
 ## The Interface Moves Up
 
@@ -110,6 +110,6 @@ The model of me that makes this possible can be used two ways. A recommender use
 
 One sentence is enough, then, when the system can assemble the institution the sentence needs, fold it into something small enough to talk to, open it back up to its reasons when something goes wrong, and still reopen, on purpose, what it learned about me.
 
-Everything in this chapter is my account of my own taste and my own company, the kind of claim this book keeps saying should not grade itself. It would like a referee.
+I can run a small editorial office behind one sentence and still be the only person who thinks the prose got better. So I tried a business in which I could lose. I gave the agents this book and asked them to build the company it recommended.
 
 ---

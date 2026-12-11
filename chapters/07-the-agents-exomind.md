@@ -189,7 +189,7 @@ The tempting remedy is to distrust everything old. Isaac Asimov once answered a 
 
 Deleting old knowledge on a schedule would throw away expertise with the errors and make newness another unearned source of authority. The next worker needs standing to challenge what it inherits, suspend a disputed instruction on an experimental branch, and leave the dispute visible when no comparison can settle it. Changing the worker is easy; it happens every time a session ends.
 
-I have seen this work once, in a real knowledge base. In one of the companies of agents I describe in Chapter 12, three rules had once died of a single bad measurement, and afterwards the company wrote down a principle: the knowledge base is read as testimony, with a belief attached to every entry and the condition under which it would be wrong, never as a list of orders. Later, four members of a crew building a database engine wrote a route into it as a dead end. A planner on the next crew read the entry, weighed its belief, and tried the route anyway. That attempt produced the biggest single gain of the run. The knowledge base now says the dead end was wrong.
+In one of my own companies of agents, four members of a crew building a database engine wrote a route into the knowledge base as a dead end. A planner on the next crew tried it anyway. That attempt produced the biggest single gain of the run. The knowledge base now says the dead end was wrong. I hope the next planner reads both entries.
 
 Therefore: change what the next worker inherits, and give it standing to challenge the inheritance.
 

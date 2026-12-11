@@ -76,7 +76,7 @@ When I came to build a feed of my own, I wanted its objective written down befor
 
 The same file keeps a table of trade-offs, each with an owner. Asking for a prediction before the reveal adds friction, and some learners will leave at the prediction; that row is mine. When I approved a personalized order for the main feed, the table gained a row: a learner who dislikes it cannot turn it off. Most rows are mine; two belong to the company’s head of product, who is one of its agents.
 
-The file has an honest gap. The learner cannot argue with the table yet. Until she can, her interest is something the owner chooses to write in. That is better than an objective nobody can see, and it is still the owner deciding what the learner should want from the feed.
+Suppose a learner writes to say, “I’d like to turn this off.” I can show her the row where I considered her objection, accepted the cost on her behalf and signed my name. She still can’t turn it off.
 
 ## A Human Is Not a Context Window
 

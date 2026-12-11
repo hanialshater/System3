@@ -6,17 +6,19 @@ The circle-packing agent could spend an hour pursuing some bizarre geometric ide
 
 Then I asked for an educational demo.
 
-Most of the things I actually want AI to help me with are not like circle packing. “Is this explanation pedagogically effective?” does not have a unit test. “Would a confused student understand this visualization?” cannot be settled with an `assert`. Two competent people can look at the same design, disagree completely, then switch sides five minutes later after using it. The feedback is subjective, noisy, sometimes contradictory, and often becomes clearer only after you have built the thing you were supposedly trying to specify beforehand.
+The first Merge Sort demos were exactly what you would expect. Bars moved around. Numbers changed places. Everything sorted correctly. If you already understood Merge Sort, you could follow them. If you did not, they mostly provided animated evidence that a computer was performing an algorithm.
 
-I picked educational demos for Merge Sort and Count-Min Sketch because they were still bounded (you can actually finish one before civilization collapses), but they live on the messier side of the boundary. You have to decide what to explain, what to leave out, how the interaction should work, how much should be visible at once, and what another person is likely to understand from any of it.
+Try it with two piles of cards, each already sorted from smallest to largest. The left one reads 2, 5, 8. The right one reads 3, 4, 9. You can see all six numbers. How many do you need to look at to know which one comes out first?
 
-The ambition was intentionally high. I wanted something closer to the best Distill articles or Jay Alammar’s visual explanations than to the usual “here are some bars moving around; congratulations, you have learned sorting.” The algorithm itself is usually the easy part; the difficult part is deciding what to show, when to show it, and what representation might make an idea suddenly click.
+Two. The smallest number in each pile is sitting at the front. Take the 2 away and the same trick works again, this time with 5 and 3. That tiny privilege is what you bought by going to all the trouble of sorting the two halves.
+
+I wanted a beginner to notice that. I could write a test that would catch the first number out of place in the animation. Where was I going to put the `assert` for the moment the beginner got it?
+
+I tried two subjects, Merge Sort and Count-Min Sketch, a way to count things approximately when there are too many to keep track of. I had in mind the pleasure of a good Distill article or one of Jay Alammar’s visual explanations, where you suddenly see why somebody invented the thing.
 
 Circle packing let the search be complicated because judgment was simple. Here judgment had become part of the problem.
 
-The problem-solving layer I eventually started calling **Deep Mode** grew out of one question: could the system take over some of the work of deciding what to try next, the inquiry itself as well as the implementation? Build another version, research the failure, retrieve an old idea, split into independent branches, change perspective or abandon the direction?
-
-Before trying to automate that, I had to notice how much of the work around the model had already moved into the machine.
+I eventually called the work of deciding what to try next **Deep Mode**. I was still doing it myself. A surprisingly large part of my previous job had already disappeared.
 
 ## Stubbornly Human
 
@@ -38,13 +40,9 @@ We learned an obvious lesson surprisingly slowly: more context and better contex
 
 SWE-bench tested this larger job using real GitHub issues:[1](appendix-references.md#ref-03-swebench) navigate an existing repository, make a change and survive the tests. The model had to do my job, the copy-and-paste one. Eventually we gave the model the repository and a terminal, and a coding agent became, at its simplest, this loop made executable. Software is unusually friendly to the arrangement: programs can be run, tests can say no, and Git can tell you exactly what changed and, if an experiment becomes sufficiently exciting, return you to the time before you had the idea. SWE-agent showed that the interface itself, how the model searches, sees files and receives feedback, can matter almost as much as another clever prompt.[2](appendix-references.md#ref-03-sweagent)
 
-Of course, giving the model a computer created new ways to be annoying. Early coding agents could behave like interns with root access and too much coffee. Ask one to change a line and it might rewrite half the file. Ask it to fix a button and twenty minutes later it has developed strong opinions about the database architecture. It would find one plausible theory of a bug, follow it for too long, then use every new piece of evidence to improve the theory instead of admitting the theory was wrong. I recognized the behavior. I had done all of it myself, at two in the morning, with worse excuses.
+An early coding agent could follow one theory of a bug for an hour, using each new piece of evidence to improve the theory. I recognized the behavior. I had done it myself at two in the morning, with worse excuses. We gave the agent checkpoints, small patches and targeted tests. We put the expensive lessons about the repository in files the next session could read.
 
-So more of the surrounding work moved into the system: small patches, diff inspection, targeted tests, checkpoints, planning, rollback. Repository knowledge moved too. Authentication conventions, ancient APIs and local rules that used to live in somebody’s head became `CLAUDE.md`, `AGENTS.md`, rules files and skills. If somebody had already learned something expensive about the codebase, we left it somewhere the next agent could find it.
-
-Long sessions produced the opposite problem. Context filled with abandoned experiments, obsolete assumptions and test output from three hypotheses ago.
-
-Then history became a problem too. Suppose an agent decides early that our Merge Sort demo should use React and a recursion tree. It spends forty minutes building that version. Every later question now arrives in a context containing forty minutes of reasons, code and decisions supporting React and a recursion tree.
+The agent could also remember too much. Suppose an agent decides early that our Merge Sort demo should use React and a recursion tree. It spends forty minutes building that version. Every later question now arrives in a context containing forty minutes of reasons, code and decisions supporting React and a recursion tree.
 
 Humans call our version of this sunk cost. The agent has a respectable excuse: its context window is literally full of evidence that this is what the project is.
 
@@ -52,33 +50,11 @@ So we started giving different attempts different histories. A fresh branch does
 
 Together, the interfaces, execution loop, context management and safeguards make up the agent’s harness, meaning here everything built around the model so it can work, of which the evaluator is only one part. The jar had acquired its own staff.
 
-But there was still a large difference between an agent that could work competently inside a repository and the thing I increasingly wanted to ask for, which was simply *build the application.*
-
-Ask for a booking application for a football academy and an unconstrained coding agent first chooses a framework, installs packages, creates a database, decides how authentication should work, manages environment variables and configures deployment. Several minutes later, we have made enormous progress toward having somewhere to put the booking form.
-
-If the same plumbing is reconstructed on every project, it becomes reasonable to prepare more of the world in advance. That is what made systems such as Replit and Lovable interesting to me. Runtime, deployment and common application machinery are already nearby, so the conversation can begin much closer to the application.
-
-You lose some freedom, and that is often the point. A chef does not begin dinner by manufacturing a knife. When I open Python, I accept an astonishing number of decisions made by people I will never meet, because reconsidering all of them would make `print("hello")` a multigenerational project.
-
-Suppose the booking app works perfectly. The database is connected, deployment succeeds, the buttons behave, and nobody has accidentally built a cryptocurrency exchange inside the authentication service.
-
-I open the application and think: this is not very good. The software works. Now I have to worry about the football academy.
-
-Parents probably shouldn’t see sessions meant for somebody else’s age group. I still have to decide when they should create an account, how to handle bookings for three children, and how late they can cancel. And if Wednesday is empty while Saturday has a waiting list, the booking interface might be part of that problem.
-
-None of those questions is really about React. They were always there; implementation simply consumed enough attention that deciding what should exist and turning that decision into software felt like one activity.
-
-When another version is cheap, you can see the idea sooner, and seeing it gives you information you did not have while discussing it.
+Prepared environments such as Replit and Lovable took another job off my hands. Ask for a booking app for a football academy and you can get to the booking form while you still remember why you wanted one. Once you can use the thing, you start having opinions.
 
 Maybe we decide customers should create an account before seeing availability. It sounds reasonable: we need their details eventually. Then we build it and the experience immediately feels annoying. Parents arriving from a Google search do not want to establish a lifelong digital relationship with a football academy before discovering whether Saturday at ten is available. So login moves later, and the artifact becomes something we think with.
 
-The Merge Sort demo made this even clearer because there was almost no business machinery to hide behind. I could ask an agent for an interactive explanation and receive something perfectly functional: an array of bars, controls, animation, perhaps some text explaining that the algorithm divides the input and merges the pieces again.
-
-Technically, it was fine. Pedagogically, it could still be terrible. Watching bars move does not tell a beginner why dividing the problem helps. So perhaps we try a recursion tree. The tree makes the structure visible, but now the supposedly simple sorting algorithm resembles the organizational chart of a German corporation. Maybe we show the tree and array together. Perhaps that creates too much cognitive load. Maybe the problem is not the representation at all; the learner understands splitting perfectly well but has no idea why merging makes the whole trick useful.
-
-There is no compiler error that tells me which diagnosis is right. I have to look at what we built, form an opinion about why it fails, and decide what would teach us something next. That might be a better version of this demo, a deliberately different one, some research, or putting the thing in front of somebody who does not already understand Merge Sort.
-
-Occasionally I discover that the question I started with was wrong. “Build an interactive Merge Sort demo” sounds like a goal until you see several interactive Merge Sort demos. Perhaps what I actually care about is getting somebody who has never encountered divide-and-conquer to understand why breaking one difficult problem into smaller ones helps. Once I realize that, interactivity is merely one possible means.
+Back at the sorting table, I could ask for a recursion tree. Suddenly the simple act of sorting six numbers resembles the organizational chart of a German corporation. Should I put the array beside the tree? Would that give a beginner two places to get lost? Or had I spent the afternoon explaining the split to somebody who was stuck on the merge?
 
 ## The Five Layers of AI Coding
 
@@ -128,13 +104,9 @@ Research creates the same risk. People have been teaching recursion for decades.
 
 But research is most useful when the work has produced a real question. Suppose a recursion tree makes decomposition visible but learners lose the relationship between the tree and the changing array. Now I can ask how other systems have coordinated two representations without requiring people to watch half the screen at once. At that point research is a move in the investigation, and it stops being a ceremony performed before building.
 
-Retrieval plays the same role inside our own history. Somewhere in a growing project there may be research notes, screenshots, evaluator comments, old branches and a discarded prototype whose only good idea was a color mapping that solves exactly the problem in front of us. I do not need the whole archive. I need the thing that helps with this decision.
+Sometimes the answer is sitting in a discarded prototype. I want to be able to find it by asking how we once kept track of a number as it moved, long after I have forgotten the name of the branch.
 
-Exact search works when I remember a phrase or an API; embeddings help when I remember the idea and have lost the words. Good coding agents do not “retrieve the repository” once; they move through it as the question changes. Layer 3 needs the same habit across stranger objects: research, screenshots, old interactions, evaluations and dead branches.
-
-Preserve some alternatives and some routes back to places that almost worked.
-
-The same logic gave us strategic constraints. After several generations of Merge Sort demos, the builders were exploring. They were also still giving me bars. Better bars, admittedly. Bars that split gracefully, changed color as recursion deepened, synchronized with a tree and perhaps deserved their own design award. Given enough iterations, I had every reason to believe we would eventually produce the finest moving bars known to humanity.
+After several generations of Merge Sort demos, the builders were exploring. They were also still giving me bars. Better bars, admittedly. Bars that split gracefully, changed color as recursion deepened, synchronized with a tree and perhaps deserved their own design award. Given enough iterations, I had every reason to believe we would eventually produce the finest moving bars known to humanity.
 
 So remove the easy path. No bars.
 
@@ -142,7 +114,7 @@ Or: teach Merge Sort without explanatory text. Require the learner to predict be
 
 Most arbitrary constraints are merely arbitrary. A useful one changes which parts of the search are reachable, exposes a neglected dimension or prevents a familiar attractor from absorbing every attempt. “No bars” was an intervention on the search, nothing grander.
 
-A move in this space can be a code change, a new metaphor, a retrieved analogy, a fresh agent with no history, a different evaluator, a research question, or a reformulation of the problem itself. Even then, most of our ideas still had to arrive as words.
+There was one constraint I had imposed without noticing. Almost every idea had to arrive as words.
 
 ### Draw It Before You Build It
 
@@ -166,8 +138,6 @@ Different representations expose different mistakes. I do not need the stronger 
 
 Circle packing was unusually kind to us. Once the geometry was valid, the evaluator reduced the result to one number. That number threw almost everything else away, which was precisely why it was useful.
 
-A huge amount of machine learning rests on this trick. We take something complicated that we want and find a measurable signal that stands in for it. Reinforcement learning makes the relationship especially obvious: we do not specify every movement a robot should make while learning to walk; we construct a reward and let search discover the behavior. The reward does an extraordinary amount of work, and it is where we hide an extraordinary amount of trouble.
-
 Suppose I want the same convenience for educational design. I can make a rubric: correctness, pedagogical clarity, visual quality, interaction, accessibility, engagement. Give each a weight and suddenly my vague dissatisfaction with a demo has become a respectable decimal.
 
 The decimal is comforting. Giving interaction fifteen percent would make the rubric precise without telling me why that weight was justified, what separates a seven from an eight in pedagogy, or why the list includes engagement but leaves out whether the learner can predict what happens next. A metric forces me to commit to an idea of “good” before the search has taught me very much about the problem.
@@ -184,19 +154,11 @@ That contains comparison, diagnosis, trade-offs, priorities and a proposed next 
 
 Language models make that communication channel available inside the optimization loop. The model already carries learned structure behind words such as *simple*, *confusing*, *elegant*, *intuitive*, *busy* and *beginner-friendly*. Those meanings are imperfect, culturally loaded and sometimes wrong. But they carry more structure than 7.4.
 
-Natural language can therefore function as an *implicit metric*, though not in the strict mathematical sense: there is no guarantee that “intuitive” defines a stable ordering, and two evaluators may interpret it differently. Still, language can do some of the work a metric normally does.
+I think of this use of language as an *implicit metric*. Two judges can disagree about what “intuitive” means. With luck they will tell me where they got lost.
 
 OPRO, Optimization by PROmpting, makes a related move:[3](appendix-references.md#ref-03-opro) an LLM sees previous candidates and their scores and proposes the next one. It still needs an explicit score, so it is a long way from creative design. What interests me is the direction of control: much of the search heuristic can live in the model instead of a hand-written rule.
 
-Now let the history contain more than scores. Alongside hard measurements, tell the model what improved, what became worse, which trade-off appeared and what must survive the next attempt, and the history of the search keeps some of its meaning instead of collapsing into a column of numbers.
-
-This begins to feel a little like reinforcement learning turned upside down. I mean that as an analogy about specification; I am not claiming these are the same algorithm. The usual reinforcement-learning picture asks us to define a reward and then discover behavior that earns it. Here I can begin with something much less respectable:
-
-> Make this explanation less intimidating.
-> Help the learner understand why the merge matters.
-> I want somebody to *feel* why divide-and-conquer helps rather than merely watch the algorithm execute.
-
-Those are descriptions of a direction. None of them is a reward function, yet the model can produce an attempt from them, and the attempt can teach me whether the direction was what I really wanted.
+Let the model see the reasons for the last few scores and I can ask it to keep what worked in a losing design. I can even start with a request as vague as *make this less intimidating* and discover, from the result, what I meant.
 
 I began the project insisting on an *interactive* Merge Sort demo. Interactivity sounded obviously desirable. Then I saw versions with buttons, sliders and enough learner participation to qualify as a small democracy, while one quieter version explained the central idea much better. Apparently clicking things was never the objective. Later the demos became good at showing recursive splitting and I realized they were treating merging almost as cleanup, so the objective moved again.
 
@@ -280,8 +242,6 @@ The student has not yet been asked.
 
 At some point I looked at what we had assembled and realized that *evaluator* no longer described it particularly well. It looked like a tiny institution, and institutions can become spectacularly efficient at measuring what doesn’t matter.
 
-Humans face the same difficulty. One person’s judgment is useful and fallible. So we compare work, preserve disagreement, create standards, ask specialists to inspect different aspects, reproduce results, and occasionally discover that an entire professional community has become extremely sophisticated about the wrong thing.
-
 Brian Cantwell Smith argues that what machines lack is judgment as opposed to mere reckoning:[8](appendix-references.md#ref-03-bcs) the capacity to be answerable to the world, to care whether the answer is right rather than merely well formed. He makes the argument carefully, and I think it is half right. What the machine lacks is real. But judgment, in the cases where humans exercise it well, was never a private faculty either. It is a person plus a tradition, plus other people positioned to object, plus consequences that arrive whether or not anyone wants them. When I stopped looking for judgment inside the evaluator and started building it between evaluators, the problem did not disappear. It turned into an engineering problem, which is the kind I know how to have.
 
 And that made the remaining human job painfully obvious. I still decided when to research, when to build, which branches stayed isolated, whether a strange direction deserved another generation, which disagreement mattered, when to retrieve another example, and when the simulations had reached the point where only a real person could answer the question. I had automated much of the work, but I was still running the inquiry.
@@ -302,15 +262,11 @@ At the top, the loop was almost too simple to write down:
 
 The move itself was not fixed. Suppose two Merge Sort branches both make recursive decomposition clear, but evaluators keep reporting that learners lose track of how the tree corresponds to the array. The next move does not have to be “revise again.” The orchestrator can send a researcher after coordinated representations. Retrieval can surface an old prototype with a useful identity-preserving color scheme. A visual model can produce two spatial arrangements before anyone writes code. Builders can implement both. The browser may then reveal that one design requires the learner to look in two places at once precisely when the merge begins.
 
-Nothing in that sequence is especially magical. We simply did not have to decide the sequence before the inquiry began. Otherwise Deep Mode would be a larger workflow diagram containing more rectangles.
+In circle packing the agent could change how it searched. Here it could change how it judged what it found.
 
-Deep Mode gives the system a vocabulary of moves and lets the history of the inquiry influence which one comes next. In circle packing, the agent could change its search strategy. Here it could also change which kinds of work were brought together to judge and improve the result.
+## What Survived
 
-## Bars Moved Around
-
-The first Merge Sort demos were exactly what you would expect. Bars moved around. Numbers changed places. Everything sorted correctly. If you already understood Merge Sort, you could follow them. If you did not, they mostly provided animated evidence that a computer was performing an algorithm.
-
-There was no single diagonal-layering moment here, and I do not want to manufacture one for the sake of the story. The progress was distributed.
+I would love to tell you that one of those branches produced the educational equivalent of diagonal layering. What happened was messier.
 
 Some versions explained every step so carefully that the explanation became harder to follow than Merge Sort. Others became beautifully minimal and stopped teaching anything. The useful pieces did not always live in the strongest overall artifact: a visual relationship could survive after the application that introduced it was discarded. We were learning what to keep, sometimes from attempts we had every other reason to kill.
 

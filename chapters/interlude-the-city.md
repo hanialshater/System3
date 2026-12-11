@@ -54,7 +54,7 @@ For Quantaplan it won. I approved design one: one strong agent, $150, and $20 a 
 
 *One company’s headquarters: rooms, org, board, meetings, knowledge, principles, goals, projects, rituals and the weekly review.*
 
-Meta kept improving the headquarters every company gets: whiteboards I could sketch on with the agents, meetings with minutes, an issue tracker, goals, a release log, rituals scheduled on two clocks and an inbox of decisions waiting for me. Each company gets the headquarters the lessons company had to discover piece by piece, and its owner gets the inbox I know from my own. The design waits for the owner. Every deploy waits for the owner’s yes. Work that runs past twice its cost target stops and waits too, beside the decisions the agents cannot take. The agents keep their own clock and fire rituals when there is work; the owner’s clock is the calendar, and the two meet once a week.
+For all the rooms and whiteboards, the part of headquarters I know best is the inbox. A design waits there for my approval. So does every deployment, and any job that runs past twice its cost target. The agents keep time by how much work has arrived. I keep time by the calendar. Once a week we compare notes.
 
 The companies teach each other. Roles, skills and knowledge move between them by pull request. The evaluation steward, the role that guards a company’s gates, was written once and now runs in eight companies, which is how a culture accumulates when its members forget everything overnight. And Meta wrote an academy for the humans who will hold the seats that stay human. Its drills are sixty-second cards: predict, explore, reveal. The format I built for tourists came back to train the operators.
 

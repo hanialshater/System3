@@ -4,9 +4,7 @@
 
 <!-- ART RESOLVED — ch2-vortex. Original brief: DIAGRAM — missing figure: The algorithmic vortex. Original asset: ../resources/image0135.png; see resources/art-direction/missing-figures.md. -->
 
-An AI coding agent is faster than you at a ridiculous number of things. It knows libraries you forgot existed, and it can stare at a stack trace and notice something you have been ignoring for an hour. Then, five minutes later, it does something unbelievably stupid, believes the stupid thing completely and builds three more decisions on top of it.
-
-That is the strange reality behind the vibe-coding excitement: the machine is extremely capable, and you are still there. You check the architecture and notice the missing case. You tell it that no, we are not redesigning the database because one button is the wrong color. You keep enough of the project in your own head to notice when the agent quietly wanders into another universe.
+An AI coding agent can spot the mistake in a stack trace I have been staring at for an hour. Five minutes later I am explaining to it that we are not redesigning the database because one button is the wrong color.
 
 Production software is almost the worst place to find out how much an agent can do without me in the room. A supposedly simple task may involve deployment, legacy systems, users, security, another team’s API and a requirement nobody wrote down because everyone assumed everybody else knew it. If the agent fails, you often don’t know whether the problem was intelligence, infrastructure, missing context or the fact that someone named a database column `new_status_final_2`.
 
