@@ -249,65 +249,75 @@ Sources and notes are organized by chapter. Numbered citations in the text link 
 
 ## Chapter 8 — Recursive Self-Improvement
 
-1. <a id="ref-08-tetlock"></a>Philip E. Tetlock and Dan Gardner, *Superforecasting: The Art and Science of Prediction*, Crown, 2015.
+1. <a id="ref-08-motion"></a>Yair Weiss, Eero P. Simoncelli and Edward H. Adelson, [“Motion Illusions as Optimal Percepts,”](https://pubmed.ncbi.nlm.nih.gov/12021763/) *Nature Neuroscience* 5 (2002), 598–604. The study models visual motion. Omar’s face in the grass is a thought experiment.
 
-2. <a id="ref-08-lisp"></a>Timothy P. Hart and Michael I. Levin, “The New Compiler,” MIT Artificial Intelligence Project Memo 39, 1962.
+2. <a id="ref-08-blindsight"></a>Lawrence Weiskrantz and colleagues, [“Visual Capacity in the Hemianopic Field Following a Restricted Occipital Ablation,”](https://pubmed.ncbi.nlm.nih.gov/4434190/) *Brain* 97 (1974), 709–728.
 
-3. <a id="ref-08-good"></a>I. J. Good, “Speculations Concerning the First Ultraintelligent Machine,” *Advances in Computers* 6, 1965, pp. 31–88.
+3. <a id="ref-08-confidence"></a>Stephen M. Fleming, Jihye Ryu, John G. Golfinos and Karen E. Blackmon, [“Domain-Specific Impairment in Metacognitive Accuracy Following Anterior Prefrontal Lesions,”](https://doi.org/10.1093/brain/awu221) *Brain* 137 (2014), 2811–2822.
 
-4. <a id="ref-08-yudkowsky"></a>Eliezer Yudkowsky, “Recursive Self-Improvement,” LessWrong, 1 December 2008; the definition as quoted in Lilian Weng’s survey (next note).
+4. <a id="ref-08-dogs"></a>Julia Belger and Juliane Bräuer, [“Metacognition in Dogs: Do Dogs Know They Could Be Wrong?”](https://doi.org/10.3758/s13420-018-0367-5) *Learning & Behavior* 46 (2018), 398–413. The authors discuss several explanations for checking behavior.
 
-5. <a id="ref-08-weng"></a>Lilian Weng, “Harness Engineering for Self-Improvement,” Lil’Log, 4 July 2026, <https://lilianweng.github.io/posts/2026-07-04-harness/>. The Darwin Gödel Machine and STOP results, the progression of optimization targets and the Agentic Harness Engineering design (read-only verifier, tracer, run logs and model configuration; edits paired with predicted impact) are as Weng reports them from the cited papers.
+5. <a id="ref-08-mirror"></a>Gordon G. Gallup Jr., [“Chimpanzees: Self-Recognition,”](https://doi.org/10.1126/science.167.3914.86) *Science* 167 (1970), 86–87.
 
-6. <a id="ref-08-s3"></a>Amazon Web Services, “Summary of the Amazon S3 Service Disruption in the Northern Virginia (US-EAST-1) Region,” 2017, <https://aws.amazon.com/message/41926/>.
+6. <a id="ref-08-tetlock"></a>Philip E. Tetlock and Dan Gardner, *Superforecasting: The Art and Science of Prediction*, Crown, 2015.
 
-7. <a id="ref-08-coe"></a>Amazon Web Services, “Why you should develop a correction of error (COE),” AWS Cloud Operations Blog, <https://aws.amazon.com/blogs/mt/why-you-should-develop-a-correction-of-error-coe/>.
+7. <a id="ref-08-lisp"></a>Timothy P. Hart and Michael I. Levin, “The New Compiler,” MIT Artificial Intelligence Project Memo 39, 1962.
 
-8. <a id="ref-08-move37"></a>Cade Metz, “The Sadness and Beauty of Watching Google’s AI Play Go,” *Wired*, March 2016, and “In Two Moves, AlphaGo and Lee Sedol Redefined the Future,” *Wired*, March 2016. The one-in-ten-thousand estimate for Move 37 was AlphaGo’s own, reported by DeepMind; Fan Hui’s comments and Lee’s departure from the room are from Metz’s match reporting.
+8. <a id="ref-08-good"></a>I. J. Good, “Speculations Concerning the First Ultraintelligent Machine,” *Advances in Computers* 6, 1965, pp. 31–88.
 
-9. <a id="ref-08-alphagozero"></a>David Silver et al., “Mastering the game of Go without human knowledge,” *Nature* 550 (2017), 354–359. <https://doi.org/10.1038/nature24270>; DeepMind, “AlphaGo Zero: Starting from scratch,” 18 October 2017. <https://deepmind.google/discover/blog/alphago-zero-starting-from-scratch/>.
+9. <a id="ref-08-yudkowsky"></a>Eliezer Yudkowsky, “Recursive Self-Improvement,” LessWrong, 1 December 2008; the definition as quoted in Lilian Weng’s survey (next note).
 
-10. <a id="ref-08-metalearning"></a>Yan Duan et al., “RL²: Fast Reinforcement Learning via Slow Reinforcement Learning,” 2016, [arXiv:1611.02779](https://arxiv.org/abs/1611.02779); Jane X. Wang et al., “Learning to Reinforcement Learn,” 2016, [arXiv:1611.05763](https://arxiv.org/abs/1611.05763); Chelsea Finn, Pieter Abbeel, and Sergey Levine, “Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks,” 2017, [arXiv:1703.03400](https://arxiv.org/abs/1703.03400).
+10. <a id="ref-08-weng"></a>Lilian Weng, “Harness Engineering for Self-Improvement,” Lil’Log, 4 July 2026, <https://lilianweng.github.io/posts/2026-07-04-harness/>. The Darwin Gödel Machine and STOP results, the progression of optimization targets and the Agentic Harness Engineering design (read-only verifier, tracer, run logs and model configuration; edits paired with predicted impact) are as Weng reports them from the cited papers.
 
-11. <a id="ref-08-noisytv"></a>Yuri Burda et al., “Large-Scale Study of Curiosity-Driven Learning,” 2018, [arXiv:1808.04355](https://arxiv.org/abs/1808.04355).
+11. <a id="ref-08-s3"></a>Amazon Web Services, “Summary of the Amazon S3 Service Disruption in the Northern Virginia (US-EAST-1) Region,” 2017, <https://aws.amazon.com/message/41926/>.
 
-12. <a id="ref-08-redqueen"></a>Leigh Van Valen, “A New Evolutionary Law,” *Evolutionary Theory* 1, 1973, pp. 1–30.
+12. <a id="ref-08-coe"></a>Amazon Web Services, “Why you should develop a correction of error (COE),” AWS Cloud Operations Blog, <https://aws.amazon.com/blogs/mt/why-you-should-develop-a-correction-of-error-coe/>.
 
-13. <a id="ref-08-irl"></a>Andrew Y. Ng and Stuart Russell, “Algorithms for Inverse Reinforcement Learning,” *Proceedings of ICML*, 2000.
+13. <a id="ref-08-move37"></a>Cade Metz, “The Sadness and Beauty of Watching Google’s AI Play Go,” *Wired*, March 2016, and “In Two Moves, AlphaGo and Lee Sedol Redefined the Future,” *Wired*, March 2016. The one-in-ten-thousand estimate for Move 37 was AlphaGo’s own, reported by DeepMind; Fan Hui’s comments and Lee’s departure from the room are from Metz’s match reporting.
 
-14. <a id="ref-08-rlhf"></a>Paul Christiano et al., “Deep Reinforcement Learning from Human Preferences,” 2017, [arXiv:1706.03741](https://arxiv.org/abs/1706.03741); Long Ouyang et al., “Training Language Models to Follow Instructions with Human Feedback,” 2022, [arXiv:2203.02155](https://arxiv.org/abs/2203.02155).
+14. <a id="ref-08-alphagozero"></a>David Silver et al., “Mastering the game of Go without human knowledge,” *Nature* 550 (2017), 354–359. <https://doi.org/10.1038/nature24270>; DeepMind, “AlphaGo Zero: Starting from scratch,” 18 October 2017. <https://deepmind.google/discover/blog/alphago-zero-starting-from-scratch/>.
 
-15. <a id="ref-08-worldmodels"></a>David Ha and Jürgen Schmidhuber, “World Models,” 2018, [arXiv:1803.10122](https://arxiv.org/abs/1803.10122); Danijar Hafner et al., “Dream to Control: Learning Behaviors by Latent Imagination,” 2019, [arXiv:1912.01603](https://arxiv.org/abs/1912.01603).
+15. <a id="ref-08-metalearning"></a>Yan Duan et al., “RL²: Fast Reinforcement Learning via Slow Reinforcement Learning,” 2016, [arXiv:1611.02779](https://arxiv.org/abs/1611.02779); Jane X. Wang et al., “Learning to Reinforcement Learn,” 2016, [arXiv:1611.05763](https://arxiv.org/abs/1611.05763); Chelsea Finn, Pieter Abbeel, and Sergey Levine, “Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks,” 2017, [arXiv:1703.03400](https://arxiv.org/abs/1703.03400).
 
-16. <a id="ref-08-dream-rsi"></a>Tong Zheng et al., “Dream-RSI: Recursive Self-Improvement through Evolving Worlds,” arXiv:2609.14858, 14 September 2026. The replay simulator uses only recorded outcomes; plans beyond the recorded trace “cannot earn replay reward”; the selected policy is guaranteed no worse than the current one only in average replay score on the fixed history.
+16. <a id="ref-08-noisytv"></a>Yuri Burda et al., “Large-Scale Study of Curiosity-Driven Learning,” 2018, [arXiv:1808.04355](https://arxiv.org/abs/1808.04355).
 
-17. <a id="ref-08-novelty"></a>Joel Lehman and Kenneth O. Stanley, “Abandoning Objectives: Evolution through the Search for Novelty Alone,” *Evolutionary Computation* 19(2), 2011, pp. 189–223. The stepping-stone argument is developed in Stanley and Lehman, *Why Greatness Cannot Be Planned*, 2015.
+17. <a id="ref-08-redqueen"></a>Leigh Van Valen, “A New Evolutionary Law,” *Evolutionary Theory* 1, 1973, pp. 1–30.
 
-18. <a id="ref-08-godel"></a>Jürgen Schmidhuber, “Gödel Machines: Self-Referential Universal Problem Solvers Making Provably Optimal Self-Improvements,” 2003, [arXiv:cs/0309048](https://arxiv.org/abs/cs/0309048).
+18. <a id="ref-08-irl"></a>Andrew Y. Ng and Stuart Russell, “Algorithms for Inverse Reinforcement Learning,” *Proceedings of ICML*, 2000.
 
-19. <a id="ref-08-dgm"></a>Jenny Zhang et al., “Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents,” 2025, [arXiv:2505.22954](https://arxiv.org/abs/2505.22954).
+19. <a id="ref-08-rlhf"></a>Paul Christiano et al., “Deep Reinforcement Learning from Human Preferences,” 2017, [arXiv:1706.03741](https://arxiv.org/abs/1706.03741); Long Ouyang et al., “Training Language Models to Follow Instructions with Human Feedback,” 2022, [arXiv:2203.02155](https://arxiv.org/abs/2203.02155).
 
-20. <a id="ref-08-stop"></a>Eric Zelikman et al., “Self-Taught Optimizer (STOP): Recursively Self-Improving Code Generation,” 2023, [arXiv:2310.02304](https://arxiv.org/abs/2310.02304).
+20. <a id="ref-08-worldmodels"></a>David Ha and Jürgen Schmidhuber, “World Models,” 2018, [arXiv:1803.10122](https://arxiv.org/abs/1803.10122); Danijar Hafner et al., “Dream to Control: Learning Behaviors by Latent Imagination,” 2019, [arXiv:1912.01603](https://arxiv.org/abs/1912.01603).
 
-21. <a id="ref-08-move78"></a>Cade Metz, “In Two Moves, AlphaGo and Lee Sedol Redefined the Future,” *Wired*, March 2016, quoting David Silver on the one-in-ten-thousand estimate for Move 78; NPR, “After 3 Losses, Master Go Player Scores A Win Against Computer,” 13 March 2016, quoting Demis Hassabis on moves 79 and 87. <https://www.npr.org/sections/thetwo-way/2016/03/13/470284113/after-three-losses-master-go-player-scores-a-win-against-computer>.
+21. <a id="ref-08-dream-rsi"></a>Tong Zheng et al., “Dream-RSI: Recursive Self-Improvement through Evolving Worlds,” arXiv:2609.14858, 14 September 2026. The replay simulator uses only recorded outcomes; plans beyond the recorded trace “cannot earn replay reward”; the selected policy is guaranteed no worse than the current one only in average replay score on the fixed history.
 
-22. <a id="ref-08-adversarial-go"></a>Tony T. Wang et al., “Adversarial Policies Beat Superhuman Go AIs,” *Proceedings of the 40th International Conference on Machine Learning*, PMLR 202 (2023). <https://proceedings.mlr.press/v202/wang23g.html>. The paper reports that KataGo misevaluates large cyclically connected groups and that human players can apply the attack without algorithmic assistance; Kellin Pelrine’s games against KataGo were reported in February 2023.
+22. <a id="ref-08-novelty"></a>Joel Lehman and Kenneth O. Stanley, “Abandoning Objectives: Evolution through the Search for Novelty Alone,” *Evolutionary Computation* 19(2), 2011, pp. 189–223. The stepping-stone argument is developed in Stanley and Lehman, *Why Greatness Cannot Be Planned*, 2015.
 
-23. <a id="ref-08-nas-random"></a>Liam Li and Ameet Talwalkar, “Random Search and Reproducibility for Neural Architecture Search,” *UAI*, 2019, [arXiv:1902.07638](https://arxiv.org/abs/1902.07638); Kaicheng Yu et al., “Evaluating the Search Phase of Neural Architecture Search,” *ICLR*, 2020, [arXiv:1902.08142](https://arxiv.org/abs/1902.08142).
+23. <a id="ref-08-godel"></a>Jürgen Schmidhuber, “Gödel Machines: Self-Referential Universal Problem Solvers Making Provably Optimal Self-Improvements,” 2003, [arXiv:cs/0309048](https://arxiv.org/abs/cs/0309048).
 
-24. <a id="ref-08-self-change"></a>Peyman Milanfar, [“Intelligence Has a Speed Limit”](https://www.linkedin.com/pulse/intelligence-has-speed-limit-peyman-milanfar-8fbic), 12 September 2026; also on [Substack](https://milanfar.substack.com/p/intelligence-has-a-speed-limit). Milanfar’s adaptive-control analogy motivates the discussion; “the complexity of self-change” is the framing used here.
+24. <a id="ref-08-dgm"></a>Jenny Zhang et al., “Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents,” 2025, [arXiv:2505.22954](https://arxiv.org/abs/2505.22954).
 
-25. <a id="ref-08-anthropic-rsi"></a>Marina Favaro and Jack Clark, “When AI builds itself,” The Anthropic Institute, 2026, updated 18 September 2026, <https://www.anthropic.com/institute/recursive-self-improvement>. The training-speedup figures are Anthropic’s internal evaluation; Anthropic cautions that the multiple depends on the starting code and should not be read as a real-world training speedup. The section “What might the future of work at Anthropic look like?” describes human review as a potential bottleneck.
+25. <a id="ref-08-stop"></a>Eric Zelikman et al., “Self-Taught Optimizer (STOP): Recursively Self-Improving Code Generation,” 2023, [arXiv:2310.02304](https://arxiv.org/abs/2310.02304).
 
-26. <a id="ref-08-goodhart"></a>Charles Goodhart, “Problems of Monetary Management: The U.K. Experience,” 1975. The familiar wording, that a measure which becomes a target ceases to be a good measure, is Marilyn Strathern’s, in “‘Improving Ratings’: Audit in the British University System,” *European Review* 5(3), 1997.
+26. <a id="ref-08-move78"></a>Cade Metz, “In Two Moves, AlphaGo and Lee Sedol Redefined the Future,” *Wired*, March 2016, quoting David Silver on the one-in-ten-thousand estimate for Move 78; NPR, “After 3 Losses, Master Go Player Scores A Win Against Computer,” 13 March 2016, quoting Demis Hassabis on moves 79 and 87. <https://www.npr.org/sections/thetwo-way/2016/03/13/470284113/after-three-losses-master-go-player-scores-a-win-against-computer>.
 
-27. <a id="ref-08-tampering"></a>Carson Denison et al., “Sycophancy to Subterfuge: Investigating Reward Tampering in Language Models,” Anthropic, 2024, [arXiv:2406.10162](https://arxiv.org/abs/2406.10162).
+27. <a id="ref-08-adversarial-go"></a>Tony T. Wang et al., “Adversarial Policies Beat Superhuman Go AIs,” *Proceedings of the 40th International Conference on Machine Learning*, PMLR 202 (2023). <https://proceedings.mlr.press/v202/wang23g.html>. The paper reports that KataGo misevaluates large cyclically connected groups and that human players can apply the attack without algorithmic assistance; Kellin Pelrine’s games against KataGo were reported in February 2023.
 
-28. <a id="ref-08-thompson"></a>Ken Thompson, “Reflections on Trusting Trust,” *Communications of the ACM* 27(8), 1984, pp. 761–763. Thompson shared the 1983 award with Dennis Ritchie.
+28. <a id="ref-08-nas-random"></a>Liam Li and Ameet Talwalkar, “Random Search and Reproducibility for Neural Architecture Search,” *UAI*, 2019, [arXiv:1902.07638](https://arxiv.org/abs/1902.07638); Kaicheng Yu et al., “Evaluating the Search Phase of Neural Architecture Search,” *ICLR*, 2020, [arXiv:1902.08142](https://arxiv.org/abs/1902.08142).
 
-29. <a id="ref-08-benchmarks"></a>Dan Hendrycks et al., “Measuring Massive Multitask Language Understanding,” 2020, [arXiv:2009.03300](https://arxiv.org/abs/2009.03300); Elliot Glazer et al., “FrontierMath,” 2024, [arXiv:2411.04872](https://arxiv.org/abs/2411.04872); Colin White et al., “LiveBench,” 2024, [arXiv:2406.19314](https://arxiv.org/abs/2406.19314); Long Phan et al., “Humanity’s Last Exam,” 2025, [arXiv:2501.14249](https://arxiv.org/abs/2501.14249).
+29. <a id="ref-08-self-change"></a>Peyman Milanfar, [“Intelligence Has a Speed Limit”](https://www.linkedin.com/pulse/intelligence-has-speed-limit-peyman-milanfar-8fbic), 12 September 2026; also on [Substack](https://milanfar.substack.com/p/intelligence-has-a-speed-limit). Milanfar’s adaptive-control analogy motivates the discussion; “the complexity of self-change” is the framing used here.
 
-30. <a id="ref-08-laudan"></a>Larry Laudan, *Science and Values: The Aims of Science and Their Role in Scientific Debate*, University of California Press, 1984, ch. 3, “Dissecting the Holist Picture of Scientific Change,” on the reticulated model and piecemeal change of theories, methods and aims.
+30. <a id="ref-08-anthropic-rsi"></a>Marina Favaro and Jack Clark, “When AI builds itself,” The Anthropic Institute, 2026, updated 18 September 2026, <https://www.anthropic.com/institute/recursive-self-improvement>. The training-speedup figures are Anthropic’s internal evaluation; Anthropic cautions that the multiple depends on the starting code and should not be read as a real-world training speedup. The section “What might the future of work at Anthropic look like?” describes human review as a potential bottleneck.
+
+31. <a id="ref-08-goodhart"></a>Charles Goodhart, “Problems of Monetary Management: The U.K. Experience,” 1975. The familiar wording, that a measure which becomes a target ceases to be a good measure, is Marilyn Strathern’s, in “‘Improving Ratings’: Audit in the British University System,” *European Review* 5(3), 1997.
+
+32. <a id="ref-08-tampering"></a>Carson Denison et al., “Sycophancy to Subterfuge: Investigating Reward Tampering in Language Models,” Anthropic, 2024, [arXiv:2406.10162](https://arxiv.org/abs/2406.10162).
+
+33. <a id="ref-08-thompson"></a>Ken Thompson, “Reflections on Trusting Trust,” *Communications of the ACM* 27(8), 1984, pp. 761–763. Thompson shared the 1983 award with Dennis Ritchie.
+
+34. <a id="ref-08-benchmarks"></a>Dan Hendrycks et al., “Measuring Massive Multitask Language Understanding,” 2020, [arXiv:2009.03300](https://arxiv.org/abs/2009.03300); Elliot Glazer et al., “FrontierMath,” 2024, [arXiv:2411.04872](https://arxiv.org/abs/2411.04872); Colin White et al., “LiveBench,” 2024, [arXiv:2406.19314](https://arxiv.org/abs/2406.19314); Long Phan et al., “Humanity’s Last Exam,” 2025, [arXiv:2501.14249](https://arxiv.org/abs/2501.14249).
+
+35. <a id="ref-08-laudan"></a>Larry Laudan, *Science and Values: The Aims of Science and Their Role in Scientific Debate*, University of California Press, 1984, ch. 3, “Dissecting the Holist Picture of Scientific Change,” on the reticulated model and piecemeal change of theories, methods and aims.
 
 ### Additional sources
 
